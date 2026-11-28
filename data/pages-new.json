@@ -1777,6 +1777,568 @@
           "chu": "Ba lệnh chạy thật trên Windows 11. Dòng báo một file .TMP đang được dùng là bình thường, không ảnh hưởng: các file lệnh in .SHD và .SPL đã xóa hết."
         }
       ]
+    },
+    {
+      "_ghichu": "Viết 28/11/2026 — BẢN NHÁP, chưa push. Nguồn kỹ thuật: Hướng dẫn sử dụng trực tuyến của Canon cho G1010 series và G2010 series (ij.manual.canon, bản tiếng Việt), đọc ngày 28/11/2026 — trang \"Không ra mực\", \"Lỗi xảy ra\", \"In mẫu kiểm tra vòi phun\", \"Làm sạch Đầu in\", \"Làm sạch sâu Đầu in\", \"Cách phun mực\" và các trang mã hỗ trợ 1403, 1470, 1700, 5100, 5200, 5B00, 6000. Ảnh: chủ shop chụp máy Canon G2010 thật tại tiệm 28/11/2026, gốc ở export/anh-goc/canon-g2010/, chú thích bằng tools/anh-chu-thich.js. Căn cứ chọn đề tài: _config/CHIEN-LUOC-CUM-MAY-MAU-2026-11.md bên tinhocnamphong.net mục 10 (nhóm lỗi máy màu đặt ở tinhocht); Nam Phong không có trang nào top 5 cho hai chủ đề này.",
+      "path": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc",
+      "title": "Canon G1010, G2010 Không Ra Mực: Cách Xử Lý Từng Bước",
+      "desc": "Canon G1010, G2010 không ra mực, in ra giấy trắng hoặc mất màu đen: xem mức mực, in mẫu kiểm tra vòi phun, làm sạch đầu in rồi phun mực đúng thứ tự.",
+      "h1": "Máy in Canon G1010, G2010 không ra mực: xử lý từng bước",
+      "model": "Canon G1010, G2010",
+      "dongMay": "G1010, G2010, G3010",
+      "loi": "không ra mực, in ra giấy trắng hoặc mất một màu",
+      "faqChung": false,
+      "luuYChung": false,
+      "moBai": "Bấm in, máy vẫn kéo giấy, vẫn chạy rè rè như thường, nhưng tờ giấy ra trắng tinh hoặc mất hẳn một màu. Với Canon G1010 và G2010, chuyện này phần lớn nằm ở đường mực chứ chưa phải hỏng máy. Bài này đi theo đúng thứ tự Canon hướng dẫn: xem mức mực, in mẫu kiểm tra vòi phun, làm sạch đầu in, làm sạch sâu, cuối cùng mới phun mực. Làm đúng thứ tự thì đỡ tốn mực và biết được lúc nào nên dừng tay. Ảnh trong bài chụp máy G2010 thật tại tiệm; G1010 cùng bộ phận in, chỉ khác là không có phần scan và màn hình nên cách bấm nút khác, bài ghi riêng từng máy.",
+      "viSaoTieuDe": "Vì sao máy bình mực ngoài vẫn in ra giấy trắng",
+      "viSaoDay": "G1010 và G2010 chứa mực trong bốn bình gắn hai bên hông: bình đen bên trái, ba bình màu bên phải. Mực đi qua một bó ống mềm tới hai hộp đầu in (một đen, một màu) nằm trên cụm chạy ngang. Không ra mực nghĩa là mực không tới được đầu in, hoặc tới rồi nhưng vòi phun bị bít. Hay gặp ba chuyện: mực xuống dưới vạch dưới của bình nên khí lọt vào ống; máy để lâu không in nên mực khô bít vòi phun; máy vừa nạp mực lần đầu hoặc vừa để cạn bình nên ống chưa đầy mực trở lại. Hỏng hẳn đầu in thì ít gặp hơn và chỉ nên nghĩ tới sau khi đã làm hết các bước dưới đây.",
+      "khiNaoTieuDe": "Dấu hiệu nào thì làm bước nào",
+      "luuYRieng": [
+        "<strong>Không nghiêng, không lật máy</strong> để xem bên trong. Canon ghi rõ mực có thể rò ra khi máy bị nghiêng.",
+        "Làm sạch đầu in lần nào cũng tốn mực, phun mực thì tốn rất nhiều. Đi đúng thứ tự từ nhẹ tới nặng, đừng nhảy thẳng tới phun mực.",
+        "Mực đang dưới <strong>vạch dưới</strong> của bình thì nạp trước rồi mới làm. Canon cảnh báo phun mực khi thiếu mực có thể làm hỏng máy.",
+        "G1010 không có màn hình nên phải <strong>đếm số lần đèn Alarm nháy</strong> khi giữ nút. G2010 thì đọc số trên màn hình LCD."
+      ],
+      "quyTrinh": [
+        {
+          "ten": "Kiểm tra mức mực và in mẫu kiểm tra vòi phun",
+          "moTa": "Bước này không tốn mực đáng kể và cho biết lỗi nằm ở đâu, nên làm trước tiên.",
+          "khiNao": [
+            "In ra giấy trắng hoặc mất hẳn một màu",
+            "Bản in có sọc trắng ngang, chữ đứt nét",
+            "Chưa biết lỗi ở mực, ở đầu in hay ở máy tính"
+          ],
+          "buoc": [
+            [
+              "Nhìn mức mực ở cửa sổ bốn bình",
+              "Mức mực xem ở mặt trước máy, mỗi bình có vạch trên và vạch dưới. Bình nào dưới vạch dưới thì nạp lại đúng màu đó. Canon lưu ý mực thấp thì mẫu kiểm tra vòi phun in ra cũng không chính xác."
+            ],
+            [
+              "Nạp giấy và mở khay",
+              "Đặt một tờ A4 trắng vào khay sau, kéo khay giấy ra phía trước và mở phần nối dài."
+            ],
+            [
+              "Ra lệnh in mẫu ngay trên máy",
+              "<strong>G1010:</strong> nhấn giữ nút <strong>RESUME/CANCEL</strong>, nhả tay khi đèn Alarm nháy <strong>2 lần</strong>. <strong>G2010:</strong> nhấn nút <strong>Setup</strong>, màn hình LCD hiện số <strong>1</strong>, rồi nhấn nút <strong>Black</strong> hoặc <strong>Color</strong>. Chờ máy in xong, đừng bấm gì thêm."
+            ],
+            [
+              "Đọc mẫu vừa in",
+              "Phần màu nào bị <strong>thiếu đường kẻ</strong> hoặc có <strong>sọc trắng ngang</strong> thì vòi phun của màu đó đang tắc: chuyển sang bước làm sạch đầu in. Mẫu in đủ nét, đủ bốn màu mà file của bạn vẫn ra trắng thì đầu in không có lỗi, hãy kiểm tra lại lệnh in và driver trên máy tính."
+            ]
+          ]
+        },
+        {
+          "ten": "Làm sạch đầu in",
+          "moTa": "Mất khoảng 1 phút và tốn một ít mực. Canon cho làm tối đa hai lần trước khi chuyển sang làm sạch sâu.",
+          "khiNao": [
+            "Mẫu kiểm tra thiếu nét hoặc có sọc trắng ngang",
+            "Bản in nhạt dần, đứt nét sau một thời gian máy nằm không"
+          ],
+          "buoc": [
+            [
+              "Ra lệnh làm sạch",
+              "<strong>G1010:</strong> nhấn giữ nút <strong>RESUME/CANCEL</strong>, nhả tay khi đèn Alarm nháy <strong>1 lần</strong>. <strong>G2010:</strong> nhấn <strong>Setup</strong>, nhấn <strong>+</strong> tới khi màn hình hiện số <strong>2</strong>, rồi nhấn <strong>Black</strong> hoặc <strong>Color</strong>."
+            ],
+            [
+              "Chờ máy làm xong",
+              "Đèn ON nháy trong lúc máy làm sạch và sáng đứng trở lại khi xong, khoảng 1 phút. Trong lúc đó không bấm nút, không mở nắp."
+            ],
+            [
+              "In lại mẫu kiểm tra",
+              "In mẫu kiểm tra vòi phun như phần trên. Đủ nét là xong. Còn thiếu nét thì làm sạch thêm <strong>một lần nữa</strong>. Sau hai lần vẫn thiếu thì chuyển sang làm sạch sâu, đừng làm sạch thường thêm lần thứ ba."
+            ]
+          ]
+        },
+        {
+          "ten": "Làm sạch sâu đầu in",
+          "moTa": "Tốn mực hơn làm sạch thường, mất khoảng 3 phút. Chỉ làm khi hai lần làm sạch thường không ăn thua.",
+          "khiNao": [
+            "Đã làm sạch đầu in hai lần mà mẫu kiểm tra vẫn thiếu nét"
+          ],
+          "buoc": [
+            [
+              "Trên G2010: làm bằng nút bấm",
+              "Nhấn <strong>Setup</strong>, nhấn <strong>+</strong> tới khi màn hình hiện số <strong>3</strong>, rồi nhấn <strong>Black</strong> hoặc <strong>Color</strong>. Chờ đèn ON hết nháy."
+            ],
+            [
+              "Trên G1010: làm từ máy tính",
+              "Hướng dẫn của Canon cho G1010 chỉ có làm sạch thường trên nút bấm; làm sạch sâu thực hiện từ máy tính. Mở <strong>Canon IJ Printer Assistant Tool</strong> (cài cùng driver), bấm <strong>Deep Cleaning</strong>, chọn nhóm mực cần làm (đen hoặc màu), bấm <strong>Execute</strong> rồi <strong>OK</strong>."
+            ],
+            [
+              "In mẫu kiểm tra lần nữa",
+              "Đủ nét thì dừng ở đây. Vẫn thiếu nét, hoặc vẫn trắng hẳn một màu, thì khả năng cao trong ống có khí: chuyển sang phun mực."
+            ]
+          ]
+        },
+        {
+          "ten": "Phun mực (Ink Flush) để đẩy khí khỏi ống",
+          "moTa": "Đây là bước cuối cùng người dùng tự làm được. Máy bơm một lượng mực lớn qua ống để đẩy khí và mực khô ra ngoài.",
+          "khiNao": [
+            "Đã làm sạch sâu mà vẫn không ra mực",
+            "Máy vừa nạp mực lần đầu, hoặc vừa để một bình cạn hẳn rồi mới nạp lại",
+            "Mở nắp thấy một đoạn ống dẫn mực bị trống, không có màu"
+          ],
+          "buoc": [
+            [
+              "Nạp đủ mực cả bốn bình trước",
+              "Kiểm tra từng bình. Bình nào thấp thì nạp lên tới vạch trên. Phun mực khi thiếu mực có thể thất bại, và theo Canon còn có thể làm hỏng máy."
+            ],
+            [
+              "Trên G2010: chọn số 10",
+              "Nhấn <strong>Setup</strong>, nhấn <strong>+</strong> tới khi màn hình hiện số <strong>10</strong>, rồi nhấn <strong>Black</strong> hoặc <strong>Color</strong>. Máy chạy khoảng <strong>9 phút</strong>, trong lúc đó để yên."
+            ],
+            [
+              "Trên G1010: làm từ máy tính",
+              "Mở <strong>Canon IJ Printer Assistant Tool</strong>, bấm <strong>Ink Flush</strong>, chọn nhóm mực, đọc mục <em>Initial Check Items</em>, bấm <strong>Execute</strong> rồi <strong>OK</strong>."
+            ],
+            [
+              "In mẫu kiểm tra",
+              "Mẫu đủ nét là máy đã thông. Vẫn không ra thì dừng lại, đừng phun thêm lần nữa: Canon ghi rõ lúc này đầu in có thể đã hỏng và cần mang máy đi kiểm tra."
+            ]
+          ],
+          "xong": "Phun mực tiêu tốn rất nhiều mực. Lượng mực đó không mất đi đâu mà chảy xuống miếng thấm mực thải dưới đáy máy, nên phun nhiều lần còn làm máy mau báo đầy mực thải. Chỉ làm khi các bước trước không được."
+        }
+      ],
+      "bangTraCuu": {
+        "tieuDe": "Tra nhanh theo triệu chứng",
+        "moTa": "Không phải lần nào máy không in cũng là do mực. Đối chiếu triệu chứng trước khi làm.",
+        "cot": [
+          "Triệu chứng",
+          "Hướng xử lý"
+        ],
+        "dong": [
+          {
+            "o": [
+              "Mất hẳn màu đen, ba màu còn lại vẫn ra",
+              "Bình đen nằm riêng bên trái và có hộp đầu in riêng. Xem mức mực bình đen, in mẫu kiểm tra, nếu làm sạch từ máy tính thì chọn nhóm mực đen để đỡ tốn mực màu."
+            ],
+            "toi": "home/nap-muc-may-in-mau-tai-nha",
+            "nhan": "Nạp mực máy in màu"
+          },
+          {
+            "o": [
+              "Ra giấy trắng hoàn toàn, máy vẫn chạy bình thường",
+              "Đi lần lượt bốn bước ở trên. Máy vừa nạp mực lần đầu thì nạp đủ tới vạch trên rồi phun mực."
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/máy-in-in-ra-toàn-giấy-trắng-tại-sao",
+            "nhan": "Máy in ra giấy trắng"
+          },
+          {
+            "o": [
+              "Máy không in, đèn Alarm nháy (G1010) hoặc màn hình hiện E.., P.. (G2010)",
+              "Đây là máy báo lỗi chứ không phải tắc mực. Đếm số lần nháy hoặc đọc mã rồi tra bảng."
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi",
+            "nhan": "Bảng mã lỗi G1010, G2010"
+          },
+          {
+            "o": [
+              "Đèn ON và Alarm nháy luân phiên 7 lần, hoặc màn hình hiện P07",
+              "Mã 5B00: bộ đếm mực thải đã đầy, máy khoá lệnh in."
+            ],
+            "toi": "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+            "nhan": "Reset Canon G1010, G2010"
+          },
+          {
+            "o": [
+              "Đèn nháy luân phiên 8 lần, hoặc P08 (mã 5200)",
+              "Canon hướng dẫn: nạp đủ mực, rút điện cắm lại, làm sạch đầu in rồi phun mực, không cần làm sạch sâu. Vẫn lỗi thì thường phải thay đầu in."
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          }
+        ]
+      },
+      "faqRieng": [
+        [
+          "Canon G1010 không ra mực đen, chỉ ra màu thì xử lý sao ?",
+          "Xem bình đen bên trái còn trên vạch dưới không, rồi in mẫu kiểm tra vòi phun. Nếu chỉ phần đen thiếu nét thì làm sạch đầu in; làm từ máy tính thì chọn riêng nhóm mực đen để không tốn mực màu. Đã làm sạch hai lần, làm sạch sâu và phun mực mà phần đen vẫn trắng thì hộp đầu in đen nhiều khả năng đã hỏng."
+        ],
+        [
+          "Vừa nạp mực xong, máy lại không ra mực ?",
+          "Theo Canon, mực có thể chưa chảy vào máy đúng cách. Nạp cả bốn bình tới vạch trên, đậy kín nắp cao su từng bình, rồi chạy phun mực một lần. Trường hợp này hay gặp khi trước đó đã in cố tới lúc bình cạn hẳn."
+        ],
+        [
+          "Làm sạch đầu in bao nhiêu lần thì nên dừng ?",
+          "Theo đúng thứ tự của Canon: làm sạch thường tối đa hai lần, làm sạch sâu một lần, phun mực một lần. Sau chừng đó mà mẫu kiểm tra vẫn thiếu nét thì làm thêm chỉ tốn mực và làm đầy miếng thấm mực thải, không thông được đầu in."
+        ],
+        [
+          "Để máy lâu không in có làm tắc đầu in không ?",
+          "Có. Mực nằm yên ở vòi phun lâu ngày sẽ khô lại. Máy ít dùng thì mỗi tuần nên in một trang có đủ đen và màu để mực lưu thông, rẻ hơn nhiều so với một lần làm sạch sâu."
+        ],
+        [
+          "Phun mực rồi vẫn không ra mực thì có phải thay đầu in không ?",
+          "Thường là vậy. Canon ghi rằng sau khi phun mực mà không cải thiện thì đầu in có thể đã hỏng. Trên dòng G, đầu in đen và đầu in màu là hai hộp rời, thay được từng cái. Trước khi thay nên để kỹ thuật kiểm tra ống mực và miếng đậy đầu in, vì có máy chỉ bị hở khí chứ đầu in còn tốt. Gọi 0934 393 550 để hỏi tình trạng máy của bạn."
+        ],
+        [
+          "G1010 và G2010 xử lý khác nhau chỗ nào ?",
+          "Phần in giống nhau, khác ở cách ra lệnh. G1010 chỉ có nút ON và nút RESUME/CANCEL: giữ nút tới khi đèn Alarm nháy 1 lần là làm sạch, 2 lần là in mẫu kiểm tra; làm sạch sâu và phun mực phải làm từ máy tính. G2010 có màn hình LCD: nhấn Setup rồi chọn số 1 (in mẫu), 2 (làm sạch), 3 (làm sạch sâu), 10 (phun mực)."
+        ]
+      ],
+      "lienQuan": [
+        "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi",
+        "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+        "home/nap-muc-may-in-mau-tai-nha",
+        "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap",
+        "sua-may-in-tai-hcm"
+      ],
+      "anh": [
+        {
+          "file": "canon-g2010-ben-trong-binh-muc-ong-dan",
+          "viTri": 0,
+          "alt": "Bên trong máy in Canon G2010 khi mở nắp: bình mực đen bên trái, ba bình mực màu bên phải và bó ống dẫn mực chạy tới đầu in",
+          "chu": "Canon G2010 mở nắp, chụp tại tiệm. Bình đen nằm riêng bên trái, ba bình màu bên phải; bó ống ở giữa đưa mực tới đầu in. G1010 bố trí y như vậy."
+        },
+        {
+          "file": "canon-g2010-nut-setup-lam-sach-dau-in",
+          "viTri": 1,
+          "alt": "Các nút dùng để làm sạch đầu in trên máy Canon G2010: nút Setup, nút cộng, màn hình LCD và nút Black, Color",
+          "chu": "Trên G2010 mọi thao tác bảo trì đều theo một kiểu: nhấn <strong>Setup</strong>, nhấn <strong>+</strong> chọn số, rồi nhấn <strong>Black</strong> hoặc <strong>Color</strong> để chạy."
+        }
+      ]
+    },
+    {
+      "_ghichu": "Viết 28/11/2026 — BẢN NHÁP, chưa push. Nguồn kỹ thuật: Hướng dẫn sử dụng trực tuyến của Canon cho G1010 series và G2010 series (ij.manual.canon, bản tiếng Việt), đọc ngày 28/11/2026 — trang \"Không ra mực\", \"Lỗi xảy ra\", \"In mẫu kiểm tra vòi phun\", \"Làm sạch Đầu in\", \"Làm sạch sâu Đầu in\", \"Cách phun mực\" và các trang mã hỗ trợ 1403, 1470, 1700, 5100, 5200, 5B00, 6000. Ảnh: chủ shop chụp máy Canon G2010 thật tại tiệm 28/11/2026, gốc ở export/anh-goc/canon-g2010/, chú thích bằng tools/anh-chu-thich.js. Căn cứ chọn đề tài: _config/CHIEN-LUOC-CUM-MAY-MAU-2026-11.md bên tinhocnamphong.net mục 10 (nhóm lỗi máy màu đặt ở tinhocht); Nam Phong không có trang nào top 5 cho hai chủ đề này. Lưu ý: Canon không ghép riêng từng mã P03/P05/P06/P09 của G2010 với từng mã hỗ trợ, nên bảng ghi chung nhóm, không tự suy ra.",
+      "path": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi",
+      "title": "Canon G1010 Nháy Đèn, G2010 Báo Lỗi E, P: Bảng Mã Đầy Đủ",
+      "desc": "Bảng mã lỗi Canon G1010 nháy đèn cam 2 tới 15 lần, nháy hai đèn luân phiên, và mã E02 tới P10 trên Canon G2010: nghĩa từng mã, cách xử lý.",
+      "h1": "Canon G1010 nháy đèn, G2010 báo lỗi E, P: đọc mã và cách xử lý",
+      "model": "Canon G1010, G2010",
+      "dongMay": "G1010, G2010, G3010",
+      "loi": "nháy đèn Alarm hoặc hiện mã E, P trên màn hình",
+      "faqChung": false,
+      "luuYChung": false,
+      "moBai": "Canon G1010 không có màn hình, nên khi có chuyện máy chỉ biết báo bằng đèn: đèn Alarm màu cam nháy một số lần rồi nghỉ, hoặc đèn ON và đèn Alarm thay nhau nháy. Canon G2010 có màn hình nhỏ nên hiện luôn mã dạng E02, E05, P07. Hai máy dùng chung một bộ mã lỗi, chỉ khác cách hiển thị. Bài này gom cả hai vào một bảng, lấy theo tài liệu của Canon: G1010 đếm số lần nháy, G2010 đọc mã, dò cùng một dòng là ra nguyên nhân.",
+      "viSaoTieuDe": "Hai kiểu nháy đèn, hai mức độ khác nhau",
+      "viSaoDay": "Trước khi đếm, nhìn xem <strong>đèn nào</strong> đang nháy. Nếu <strong>chỉ đèn Alarm</strong> (màu cam) nháy còn đèn ON sáng đứng, đó là nhóm lỗi nhẹ: hết giấy, kẹt giấy, hộp đầu in lắp chưa khớp. Phần lớn tự xử lý được trong vài phút. Nếu <strong>đèn ON và đèn Alarm thay nhau nháy</strong> (nhiều người gọi là nháy đuổi nhau, nháy hai đèn), đó là nhóm lỗi máy: kẹt cụm đầu in, lỗi đầu in, đầy bộ đếm mực thải. Cách đếm: đèn nháy liền một chuỗi rồi tắt một nhịp dài, sau đó lặp lại; số lần nháy trong một chuỗi chính là mã. Trên G2010, nhóm thứ nhất hiện mã bắt đầu bằng chữ <strong>E</strong>, nhóm thứ hai hiện mã bắt đầu bằng chữ <strong>P</strong>.",
+      "khiNaoTieuDe": "Đang gặp kiểu nào thì xem phần nào",
+      "luuYRieng": [
+        "Đếm lại <strong>hai, ba chuỗi</strong> cho chắc trước khi tra bảng. Đếm lệch một lần là ra mã khác hẳn.",
+        "Nếu máy đang nối máy tính, cửa sổ báo lỗi của Canon trên màn hình hiện luôn <strong>mã hỗ trợ</strong> bốn ký tự (ví dụ 1300, 5B00). Đọc mã này nhanh và chắc hơn đếm đèn.",
+        "Khi gỡ giấy hoặc vật lạ trong máy, <strong>không chạm vào dải phim trong suốt, dây đai trắng và bó ống mực</strong>. Canon cảnh báo riêng ba chỗ này.",
+        "Không nghiêng, không lật máy để tìm giấy kẹt: mực trong bình có thể rò ra."
+      ],
+      "quyTrinh": [
+        {
+          "ten": "Chỉ đèn Alarm nháy (G2010 hiện mã E): tự kiểm tra",
+          "kieu": "muc",
+          "moTa": "Nhóm này máy đang chờ người dùng xử lý xong rồi in tiếp. Làm theo số lần nháy.",
+          "khiNao": [
+            "G1010: đèn Alarm cam nháy 2, 3, 4, 5, 7, 8, 9, 14 hoặc 15 lần, đèn ON vẫn sáng",
+            "G2010: màn hình hiện E02, E03, E04, E05, E07, E08, E09, E14, E15"
+          ],
+          "buoc": [
+            [
+              "Nháy 2 lần (E02): nạp lại giấy",
+              "Máy hết giấy hoặc không cuốn được giấy. Lấy xấp giấy ra, vỗ cho đều, đặt lại vào khay sau, chỉnh hai thanh chặn sát mép giấy rồi nhấn nút RESUME/CANCEL (G2010: nút Black hoặc Color) để in tiếp."
+            ],
+            [
+              "Nháy 3 lần (E03): gỡ giấy kẹt",
+              "Giấy kẹt ở khay ra hoặc khay sau. Kéo tờ giấy ra chậm, đều tay, đừng giật để khỏi rách sót lại bên trong. Nạp lại giấy rồi nhấn nút để máy chạy tiếp."
+            ],
+            [
+              "Nháy 4 lần (E04): ấn lại hộp đầu in",
+              "Hộp đầu in lắp chưa khớp. Theo Canon: mở nắp trên, đẩy nắp khoá hộp mực lên cho chắc, hoặc ấn <strong>nút khớp nối</strong> tới khi nghe tiếng tách, rồi đóng nắp lại."
+            ],
+            [
+              "Nháy 5, 14 hoặc 15 lần (E05, E14, E15): máy không nhận hộp đầu in",
+              "Tắt máy rồi bật lại. Nếu vẫn báo, mở nắp kiểm tra hộp đầu in đen và màu có nằm đúng ngăn và đã bóc hết băng bảo vệ chưa. Riêng mã hỗ trợ 1403, Canon ghi đầu in có thể đã hỏng."
+            ],
+            [
+              "Nháy 7 lần (E07): hộp đầu in đặt sai chỗ",
+              "Hai hộp đầu in đen và màu bị lắp lộn ngăn, hoặc lắp hai hộp cùng loại. Đặt lại đúng vị trí: thường gặp sau khi tự tháo đầu in ra vệ sinh."
+            ],
+            [
+              "Nháy 8 lần (E08): mực thải gần đầy",
+              "Mới là cảnh báo, máy vẫn in được: nhấn RESUME/CANCEL (G2010: Black hoặc Color) để in tiếp. Nhưng nên lên lịch xử lý sớm, vì sau cảnh báo này sẽ tới lúc máy khoá hẳn với mã 5B00."
+            ],
+            [
+              "Nháy 9 lần (E09): còn băng bảo vệ trong máy",
+              "Gặp ở máy mới khui hoặc vừa vận chuyển. Mở nắp, gỡ hết băng dính và miếng chèn còn giữ cụm đầu in."
+            ]
+          ],
+          "xong": "Riêng G2010 còn hai mã không có trên G1010: <strong>E57</strong> (máy quét tờ căn chỉnh đầu in không thành công: đặt lại tờ căn chỉnh vừa in lên mặt kính rồi làm lại) và <strong>E60</strong> (có bình mực đã chạm vạch dưới: nạp thêm mực)."
+        },
+        {
+          "ten": "Đèn ON và Alarm nháy luân phiên (G2010 hiện mã P): lỗi máy",
+          "kieu": "muc",
+          "moTa": "Với nhóm này Canon chỉ hướng dẫn chung một việc đầu tiên: tắt máy, rút điện, cắm lại rồi bật. Làm việc đó trước, sau đó mới xét từng mã.",
+          "khiNao": [
+            "G1010: đèn ON xanh và đèn Alarm cam thay nhau nháy 2, 3, 5, 6, 7, 8, 9 hoặc 10 lần",
+            "G2010: màn hình hiện P02, P07, P08, P10 hoặc một mã P khác"
+          ],
+          "buoc": [
+            [
+              "Việc đầu tiên với mọi mã: tắt máy, rút điện, cắm lại",
+              "Nhấn nút ON để tắt, rút dây điện khỏi ổ, chờ một lúc rồi cắm và bật lại. Một số lỗi thoáng qua sẽ hết ở bước này."
+            ],
+            [
+              "Nháy 2 lần (P02, mã 5100): cụm đầu in bị cản",
+              "Huỷ lệnh in, tắt máy, mở nắp. Xem có giấy rách, kẹp giấy hay miếng chèn nào cản đường chạy của cụm đầu in không rồi lấy ra. Kiểm tra luôn hộp đầu in đã ấn khớp chưa. Bật lại máy."
+            ],
+            [
+              "Nháy 3 lần (mã 6000): xem có giấy kẹt không",
+              "Lấy hết giấy kẹt nếu có, rồi rút điện cắm lại. Canon xếp mã này cùng nhóm với kẹt giấy."
+            ],
+            [
+              "Nháy 7 lần (P07, mã 5B00): đầy bộ đếm mực thải",
+              "Máy khoá lệnh in vì bộ đếm mực thải chạm ngưỡng. Lỗi này không tự hết khi tắt bật. Xử lý bằng cách reset bộ đếm, và nếu máy đã dùng lâu thì phải vệ sinh hoặc thay miếng thấm mực thải."
+            ],
+            [
+              "Nháy 8 lần (P08, mã 5200): làm đúng thứ tự Canon đưa ra",
+              "Nạp đủ mực các bình, rút điện cắm lại, chạy <strong>làm sạch đầu in</strong> rồi chạy <strong>phun mực</strong>; Canon ghi rõ không cần làm sạch sâu. Vẫn báo lỗi thì thường phải thay đầu in."
+            ],
+            [
+              "Nháy 10 lần (P10, mã B202 tới B205): ngừng dùng máy",
+              "Canon xếp đây là lỗi cần sửa chữa: tắt máy, rút điện và không cố bật lại nhiều lần. Máy cần được kỹ thuật kiểm tra."
+            ]
+          ],
+          "xong": "Các lần nháy luân phiên 5, 6 và 9 lần (mã 5700, 5400, 6800, 6801) Canon không đưa cách tự xử lý nào ngoài rút điện cắm lại. Làm rồi mà vẫn nháy thì là lỗi phần cứng."
+        }
+      ],
+      "bangTraCuu": {
+        "tieuDe": "Bảng mã lỗi Canon G1010 và G2010",
+        "moTa": "Cột đầu là số lần nháy trên G1010, cột hai là mã hiện trên màn hình G2010, cột ba là mã hỗ trợ hiện trên máy tính. Nội dung lấy theo Hướng dẫn sử dụng trực tuyến của Canon cho hai dòng máy.",
+        "cot": [
+          "G1010: đèn nháy",
+          "G2010: mã LCD",
+          "Mã hỗ trợ",
+          "Nguyên nhân"
+        ],
+        "dong": [
+          {
+            "o": [
+              "Alarm 2 lần",
+              "E02",
+              "1000",
+              "Hết giấy hoặc máy không nhận giấy"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 3 lần",
+              "E03",
+              "1300",
+              "Kẹt giấy ở khay ra hoặc khay sau"
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/lỗi-máy-in-bị-kẹt-giấy",
+            "nhan": "Máy in kẹt giấy"
+          },
+          {
+            "o": [
+              "Alarm 4 lần",
+              "E04",
+              "1470",
+              "Hộp đầu in lắp chưa đúng"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 5 lần",
+              "E05",
+              "1403, 1430, 1471, 1476",
+              "Không nhận dạng được hộp đầu in, hoặc chưa lắp"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 7 lần",
+              "E07",
+              "1474, 1475",
+              "Hộp đầu in đặt sai vị trí hoặc lắp trùng loại"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 8 lần",
+              "E08",
+              "1700, 1701",
+              "Bộ hấp thụ mực (mực thải) gần đầy, vẫn in tiếp được"
+            ],
+            "toi": "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+            "nhan": "Reset Canon G1010, G2010"
+          },
+          {
+            "o": [
+              "Alarm 9 lần",
+              "E09",
+              "1890",
+              "Còn băng hoặc vật liệu bảo vệ ở cụm đầu in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 14 lần",
+              "E14",
+              "1473",
+              "Không nhận dạng được hộp đầu in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Alarm 15 lần",
+              "E15",
+              "1472",
+              "Không nhận dạng được hộp đầu in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Không có",
+              "E57",
+              "2900",
+              "Quét tờ căn chỉnh đầu in thất bại (chỉ G2010)"
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc",
+            "nhan": "Bảo trì đầu in"
+          },
+          {
+            "o": [
+              "Không có",
+              "E60",
+              "1640",
+              "Một bình mực đã chạm vạch dưới (chỉ G2010)"
+            ],
+            "toi": "home/nap-muc-may-in-mau-tai-nha",
+            "nhan": "Nạp mực máy in màu"
+          },
+          {
+            "o": [
+              "ON + Alarm luân phiên 2 lần",
+              "P02",
+              "5100",
+              "Cụm đầu in bị cản, không chạy được"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Luân phiên 3 lần",
+              "Một mã P khác",
+              "6000",
+              "Lỗi máy in, thường liên quan kẹt giấy"
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/lỗi-máy-in-bị-kẹt-giấy",
+            "nhan": "Máy in kẹt giấy"
+          },
+          {
+            "o": [
+              "Luân phiên 5 lần",
+              "Một mã P khác",
+              "5700",
+              "Lỗi máy in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Luân phiên 6 lần",
+              "Một mã P khác",
+              "5400",
+              "Lỗi máy in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Luân phiên 7 lần",
+              "P07",
+              "5B00, 5B01",
+              "Lỗi máy in: bộ đếm mực thải đã đầy, máy khoá lệnh in"
+            ],
+            "toi": "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+            "nhan": "Reset Canon G1010, G2010"
+          },
+          {
+            "o": [
+              "Luân phiên 8 lần",
+              "P08",
+              "5200, 5205, 5206",
+              "Lỗi máy in, liên quan mực và đầu in"
+            ],
+            "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc",
+            "nhan": "Xử lý không ra mực"
+          },
+          {
+            "o": [
+              "Luân phiên 9 lần",
+              "Một mã P khác",
+              "6800, 6801",
+              "Lỗi máy in"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          },
+          {
+            "o": [
+              "Luân phiên 10 lần",
+              "P10",
+              "B202 tới B205",
+              "Lỗi cần sửa chữa, ngừng dùng máy"
+            ],
+            "toi": "sua-may-in-tai-hcm",
+            "nhan": "Sửa máy in tận nơi"
+          }
+        ]
+      },
+      "faqRieng": [
+        [
+          "Máy in Canon G1010 nháy 2 đèn liên tục là lỗi gì ?",
+          "Hai đèn ON và Alarm thay nhau nháy là nhóm lỗi máy. Phải đếm số lần nháy trong một chuỗi mới biết: 2 lần là cụm đầu in bị cản (5100), 7 lần là đầy bộ đếm mực thải (5B00), 8 lần là lỗi liên quan mực và đầu in (5200), 10 lần là lỗi cần sửa chữa. Tra bảng ở trên theo đúng số đã đếm."
+        ],
+        [
+          "Canon G1010 nháy đèn cam 5 lần thì làm sao ?",
+          "Máy không nhận được hộp đầu in. Tắt máy rồi bật lại; chưa hết thì mở nắp trên, kiểm tra hộp đầu in đen và màu đã nằm đúng ngăn, đã ấn khớp và đã bóc hết băng bảo vệ. Làm đủ mà vẫn nháy 5 lần thì khả năng đầu in đã hỏng, nên để kỹ thuật kiểm tra trước khi mua đầu in mới."
+        ],
+        [
+          "Canon G2010 báo lỗi P07 có phải hỏng máy không ?",
+          "Không hẳn. P07 ứng với mã 5B00: bộ đếm mực thải chạm ngưỡng nên máy tự khoá. Đầu in và mực vẫn bình thường. Reset bộ đếm là in lại được; máy đã chạy nhiều năm thì nên kiểm tra luôn miếng thấm mực thải. Tài liệu Canon chỉ ghi liên hệ trung tâm dịch vụ cho mã này, không có cách tự xử lý bằng nút bấm."
+        ],
+        [
+          "Đèn Alarm nháy 8 lần mà máy vẫn in được, có cần làm gì không ?",
+          "Đó là cảnh báo mực thải gần đầy (1700). Nhấn nút RESUME/CANCEL là máy in tiếp. Nhưng đây là lời nhắc trước: in thêm một thời gian máy sẽ chuyển sang nháy luân phiên 7 lần và khoá hẳn. Nên xử lý lúc còn chủ động, đừng chờ máy khoá giữa lúc cần in gấp."
+        ],
+        [
+          "Tắt bật lại hết nháy, vài hôm sau nháy lại thì sao ?",
+          "Lỗi thoáng qua thì tắt bật là hết hẳn. Còn nếu cùng một mã quay lại nhiều lần, nhất là nháy luân phiên 2 lần hoặc 3 lần, thì có chỗ đang kẹt nhẹ hoặc bẩn: đường chạy của cụm đầu in, dải phim trong suốt bị dính mực, hay mẩu giấy rách còn sót. Phần này cần mở máy vệ sinh."
+        ],
+        [
+          "G3010 có dùng chung bảng mã này không ?",
+          "G3010 cùng thế hệ, cũng có màn hình LCD như G2010 nên phần lớn mã E và P giống nhau, nhưng G3010 có thêm các mã về wifi mà bài này không liệt kê. Gặp mã không có trong bảng thì gọi 0934 393 550, đọc mã cho kỹ thuật tra giúp."
+        ]
+      ],
+      "lienQuan": [
+        "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc",
+        "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+        "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap",
+        "thu-thuat-tin-hoc/thu-thuat-may-in/lỗi-máy-in-bị-kẹt-giấy",
+        "sua-may-in-tai-hcm"
+      ],
+      "anh": [
+        {
+          "file": "canon-g2010-bang-dieu-khien-den-bao",
+          "viTri": 0,
+          "alt": "Bảng điều khiển máy in Canon G2010: đèn ON, đèn Alarm, màn hình LCD hiện mã lỗi và các nút Setup, Stop, Black, Color",
+          "chu": "Bảng điều khiển Canon G2010 chụp tại tiệm. Đèn ON và đèn Alarm nằm ở cùng vị trí trên G1010; G1010 không có màn hình LCD nên phải đếm số lần đèn nháy."
+        }
+      ]
     }
   ]
 }

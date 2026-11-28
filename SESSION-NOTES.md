@@ -376,3 +376,58 @@ Chủ shop chốt: trang ở TP.HCM chỉ ghi hotline của tiệm. Quét 236 tr
 
 **Chưa đụng, chờ chủ shop:** số ở trang tỉnh — Bắc Giang (0916 288 255), Bắc Kạn, Bắc Ninh, Bình Phước, Kon Tum, Quy Nhơn,
 Mỹ Tho — và số 0909007800 ở trang tuyển kỹ thuật viên. Quét lại: `scan-phone.js` (phiên 14/11) hoặc grep số ≠ hotline/Zalo.
+
+## 🔧 WIC Reset — chuẩn bị viết bài (14/11/2026) — CHƯA viết, chờ chủ shop chụp ảnh máy thật
+
+**Từ khoá (Google Ads, toàn quốc, 14/11):** file `data/keyword/VIP_wic-reset-epson_2026-11-14.csv`, cấu hình
+`D:\AUTOMATION\shared\skills\keyword-research\configs\wic-reset-epson.json`. 304 từ / 4.240 lượt/tháng, gần hết cạnh tranh Thấp.
+- Cụm WIC 1.310: wic reset 480 · wic reset utility 170 · wic reset tool 170 · tải wic reset 90 · wic reset epson 70 · key wic reset 50.
+- "wic reset + model" gần như 0 (L3210 = 10) → KHÔNG viết bài WIC riêng từng model; làm 1 trang trụ WIC + thêm mục "Reset bằng WIC" vào 10 trang model sẵn có.
+- Model chưa có trang mà có người tìm: L1250 50, L1300 50, L8050 40 (cạnh tranh TB), 1390 40, L360 20.
+- Không viết bài crack/keygen.
+
+**WIC đã cài** trên máy này: `C:\Program Files (x86)\WicReset\` (v5.97, bộ cài ở `D:\AUTOMATION\shared\tools\wicreset\`, Defender sạch, không chữ ký số).
+Ảnh màn hình chính lúc chưa cắm máy: `D:\AUTOMATION\shared\tools\wicreset\anh-chup\`. Chụp riêng cửa sổ WIC: `chup-cua-so-wic.ps1`.
+
+**Đã thử, không được:** máy in giả trong Windows (tên "EPSON L3110 Series") → WIC không nhận; WIC chỉ dò máy Epson thật qua USB/mạng.
+Nam Phong không có ảnh WIC (chỉ ảnh Adjustment Program + ảnh bìa logo NP) — không lấy sang vì trùng ảnh giữa 2 site.
+Không dùng AI sửa tên model vào ảnh.
+
+**Việc tiếp:** chủ shop chụp trên máy Epson thật bằng key `TRIAL` (nghe nói hạ bộ đếm về ~80%, 1 lần/máy — chưa kiểm trên trang chính thức):
+chọn máy → Read waste counters → nhập key → Reset → đọc lại. Có ảnh thì vẽ chú thích (skill `chu-thich-anh`) rồi viết trang trụ WIC.
+Lưu ý: Nam Phong có ~60 bài reset theo model, giẫm chân cụm reset của tinhocht.
+
+## 🖨️ Bài mới "hủy lệnh in / xóa lệnh in" (17/11/2026) — đã push (fb00dab, de9ef82)
+
+Phiên adsgoogle làm theo yêu cầu chủ shop ("đăng lên hitech đi"). Trang: `thu-thuat-tin-hoc/thu-thuat-may-in/cach-huy-lenh-in-xoa-lenh-may-in`,
+khai trong `data/pages-new.json` (4 quy trình, bảng "hủy trên máy in", 6 câu hỏi → FAQPage). Căn cứ từ khoá (Google Ads, toàn quốc):
+hủy lệnh in 1.000 · xóa lệnh in 880 · xóa lệnh máy in canon 2900 720 · hủy lệnh máy in 390 · xóa lệnh máy in 320, cạnh tranh Thấp;
+file `D:\AUTOMATION\adsgoogle\data\keywords\2026-11-17\TU-KHOA-MOI-theo-web.md`.
+
+- `tools/new-pages.js`: thêm trường tuỳ chọn `khiNaoTieuDe` (không khai thì vẫn là "Khi nào cần reset <model>").
+- **CHƯA có ảnh chụp màn hình**: lúc viết máy đang khoá màn hình nên không chụp được. Kế hoạch chủ shop đồng ý: tạo máy in ảo tên
+  "Canon LBP2900" (driver Microsoft Print To PDF), tạm dừng hàng chờ, gửi lệnh thử, chụp từng bước rồi khai `anh` cho trang; không chụp
+  màn hình Printer properties (lộ tên driver). Nhãn nút Windows 11 trong bài viết theo trí nhớ, chưa đối chiếu ảnh thật.
+- Chưa kiểm trên máy thật: Brother giữ nút Go ~2 giây để huỷ lệnh; Canon 2900 menu Job → Cancel Job trong cửa sổ trạng thái.
+
+**Cập nhật 17/11 tối — bài hủy lệnh in ĐÃ có 5 ảnh thật.** Chụp được dù máy khoá màn hình nhờ `D:\AUTOMATION\shared\tools\chup-cua-so.ps1`
+(PrintWindow từng cửa sổ; menu xổ là cửa sổ lớp `#32768`, mở bằng PostMessage WM_SYSCOMMAND/SC_KEYMENU rồi chụp riêng). Ghép + chú thích:
+`node tools/anh-man-hinh.js` (ảnh gốc ở `adsgoogle/data/sites/tinhocht/anh-huy-lenh-in/`). Máy in ảo "Canon LBP2900" (driver Print To PDF, cổng LPT1
+để lệnh kẹt thật) đã gỡ sau khi chụp. Chưa chụp được: trạng thái "Deleting" (lệnh xoá đi luôn) và thư mục spool\PRINTERS trong File Explorer.
+
+## 🖨️ 2 bài mới Canon G1010/G2010 (28/11/2026) — BẢN NHÁP TRÊN MÁY, CHƯA commit, CHƯA push
+
+Thuộc kế hoạch cụm máy màu: Nam Phong để nguyên, nhóm lỗi máy màu đặt ở tinhocht
+(xem `..\tinhocnamphong.net\_config\CHIEN-LUOC-CUM-MAY-MAU-2026-11.md` mục 10). Chủ shop bảo "viết đi" và gửi 3 ảnh máy G2010 thật.
+
+- `thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc` — 4 quy trình (in mẫu kiểm tra → làm sạch → làm sạch sâu → phun mực), bảng tra triệu chứng, 6 câu hỏi.
+- `thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi` — bảng 19 dòng: số lần nháy G1010 ↔ mã E/P G2010 ↔ mã hỗ trợ, 6 câu hỏi.
+- Nguồn kỹ thuật: Hướng dẫn trực tuyến Canon bản tiếng Việt (ij.manual.canon), đọc 28/11. Trang mã lỗi nằm ở
+  `/ij/webmanual/ErrorCode/G1010 series/VI/ERR/<mã>.html`. Canon KHÔNG ghép riêng P03/P05/P06/P09 với từng mã hỗ trợ → bảng ghi "Một mã P khác", đừng tự suy.
+- Kiểm trước khi viết (GSC 90 ngày): tinhocht và Nam Phong chỉ có trang reset G1010 (+ Nam Phong có trang 5B00, hạng 6–7); chưa web nào có bài "không ra mực" / "nháy đèn".
+- Ảnh: gốc ở `export/anh-goc/canon-g2010/` (không lên git), 3 ảnh chú thích `assets/img/p/canon-g2010-*.webp`. Ảnh là **G2010**, bài ghi rõ; chưa có ảnh G1010.
+- `tools/anh-chu-thich.js`: nhận `nguon` bắt đầu bằng `export/`; thêm tham số lọc tên (`node tools/anh-chu-thich.js canon-g2010`) — chạy lọc thì KHÔNG ghi đè `data/anh-chu-thich.json`. Lý do: 3 ảnh gốc Brother trong kho chotot đã mất, chạy không lọc sẽ làm rớt 3 mục đó khỏi JSON.
+- `tools/new-pages.js`: thêm `quyTrinh[].kieu = 'muc'` (các mục ngang hàng, không đánh "Bước n").
+- Đo trùng 5 từ liền: hai bài với nhau 14,7%; với trang reset G1010 ~14% (phần lớn là header/footer).
+- Chưa kiểm trên máy thật: nút bấm tiếp tục in của G2010 sau E02/E08 (bài ghi Black hoặc Color); chỗ mở IJ Printer Assistant Tool trên Windows.
+- Việc tiếp: chủ shop duyệt → `node tools/ngay-dang.js` sau commit → push. Chấm GSC sau 4 và 8 tuần kể từ ngày push.

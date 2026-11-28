@@ -18,5 +18,20 @@
   "ten": "epson-l1210-may-that",
   "alt": "Máy in phun Epson L1210 EcoTank đang in một bản ảnh màu khổ A4",
   "nguon": "epson-l1210/dot1/frame_1782455001869_1si5be_d1.jpg"
+ },
+ {
+  "ten": "canon-g2010-bang-dieu-khien-den-bao",
+  "alt": "Bảng điều khiển máy in Canon G2010: đèn ON, đèn Alarm, màn hình LCD hiện mã lỗi và các nút Setup, Stop, Black, Color",
+  "nguon": "export/anh-goc/canon-g2010/g2010-dong-nap.jpg"
+ },
+ {
+  "ten": "canon-g2010-nut-setup-lam-sach-dau-in",
+  "alt": "Các nút dùng để làm sạch đầu in trên máy Canon G2010: nút Setup, nút cộng, màn hình LCD và nút Black, Color",
+  "nguon": "export/anh-goc/canon-g2010/g2010-mo-nap-scan.jpg"
+ },
+ {
+  "ten": "canon-g2010-ben-trong-binh-muc-ong-dan",
+  "alt": "Bên trong máy in Canon G2010 khi mở nắp: bình mực đen bên trái, ba bình mực màu bên phải và bó ống dẫn mực chạy tới đầu in",
+  "nguon": "export/anh-goc/canon-g2010/g2010-ben-trong.jpg"
  }
 ]

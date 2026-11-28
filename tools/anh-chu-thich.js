@@ -67,6 +67,44 @@ const ANH = [
       { x: 82, y: 55, nhan: 'Cụm nút bấm — L1210 không có màn hình', ben: 'trai', xa: 22, khungY: 22 },
     ],
   },
+  /* Canon G2010 — ảnh chủ shop chụp máy thật tại tiệm 28/11/2026. Ảnh gốc ở export/anh-goc/canon-g2010/
+     (thư mục export/ không lên git). Cắt về khổ 16:9, tránh tem QR nội bộ dán trên nắp máy. */
+  {
+    ten: 'canon-g2010-bang-dieu-khien-den-bao',
+    nguon: 'export/anh-goc/canon-g2010/g2010-dong-nap.jpg',
+    cat: { left: 1120, top: 560, width: 2880, height: 1620 },
+    alt: 'Bảng điều khiển máy in Canon G2010: đèn ON, đèn Alarm, màn hình LCD hiện mã lỗi và các nút Setup, Stop, Black, Color',
+    nhan: [
+      { x: 70.7, y: 15.8, nhan: 'Đèn ON (nguồn)', ben: 'trai', xa: 14, khungY: 8 },
+      { x: 75.5, y: 24.9, nhan: 'Đèn Alarm (cảnh báo)', ben: 'trai', xa: 20, khungY: 20 },
+      { x: 76, y: 32.7, nhan: 'Màn hình LCD — hiện mã E.. / P..', ben: 'trai', xa: 20, khungY: 33 },
+      { x: 80, y: 47.5, nhan: 'Nút Stop', ben: 'trai', xa: 22, khungY: 47 },
+    ],
+  },
+  {
+    ten: 'canon-g2010-nut-setup-lam-sach-dau-in',
+    nguon: 'export/anh-goc/canon-g2010/g2010-mo-nap-scan.jpg',
+    cat: { left: 1040, top: 600, width: 2880, height: 1620 },
+    alt: 'Các nút dùng để làm sạch đầu in trên máy Canon G2010: nút Setup, nút cộng, màn hình LCD và nút Black, Color',
+    nhan: [
+      { x: 72.1, y: 32.3, nhan: '1. Nút Setup', ben: 'trai', xa: 16, khungY: 22 },
+      { x: 76.4, y: 49, nhan: '2. Nút + để chọn số', ben: 'trai', xa: 30, khungY: 58 },
+      { x: 74.3, y: 42, nhan: 'Số hiện ở màn hình LCD', ben: 'trai', xa: 18, khungY: 40 },
+      { x: 79.7, y: 64.2, nhan: '3. Nút Black hoặc Color', ben: 'trai', xa: 20, khungY: 76 },
+    ],
+  },
+  {
+    ten: 'canon-g2010-ben-trong-binh-muc-ong-dan',
+    nguon: 'export/anh-goc/canon-g2010/g2010-ben-trong.jpg',
+    cat: { left: 0, top: 500, width: 4000, height: 2250 },
+    alt: 'Bên trong máy in Canon G2010 khi mở nắp: bình mực đen bên trái, ba bình mực màu bên phải và bó ống dẫn mực chạy tới đầu in',
+    nhan: [
+      { x: 14, y: 35.6, nhan: 'Nắp bình mực đen (BK)', ben: 'phai', xa: 8, khungY: 7 },
+      { x: 65, y: 32.9, nhan: 'Bó ống dẫn mực tới đầu in', ben: 'trai', xa: 6, khungY: 25 },
+      { x: 92.5, y: 48, nhan: 'Nắp 3 bình mực màu', ben: 'trai', xa: 12, khungY: 60 },
+      { x: 14.5, y: 65.3, nhan: 'Cửa sổ xem mức mực', ben: 'phai', xa: 10, khungY: 80 },
+    ],
+  },
 ];
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -101,8 +139,10 @@ function veLopChuThich(w, h, nhan) {
 (async () => {
   fs.mkdirSync(RA, { recursive: true });
   const bienNhan = [];
+  const CHI = process.argv[2];
   for (const a of ANH) {
-    const src = path.join(KHO, a.nguon);
+    if (CHI && !a.ten.includes(CHI)) continue;
+    const src = a.nguon.startsWith('export/') ? path.join(__dirname, '..', a.nguon) : path.join(KHO, a.nguon);
     if (!fs.existsSync(src)) { console.log('  ✗ thiếu ảnh gốc: ' + a.nguon); continue; }
     // `cat` = cắt bớt trước khi thu nhỏ (ảnh quay dọc thì phải cắt lấy phần ngang cho vừa bài)
     let b = sharp(src);
@@ -120,6 +160,7 @@ function veLopChuThich(w, h, nhan) {
     console.log('  ✓ ' + a.ten + '.webp  ' + w + 'x' + h + '  ' + kb + ' KB  (' + a.nhan.length + ' chú thích)');
     bienNhan.push({ ten: a.ten, alt: a.alt, nguon: a.nguon });
   }
+  if (CHI) return console.log('(chạy lọc theo tên: không ghi lại data/anh-chu-thich.json)');
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'anh-chu-thich.json'),
     JSON.stringify(bienNhan, null, 1), 'utf8');
   console.log('\nĐã ghi data/anh-chu-thich.json (' + bienNhan.length + ' ảnh) — build-site dùng alt từ đây.');

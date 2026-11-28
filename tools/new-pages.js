@@ -258,6 +258,8 @@ function renderNewPage(p, prefix, cfg, pagesByPath) {
   /* Trang khai `quyTrinh` = có NHIỀU quy trình khác nhau trên cùng một máy (vd Brother: reset mực
      và reset drum là hai thao tác riêng, bấm nút khác nhau). Trang không khai thì giữ nguyên
      đường cũ một quy trình. */
+  /* quyTrinh[].kieu = 'muc': các mục trong đó là những TRƯỜNG HỢP ngang hàng (vd từng mã lỗi), không phải
+     chuỗi bước nối tiếp, nên không đánh số "Bước n" và không ghi "— n bước" ở tiêu đề. */
   const nhieuQuyTrinh = Array.isArray(p.quyTrinh) && p.quyTrinh.length > 0;
   const dauHieu = Array.isArray(p.dauHieu) ? p.dauHieu : p.hpChip
     ? ['Máy hiện thông báo “Toner low” hoặc “Replace toner” dù hộp mực vừa nạp đầy',
@@ -309,12 +311,12 @@ ${nhieuQuyTrinh ? '' : '\n      ' + anhQuyTrinh(p) + '\n'}
 
 ${nhieuQuyTrinh
     ? p.quyTrinh.map((q, qi) => `
-      <h2 id="quy-trinh-${qi + 1}">${esc(q.ten)} — ${q.buoc.length} bước</h2>
+      <h2 id="quy-trinh-${qi + 1}">${esc(q.ten)}${q.kieu === 'muc' ? '' : ' — ' + q.buoc.length + ' bước'}</h2>
       ${q.moTa ? '<p>' + q.moTa + '</p>' : ''}
       ${anhBai(p, prefix, qi + 1)}
       <ol class="steps">${q.buoc.map((b, i) => `
         <li id="qt${qi + 1}-buoc-${i + 1}">
-          <h3>Bước ${i + 1}: ${esc(b[0])}</h3>
+          <h3>${q.kieu === 'muc' ? '' : 'Bước ' + (i + 1) + ': '}${esc(b[0])}</h3>
           <p>${b[1]}</p>
         </li>`).join('')}
       </ol>${q.xong ? '\n      <p class="callout-note">' + q.xong + '</p>' : ''}`).join('\n')
@@ -361,7 +363,7 @@ function toBlocks(p) {
       // gắn tên quy trình vào từng bước: trang có 2 quy trình thì số bước lặp lại từ 1,
       // không nói rõ thì dữ liệu có cấu trúc đọc thành một chuỗi 10 bước liền mạch — sai.
       q.buoc.forEach((b, i) => blocks.push({
-        t: 'p', text: 'Bước ' + (i + 1) + ' (' + q.ten + '): ' + b[0] + '. ' + b[1].replace(/<[^>]+>/g, ''),
+        t: 'p', text: (q.kieu === 'muc' ? '' : 'Bước ' + (i + 1) + ' (' + q.ten + '): ') + b[0] + '. ' + b[1].replace(/<[^>]+>/g, ''),
       }));
     }
     cauHoi(p).forEach(f => {

@@ -1,7 +1,7 @@
 {
   "_help": "Ngày URL xuất hiện lần đầu trên bản tĩnh (commit đầu tiên thêm file). Sinh bởi tools/ngay-dang.js.",
   "_luu_y": "KHÔNG phải ngày viết bài gốc trên Google Sites — dữ liệu đó không còn. Xem đầu file tools/ngay-dang.js.",
-  "_sinh_luc": "2026-11-17",
+  "_sinh_luc": "2026-11-28",
   "trang": {
     "": "2026-07-28",
     "Phan-mem-reset-may-in": "2026-07-28",
@@ -156,6 +156,8 @@
     "thu-thuat-tin-hoc/thu-thuat-may-in/loi-toner-empty-drum-life-may-in-panasonic-1500": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-bi-nhoe-muc-tai-sao": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-brother-bi-ket-giay": "2026-09-17",
+    "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc": "2026-11-28",
+    "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi": "2026-11-28",
     "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-hp-bao-loi-supply-problem": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-in-ra-toan-giay-trang-tai-sao": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-in/nap-muc-may-in-hp-laser-107a-107w": "2026-07-28",
@@ -169,6 +171,7 @@
     "thu-thuat-tin-hoc/thu-thuat-may-in/tai-sao-may-in-brother-bi-mo-nguyen-nhan-va-tuyet-chieu": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-tinh/20-thu-thuat-excel-2013-cho-ke-toan": "2026-07-28",
     "thu-thuat-tin-hoc/thu-thuat-may-tinh/huong-dan-cai-dhat-tai-khoan-gmail-vao-outlook-2010": "2026-07-28",
+    "tmp": "2026-11-18",
     "zt-a": "2026-07-28",
     "zt-b": "2026-07-28"
   }

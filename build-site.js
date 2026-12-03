@@ -969,6 +969,22 @@ function bangThoiGianDiChuyen() {
          chưa tính thời gian làm việc tại chỗ — nạp mực xong thường mất thêm 15-20 phút.</p>`;
 }
 
+/* Hồ sơ Google Map "Mực in Hitech - Nạp mực, sửa máy in tận nơi" (79 Bắc Hải, CID 3399204240452265071).
+   Tên hồ sơ đổi theo bảng hiệu ngày 03/12/2026. Không ghi giờ ở đây: giờ trên Map (T2–T7 8–17h)
+   khác giờ ở chân trang, chủ shop chưa chốt. */
+const CUA_HANG_MAP = new Set(['sua-may-in-tai-hcm/sua-may-in-quan-10', 'home/nap-muc-may-in-quan-10']);
+function khoiCuaHangMap() {
+  return `
+      <section class="dia-ban cua-hang-map">
+        <h2>Cửa hàng Mực in Hitech ở 79 Bắc Hải, Quận 10</h2>
+        <p>Trên Google Maps, cửa hàng mang tên <strong>Mực in Hitech - Nạp mực, sửa máy in tận nơi</strong>,
+           số 79 Bắc Hải, phường Hòa Hưng (phường 15 cũ), Quận 10. Khách ở gần mang máy in hoặc hộp mực tới tiệm
+           làm lấy liền; ở xa thì gọi kỹ thuật tới tận nơi nạp mực, sửa máy in.</p>
+        <p><a href="https://www.google.com/maps?cid=3399204240452265071" target="_blank" rel="noopener">Xem đường tới cửa hàng trên Google Maps</a>
+           · <a href="https://search.google.com/local/writereview?placeid=ChIJKZgxvV8pdTERb6QoNz9mLC8" target="_blank" rel="noopener">Viết đánh giá cho Mực in Hitech</a></p>
+      </section>`;
+}
+
 function noiDungThem(p) {
   const o = THEM[p];
   if (!o || !o.khoi) return '';
@@ -1271,6 +1287,8 @@ function build() {
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới
          trang liên quan nhất, để Google thấy quan hệ mà không sinh đoạn trùng nhau */
       body += danCluster(page.path, prefix, PAGE_SET);
+      /* Hai trang Quận 10 gắn với hồ sơ Google Map của cửa hàng: nêu đúng tên hồ sơ + link Maps/đánh giá */
+      if (CUA_HANG_MAP.has(page.path)) body += khoiCuaHangMap();
       /* Trang dịch vụ theo quận: thêm hỏi–đáp riêng và khu vực giáp ranh (chỉ thêm, không sửa bài gốc) */
       const quan = quanCuaTrang(page.path);
       if (quan) {

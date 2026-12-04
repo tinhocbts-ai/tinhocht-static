@@ -49,8 +49,8 @@ function localBusiness(SITE_URL) {
     sameAs: biz.sameAs,
     openingHoursSpecification: [{
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '08:00', closes: '19:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+      opens: '08:00', closes: '17:00',
     }],
     priceRange: biz.priceRangeText,
     areaServed: biz.areaServed.map(a => ({ '@type': 'AdministrativeArea', name: a })),

@@ -31,7 +31,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf
    khách bấm quảng cáo xong còn đi xem bảng giá rồi mới gọi, cuộc gọi đó vẫn phải được tính. */
 function adsTag() {
   const a = cfg.ads;
-  if (!a || !a.gtagId) return '';
+  if (!a || !a.gtagId) return doiSoQC();
   return `<script async src="https://www.googletagmanager.com/gtag/js?id=${a.gtagId}"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -45,7 +45,59 @@ document.addEventListener('click', function (e) {
   var t = h.indexOf('tel:') === 0 ? '${a.sendToCall}' : h.indexOf('zalo.me') !== -1 ? '${a.sendToZalo}' : null;
   if (t) gtag('event', 'conversion', { send_to: t });
 }, true);
-</script>`;
+</script>
+${doiSoQC()}`;
+}
+/* 04/12/2026 — Số quảng cáo: khách đến từ quảng cáo (gclid/gbraid/wbraid) thấy hotline đổi thành cfg.qcSo (gọi + Zalo),
+   nhớ 90 ngày. Google/khách tự nhiên vẫn thấy hotline. Kèm ghi lượt bấm gọi/Zalo có gclid vào sổ calllog (site=tinhocht).
+   Mã giống mucintruongphat (_run/doi_so_gclid.mjs). Trang lp/ viết tay: chèn bản không calllog (lp đã có ads-calllog-v1). */
+const CALLLOG_POST = 'https://docs.google.com/forms/d/e/1FAIpQLSdGmtnssPys8M0fVDWWuhj4UcL1jr1DjIik_SqHUC5X_qh3XA/formResponse';
+function doiSoQC(calllog = true) {
+  const q = cfg.qcSo;
+  if (!q || !q.bat) return '';
+  return `<!-- tht-doi-so-gclid-v1 --><script>
+(function(){try{
+var SO_CU='${cfg.hotlineTel}',SO_QC='${q.tel}',NGAY=90,K='_tht_qc',KG='_ht_gclid';
+var qs=new URLSearchParams(location.search),g=qs.get('gclid'),b=qs.get('gbraid')||qs.get('wbraid')||qs.get('qc'),now=Date.now();
+if(g){try{localStorage.setItem(KG,JSON.stringify({g:g,t:now}));}catch(x){}}
+if(g||b){try{localStorage.setItem(K,String(now));sessionStorage.setItem(K,'1');}catch(x){}document.cookie=K+'=1;path=/;max-age='+(NGAY*86400)+';SameSite=Lax';}
+function laQC(){try{if(sessionStorage.getItem(K))return true;var t=+localStorage.getItem(K);if(t&&now-t<NGAY*864e5)return true;}catch(x){}return document.cookie.indexOf(K+'=1')>-1;}
+function gid(){try{var o=JSON.parse(localStorage.getItem(KG)||'null');if(!o||now-o.t>90*864e5)return'';return o.g;}catch(x){return'';}}
+if(laQC()){
+ var re1=/0934([ .]?)393[ .]?550/g,re2=/093([ .]?)439[ .]?3550/g;
+ var f=function(m,s){return '089'+s+'886'+s+'9964';};
+ var sua=function(t){return t.replace(re1,f).replace(re2,f);};
+ var doi=function(root){
+  if(!root)return;
+  if(root.nodeType===3){var v=root.nodeValue,n2=sua(v);if(n2!==v)root.nodeValue=n2;return;}
+  if(root.nodeType!==1||/^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT)$/.test(root.nodeName))return;
+  var as=root.querySelectorAll?[].slice.call(root.querySelectorAll('a[href]')):[],i,h;
+  if(root.nodeName==='A')as.push(root);
+  for(i=0;i<as.length;i++){h=as[i].getAttribute('href')||'';
+   if(h.indexOf('tel:')===0){if(h.replace(/[^0-9]/g,'').indexOf(SO_CU.slice(1))>-1)as[i].setAttribute('href','tel:'+SO_QC);}
+   else if(h.indexOf('zalo.me/'+SO_CU)>-1)as[i].setAttribute('href',h.replace(SO_CU,SO_QC));}
+  var w=document.createTreeWalker(root,4,null,false),n,l=[];
+  while(n=w.nextNode()){var p=n.parentNode?n.parentNode.nodeName:'';if(/^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT)$/.test(p))continue;if(/09/.test(n.nodeValue))l.push(n);}
+  for(i=0;i<l.length;i++){var v2=l[i].nodeValue,n3=sua(v2);if(n3!==v2)l[i].nodeValue=n3;}
+ };
+ new MutationObserver(function(ms){for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++)doi(ms[i].addedNodes[j]);}).observe(document.documentElement,{childList:true,subtree:true});
+ document.addEventListener('DOMContentLoaded',function(){doi(document.body);});
+}
+${calllog ? `if(window.__htCalllog)return;window.__htCalllog=1;
+var sent={};
+document.addEventListener('click',function(ev){
+ if(!ev.isTrusted)return;
+ var a=ev.target.closest?ev.target.closest('a[href^="tel:"],a[href*="zalo.me"]'):null;if(!a)return;
+ var kind=a.getAttribute('href').indexOf('tel:')===0?'goi':'zalo';
+ if(sent[kind])return;var gg=gid();if(!gg)return;sent[kind]=1;
+ var d=new FormData();
+ d.append('entry.1170266095',gg);d.append('entry.138633163',location.pathname);
+ d.append('entry.2050608494',new Date().toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}));
+ d.append('entry.1058356040','tinhocht');d.append('entry.1645863857',kind);
+ fetch('${CALLLOG_POST}',{method:'POST',mode:'no-cors',body:d,keepalive:true});
+},true);` : ''}
+}catch(x){}})();
+</script><!-- /tht-doi-so-gclid-v1 -->`;
 }
 const NOINDEX = process.env.NOINDEX !== '0'; // demo github.io: noindex; gắn domain thật -> NOINDEX=0
 /* Đường dẫn các trang có nội dung thật sự khác so với lần dựng trước (dùng cho lastmod sitemap).
@@ -77,6 +129,9 @@ const fixPhones = s => String(s)
   /* 14/11/2026: hai số cũ còn sót trên trang reset Epson L3150 (mục "Về chúng tôi") */
   .replace(/0932[\s.\-]*764[\s.\-]*482/g, cfg.hotlineDisplay)
   .replace(/0775[\s.\-]*168[\s.\-]*841/g, cfg.zaloDisplay)
+  /* 04/12/2026: 089 886 9964 thành số QUẢNG CÁO (chỉ hiện qua doiSoQC khi có gclid) → nội dung cũ ghi số này quy về hotline. */
+  .replace(/0898869964/g, cfg.hotlineTel)
+  .replace(/089[\s.\-]*886[\s.\-]*9964/g, cfg.hotlineDisplay)
   .replace(/0981319853|0898860052|0915510203/g, cfg.hotlineTel);
 const esc = s => fixPhones(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const encPath = p => p.split('/').map(encodeURIComponent).join('/');
@@ -642,7 +697,7 @@ function metaDescOf(page) {
 function ogTags({ title, desc, url, image, prefix }) {
   return [
     `<meta property="og:type" content="${url === SITE_URL + '/' ? 'website' : 'article'}">`,
-    `<meta property="og:site_name" content="Tin Học HT">`,
+    `<meta property="og:site_name" content="Mực In Hitech">`,
     `<meta property="og:locale" content="vi_VN">`,
     `<meta property="og:title" content="${esc(title)}">`,
     `<meta property="og:description" content="${esc(desc)}">`,

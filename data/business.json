@@ -1,7 +1,9 @@
 {
   "_help": "Hồ sơ doanh nghiệp dùng để sinh dữ liệu có cấu trúc (JSON-LD) cho Google và các trợ lý AI. Sửa ở đây rồi chạy 'node build-site.js'.",
 
-  "name": "Mực In Hitech Quận 10",
+  "name": "Mực In Hitech",
+  "_name": "04/12/2026: bỏ \"Quận 10\" khỏi tên — tên site Google hiện trên mọi kết quả, khách quận xa thấy \"Quận 10\" tưởng ở xa không gọi. Khớp tên hồ sơ Map \"Mực in Hitech - ...\".",
+  "alternateName": ["Tin Học Hitech", "Hitech"],
   "legalName": "Công Ty TNHH TMDV Tin Học Hi-Tech",
   "taxID": "0315587367",
   "description": "Nạp mực máy in tận nơi, sửa máy in tại nhà và sửa máy tính tại TP.HCM. Có mặt trong 20–30 phút, bảo hành đến hết mực.",

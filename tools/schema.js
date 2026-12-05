@@ -118,7 +118,7 @@ function buildSchema(opts) {
     graph.push(localBusiness(SITE_URL));
     graph.push({
       '@type': 'WebSite', '@id': SITE_ID(SITE_URL), url: SITE_URL + '/',
-      name: biz.name, publisher: { '@id': ORG_ID(SITE_URL) }, inLanguage: 'vi-VN',
+      name: biz.name, alternateName: biz.alternateName, publisher: { '@id': ORG_ID(SITE_URL) }, inLanguage: 'vi-VN',
     });
   } else {
     graph.push({ '@type': 'WebPage', '@id': url + '#page', url, name: title,
@@ -140,7 +140,7 @@ function buildSchema(opts) {
     });
     graph.push({
       '@type': 'WebSite', '@id': SITE_ID(SITE_URL), url: SITE_URL + '/',
-      name: biz.name, publisher: { '@id': ORG_ID(SITE_URL) }, inLanguage: 'vi-VN',
+      name: biz.name, alternateName: biz.alternateName, publisher: { '@id': ORG_ID(SITE_URL) }, inLanguage: 'vi-VN',
     });
   }
 

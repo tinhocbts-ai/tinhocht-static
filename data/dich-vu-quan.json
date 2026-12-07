@@ -494,6 +494,1238 @@
         ]
       ],
       "lanCan": "Thợ phụ trách Tân Phú cũng nhận sửa máy in ở các quận sát bên. Khách ở giáp ranh bấm khu vực gần mình:"
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-quan-1",
+      "loai": "sua-may-in",
+      "quan": "quan-1",
+      "title": "Sửa Máy In Quận 1 Tận Nơi — Máy Văn Phòng, In Mạng, Scan",
+      "desc": "Sửa máy in tận nơi Quận 1 cho văn phòng cao ốc, khách sạn: máy in mạng mất kết nối, scan to email lỗi, kẹt giấy in 2 mặt. Báo giá trước, có hoá đơn VAT.",
+      "h1": "Sửa máy in tại văn phòng Quận 1 — máy đa năng, máy in mạng dùng chung, làm cả ngoài giờ",
+      "moBai": [
+        "Ở Quận 1, máy in thường nằm trên tầng cao một toà nhà đường Lê Duẩn, sau quầy lễ tân khách sạn gần chợ Bến Thành, hay trong phòng nhỏ của một đại lý du lịch. Cả chục người gửi lệnh vào một máy đa năng, nên máy rớt mạng là cả phòng ngồi chờ. Thợ Mực In Hitech đi từ cửa hàng 79 Bắc Hải, Quận 10, thường <strong>khoảng 15–20 phút tuỳ giờ kẹt xe</strong>, sửa ngay tại chỗ đặt máy.",
+        "Máy hay gặp ở khu này: HP LaserJet Pro MFP, Canon imageCLASS, Brother MFC, máy Ricoh và Fuji Xerox cỡ văn phòng nhỏ, khổ A4 lẫn A3, có in – scan – photo và cắm mạng LAN hoặc wifi. Thợ xem máy, <strong>báo rõ tiền công và linh kiện trước</strong>, bên công ty duyệt rồi mới bắt tay làm."
+      ],
+      "cungQuanDan": "Văn phòng ở Quận 1 cần thêm việc khác thì gọi chung một số:",
+      "cungQuan": [
+        {
+          "path": "home/nap-muc-may-in-quan-1",
+          "anchor": "nạp mực máy in Quận 1"
+        },
+        {
+          "path": "sua-may-tinh-tan-noi/sua-may-tinh-quan-1",
+          "anchor": "sửa máy tính tại nhà Quận 1"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Lỗi máy in văn phòng hay gặp ở Quận 1 và cách thợ xử lý"
+        },
+        {
+          "t": "p",
+          "text": "Máy in trong cao ốc ít khi hỏng kiểu tiệm photo chạy cả ngàn tờ mỗi ngày. Phần lớn ca gọi ở Quận 1 dính tới mạng, tính năng scan và bộ in hai mặt:"
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Thợ làm gì",
+            "Tại chỗ hay mang về"
+          ],
+          "rows": [
+            [
+              "Cả phòng gửi lệnh không ra, máy tính báo Offline, riêng một máy cắm USB vẫn in",
+              "Router cấp IP mới cho máy in, driver trên các máy tính vẫn trỏ IP cũ",
+              "Đặt IP tĩnh cho máy in, sửa lại cổng in trên từng máy tính trong phòng",
+              "Tại chỗ, 20–40 phút tuỳ số máy tính"
+            ],
+            [
+              "Máy in wifi lúc in được lúc không, hay rớt sau giờ trưa",
+              "Sóng yếu ở góc phòng, máy in vào chế độ ngủ sâu, đổi mật khẩu wifi mà chưa khai lại",
+              "Kết nối lại wifi, tắt ngủ sâu, khuyên chuyển sang dây LAN nếu gần ổ mạng",
+              "Tại chỗ, 15–30 phút"
+            ],
+            [
+              "Scan to email báo lỗi gửi, scan về thư mục máy tính không thấy file",
+              "Mật khẩu email đổi, máy chủ mail chặn đăng nhập; thư mục chia sẻ mất quyền sau khi cập nhật Windows",
+              "Cấu hình lại SMTP hoặc tài khoản gửi, tạo lại thư mục chia sẻ và tài khoản quét",
+              "Tại chỗ, 20–40 phút"
+            ],
+            [
+              "In 2 mặt kẹt ở mặt sau, tờ giấy nhăn hoặc gập mép",
+              "Bộ đảo giấy bẩn, bánh xe duplex mòn, giấy để trong phòng máy lạnh bị ẩm cong",
+              "Vệ sinh đường đảo giấy, thay bánh xe mòn, hướng dẫn cách bảo quản giấy",
+              "Tại chỗ là chính; bộ duplex gãy mang về 1–2 ngày"
+            ],
+            [
+              "Khay giấy phụ hoặc khay tay kéo giấy xéo, in lệch lề",
+              "Thanh chặn giấy lỏng, bánh kéo khay phụ chai, khay bị kéo mạnh gãy ngàm",
+              "Chỉnh lại thanh chặn, thay bánh kéo hoặc ngàm khay",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Vừa thay hộp mực, máy báo lỗi trống, không nhận hộp hoặc báo hết mực",
+              "Bộ đếm chưa reset, chip hộp không hợp, tiếp điểm trống bẩn",
+              "Reset bộ đếm mực và trống theo đúng đời máy, thay chip hoặc vệ sinh tiếp điểm",
+              "Tại chỗ, 10–20 phút"
+            ],
+            [
+              "Photo, scan ra vệt đen dọc dù in từ máy tính vẫn sạch",
+              "Kính quét hoặc dải kính của khay nạp bản gốc (ADF) dính bút xoá, băng keo",
+              "Lau kính quét và dải kính ADF, kiểm tra con lăn khay nạp bản gốc",
+              "Tại chỗ, 10–15 phút"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Thợ đi Quận 1 mang sẵn dây mạng, máy tính có driver các hãng, bánh kéo giấy và chip của các dòng HP, Canon, Brother phổ biến. Máy Ricoh, Fuji Xerox khổ A3 thì nên đọc trước mã máy và mã lỗi để thợ chuẩn bị đúng linh kiện."
+        },
+        {
+          "t": "h2",
+          "text": "Sửa máy trong cao ốc: thủ tục ra vào và giờ làm"
+        },
+        {
+          "t": "p",
+          "text": "Sửa trong toà nhà văn phòng khác hẳn sửa nhà dân. Công ty chỉ cần báo trước vài thông tin:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Đăng ký ra vào với bảo vệ toà nhà.</strong> Gửi qua Zalo tên công ty, tầng, người liên hệ; thợ gửi lại họ tên, số căn cước để lễ tân đăng ký khách. Toà nào bắt đi thang hàng khi mang dụng cụ thì thợ đi thang hàng.",
+            "<strong>Làm vào giờ trưa hoặc ngoài giờ hành chính</strong> nếu không muốn cắt ngang công việc: 12:00–13:00, sau 17:30, hoặc sáng thứ 7. Kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật khi đã hẹn trước.",
+            "<strong>Cần người có quyền vào router hoặc máy chủ</strong> khi sửa lỗi in mạng, scan về thư mục. Nếu công ty có bộ phận IT riêng, thợ làm cùng IT để không đụng vào cấu hình khác.",
+            "<strong>Máy nặng không phải khiêng đi.</strong> Máy đa năng A3 ở hành lang hay phòng chung đều sửa tại chỗ."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Chi phí, hoá đơn VAT và hợp đồng bảo trì"
+        },
+        {
+          "t": "p",
+          "text": "Sửa máy in không có giá cố định, vì cùng là kẹt giấy nhưng máy MFP khổ A4 và máy A3 có bộ đảo giấy thay linh kiện khác nhau rất xa. Cách tính áp dụng cho văn phòng Quận 1:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Tư vấn qua điện thoại, Zalo không mất tiền.</strong> Nhiều ca rớt mạng, cài driver cho nhân viên mới, thợ hướng dẫn qua điện thoại hoặc điều khiển từ xa là xong.",
+            "<strong>Báo giá trước khi làm</strong>, tách riêng tiền công và từng linh kiện. Người duyệt chi bên công ty đồng ý thì thợ mới thay.",
+            "<strong>Nạp mực đi kèm tính theo bảng giá niêm yết</strong>, không cộng thêm vì đã có thợ tại văn phòng.",
+            "<strong>Xuất hoá đơn VAT</strong> theo thông tin công ty; khách quen có thể <strong>gom công nợ theo tháng</strong>, thanh toán chuyển khoản một lần.",
+            "<strong>Hợp đồng bảo trì định kỳ</strong> cho văn phòng nhiều máy: thợ ghé theo lịch, vệ sinh, kiểm tra mực, trống, bánh kéo giấy, xử lý sớm trước khi máy dừng giữa ngày.",
+            "<strong>Bảo hành</strong>: linh kiện thay mới bảo hành 1–3 tháng tuỳ loại, ghi trên phiếu dịch vụ."
+          ]
+        },
+        {
+          "t": "plink",
+          "truoc": "Văn phòng cần thêm một máy dự phòng hoặc thay máy đã quá đời, tham khảo",
+          "path": "ban-may-in-cu-gia-re/may-in-cu-dang-ban",
+          "anchor": "danh sách máy in cũ đang bán có ảnh và giá",
+          "sau": "— máy đã kiểm tra kỹ, giao và cài sẵn vào mạng văn phòng."
+        },
+        {
+          "t": "h2",
+          "text": "Các bước từ lúc gọi tới lúc máy in chạy lại"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Nhắn Zalo tên máy, mã lỗi và địa chỉ toà nhà",
+              "Chụp màn hình máy in hoặc tờ in lỗi, ghi tầng, tên toà nhà và giờ có thể làm."
+            ],
+            [
+              "Thống nhất giờ và đăng ký khách với toà nhà",
+              "Chốt giờ trưa, cuối ngày hay cuối tuần; thợ gửi thông tin để công ty đăng ký với bảo vệ."
+            ],
+            [
+              "Kiểm tra máy và đường mạng, báo giá",
+              "Thợ in trang cấu hình mạng, xem IP, thử scan, mở đường giấy và hộp mực. Lỗi nằm ở đâu thì nói rõ, kèm giá công và linh kiện."
+            ],
+            [
+              "Sửa và thử từ nhiều máy tính trong phòng",
+              "Xong phần máy in, thợ gửi lệnh in và scan thử từ vài máy tính của nhân viên, không chỉ máy của người gọi, để chắc cả phòng dùng lại được."
+            ],
+            [
+              "Bàn giao phiếu, ghi chú cấu hình",
+              "Phiếu ghi lỗi, linh kiện thay, hạn bảo hành, kèm IP máy in và tên thư mục scan để lần sau dễ tra. Hoá đơn VAT gửi qua email công ty."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Vài việc văn phòng tự xử lý được trước khi gọi"
+        },
+        {
+          "t": "p",
+          "text": "Người làm hành chính có thể thử mấy bài hướng dẫn dưới đây. Nhiều ca máy không in, máy mới chưa có driver, máy báo trống sau khi nạp mực tự làm được trong vài phút."
+        },
+        {
+          "t": "links",
+          "dan": "Bài hướng dẫn hợp với máy in văn phòng ở Quận 1:",
+          "items": [
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-sua-loi-may-in-khong-in-dhuoc",
+              "anchor": "Máy in không in được — xem hàng đợi in và cổng kết nối"
+            },
+            {
+              "path": "home/ho-tro-cai-dat-driver-may-in-mien-phi",
+              "anchor": "Nhờ cài driver máy in miễn phí cho máy tính nhân viên mới"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/hướng-dẫn-cài-đặt-điện-thoại-với-máy-in-wifi",
+              "anchor": "In từ điện thoại qua máy in wifi trong văn phòng"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/hướng-dẫn-cài-đặt-in-2-mặt-cho-máy-canon-3300",
+              "anchor": "Cài chế độ in hai mặt trên driver Canon"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/tai-sao-phai-thay-drum-may-in-khi-nap-muc-lan-dau",
+              "anchor": "Vì sao máy báo thay trống sau lần nạp mực đầu"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/reset-may-in-brother-mfc-l2701dw",
+              "anchor": "Reset mực máy đa năng Brother MFC-L2701DW"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Đừng tự đổi IP trên router hay xoá cổng in khi không rõ cấu hình: sai một chỗ là cả phòng mất in. Gửi ảnh màn hình lỗi qua Zalo 0934 393 550 để thợ xem trước."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực nhận sửa máy in tận nơi trong Quận 1",
+        "mo": "Cửa hàng 79 Bắc Hải (Quận 10) cách trung tâm Quận 1 khoảng 4,5 km; thợ tới mất chừng 15–20 phút tuỳ giờ kẹt xe, giờ cao điểm quanh Hàm Nghi, Nguyễn Thị Minh Khai có thể lâu hơn. Từ 07/2025 khu này thuộc các phường Sài Gòn, Bến Thành, Tân Định, Cầu Ông Lãnh — tìm theo tên quận cũ hay tên phường mới đều là một khu.",
+        "ket": "Văn phòng quanh Bitexco và khu Lê Duẩn, khách sạn gần chợ Bến Thành, đại lý du lịch, shop thời trang dọc Đồng Khởi, Lê Lợi, phố đi bộ Nguyễn Huệ, công ty nhỏ quanh chợ Tân Định đều nhận, không tính phí đi lại. Cửa hàng mở thứ 2 đến thứ 7, 8:00–17:00; sửa tận nơi ngoài giờ và chủ nhật thì hẹn trước."
+      },
+      "faqTieuDe": "Câu hỏi văn phòng Quận 1 hay hỏi khi gọi sửa máy in",
+      "faq": [
+        [
+          "Có sửa vào giờ nghỉ trưa hoặc sau giờ làm để không ảnh hưởng nhân viên không?",
+          "Có. Văn phòng Quận 1 thường hẹn 12:00–13:00, sau 17:30 hoặc thứ 7. Kỹ thuật tận nơi làm cả chủ nhật nếu hẹn trước. Báo giờ qua Zalo 0934 393 550 để thợ xếp lịch và đăng ký với toà nhà."
+        ],
+        [
+          "Máy in mạng tự dưng cả phòng không in được, chỉ máy cắm dây vẫn in, là lỗi gì?",
+          "Phần lớn là máy in bị đổi địa chỉ IP sau khi router khởi động lại hoặc cúp điện. Thợ đặt IP cố định cho máy in và sửa cổng in trên các máy tính, thường xong trong 20–40 phút tuỳ số máy."
+        ],
+        [
+          "Scan to email trước chạy tốt, giờ báo lỗi gửi thì sửa tại chỗ được không?",
+          "Được. Thường do đổi mật khẩu email hoặc nhà cung cấp mail siết bảo mật. Thợ cấu hình lại tài khoản gửi, hoặc chuyển sang scan về thư mục chung nếu công ty muốn."
+        ],
+        [
+          "Công ty có được xuất hoá đơn VAT và trả theo công nợ tháng không?",
+          "Có. Gửi thông tin xuất hoá đơn khi đặt lịch, hoá đơn gửi qua email. Văn phòng sửa thường xuyên hoặc có nhiều máy có thể gom công nợ cuối tháng, chuyển khoản một lần."
+        ],
+        [
+          "Văn phòng nhiều máy in có ký hợp đồng bảo trì định kỳ được không?",
+          "Được. Thợ ghé theo lịch thống nhất, vệ sinh máy, kiểm tra mực, trống, bánh kéo giấy, kết nối mạng. Chi phí tính theo số máy và tần suất ghé, báo trước khi ký."
+        ],
+        [
+          "Vừa thay hộp mực mà máy báo lỗi trống hoặc không nhận hộp thì sao?",
+          "Thường máy chưa được reset bộ đếm, chip hộp không khớp đời máy hoặc tiếp điểm bẩn. Thợ xử lý tại chỗ trong 10–20 phút; nếu trống đã mòn thật thì báo giá thay trống trước."
+        ]
+      ],
+      "lanCan": "Thợ chạy tuyến Quận 1 cũng nhận sửa máy in ở các quận giáp ranh. Văn phòng ở gần đó bấm vào khu vực của mình:"
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-quan-3",
+      "loai": "sua-may-in",
+      "quan": "quan-3",
+      "title": "Sửa Máy In Quận 3 Tại Nhà — Văn Phòng, Trung Tâm, Phòng Khám",
+      "desc": "Sửa máy in tận nơi Quận 3 cho văn phòng, trung tâm ngoại ngữ, phòng khám: máy nóng, giấy nhăn, kéo nhiều tờ, in đề thi lem mực. Báo giá trước khi làm.",
+      "h1": "Sửa máy in tại nhà Quận 3 cho văn phòng, trung tâm và trường học in nhiều mỗi ngày",
+      "moBai": [
+        "Ở Quận 3, máy in hỏng thường không nằm trong nhà dân mà trong văn phòng nhà phố trên Nam Kỳ Khởi Nghĩa, phòng công chứng gần Võ Văn Tần, trung tâm luyện thi quanh chợ Bàn Cờ hay phòng khám tư dọc Điện Biên Phủ. Những chỗ này in hồ sơ, hợp đồng, đề kiểm tra cả ngày trên một chiếc laser trắng đen nhỏ, nên máy mòn nhanh hơn nhiều so với công suất hãng tính. Gọi <strong>0934 393 550</strong>, thợ Mực In Hitech từ cửa hàng 79 Bắc Hải (Quận 10) qua tới nơi <strong>khoảng 10–15 phút</strong>, tuỳ giờ kẹt xe.",
+        "Máy hay gặp nhất ở khu này là Canon LBP 2900, 6030, 6230, HP 107, M211, M404, Brother HL-L2321D, L2366DW và máy photo dùng in đề. Thợ mở máy kiểm tra, nói rõ hỏng chỗ nào, <strong>báo tiền công và linh kiện trước</strong>; chủ văn phòng đồng ý thì mới bắt tay sửa."
+      ],
+      "cungQuanDan": "Văn phòng ở Quận 3 gọi một số 0934 393 550 cho cả ba việc:",
+      "cungQuan": [
+        {
+          "path": "home/nap-muc-may-in-quan-3",
+          "anchor": "bơm mực máy in Quận 3"
+        },
+        {
+          "path": "sua-may-tinh-tan-noi/sua-may-tinh-quan-3",
+          "anchor": "sửa máy tính tại nhà Quận 3"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Máy in chạy cả ngày hay hỏng kiểu gì"
+        },
+        {
+          "t": "p",
+          "text": "Một chiếc LBP 2900 ở nhà in vài chục trang một tuần có thể dùng mười năm. Cùng chiếc máy đó đặt ở trung tâm ngoại ngữ, mỗi sáng in vài trăm trang bài tập, thì sau một hai năm bắt đầu giở chứng: thân máy nóng ran, giấy ra cong như lá chuối, tiếng kêu lạch cạch to dần. Bảng dưới gom những lỗi thợ gặp nhiều nhất ở các chỗ in khối lượng lớn tại Quận 3."
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Thợ làm gì",
+            "Tại chỗ hay mang về"
+          ],
+          "rows": [
+            [
+              "Máy nóng hầm, in được vài chục tờ thì chậm hẳn hoặc tự dừng",
+              "Quạt tản nhiệt bám bụi giấy, cảm biến nhiệt lô sấy bẩn, máy đặt sát tường không thoát hơi",
+              "Vệ sinh quạt và khoang sấy, kiểm tra cảm biến nhiệt, hướng dẫn kê lại chỗ đặt máy",
+              "Tại chỗ, khoảng 30 phút"
+            ],
+            [
+              "Tờ in ra nhăn góc, cong vênh, xếp không thẳng chồng",
+              "Lô ép (lô cao su) chai cứng, áp lực hai bên lô sấy lệch nhau",
+              "Thay lô ép, cân lại lò xo ép hai đầu",
+              "Máy nhỏ tại chỗ; lò sấy rời mang về 1 ngày"
+            ],
+            [
+              "Nửa trang đậm, nửa trang nhạt, có vệt mờ lặp theo chu kỳ",
+              "Lô sấy mòn một đoạn, bao lụa rách hoặc dính mực cháy",
+              "Thay bao lụa, đánh lại hoặc thay lô sấy",
+              "Thường tại chỗ 30–45 phút"
+            ],
+            [
+              "Mùa nồm ẩm máy kéo hai ba tờ dính vào nhau, đếm thiếu bộ đề",
+              "Giấy hút ẩm dính nhau, bánh kéo và miếng đệm tách giấy đã trơn",
+              "Thay bánh kéo, miếng đệm; chỉ cách bảo quản giấy và xoè giấy trước khi nạp",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Đề thi in ra lem, quẹt tay là nhoè, chữ có bóng mờ",
+              "Mực nạp sai loại với máy, nhiệt sấy không đủ, trống đã mòn",
+              "Đổ đúng loại mực theo model, kiểm tra nhiệt sấy, thay trống nếu cần",
+              "Tại chỗ, 20–40 phút"
+            ],
+            [
+              "Máy kêu rít hoặc lạch cạch to khi kéo giấy",
+              "Bánh răng hộp số mòn hoặc mẻ răng, trục khô dầu",
+              "Tra mỡ chuyên dụng, thay bánh răng mòn",
+              "Có sẵn bánh răng thì tại chỗ; không thì mang về"
+            ],
+            [
+              "In hai mặt bị kẹt ở khe đảo giấy (Brother L2366DW, HP M404)",
+              "Bánh đảo mặt bẩn, cảm biến giấy khe sau kẹt vụn giấy",
+              "Vệ sinh đường đảo mặt, thay bánh đảo nếu mòn",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Máy in qua mạng LAN, wifi lúc được lúc không, cả phòng không in được",
+              "Máy đổi địa chỉ IP sau khi cúp điện, router gán lại IP",
+              "Đặt IP cố định cho máy in, cài lại cổng in trên từng máy tính",
+              "Tại chỗ, 15–30 phút tuỳ số máy"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Thợ đi Quận 3 thường mang sẵn <strong>bao lụa, lô ép, bánh kéo giấy, gạt mực và trống</strong> cho Canon 2900/6030, HP 107/M211 và Brother 2321D, vì đây là những chiếc máy chiếm phần lớn bàn làm việc trong khu. Model ít gặp hơn thì thợ hẹn lại lần hai, thường trong ngày hôm sau."
+        },
+        {
+          "t": "h2",
+          "text": "Mùa thi, đầu năm học: máy không được phép nằm"
+        },
+        {
+          "t": "p",
+          "text": "Trung tâm luyện thi và trường học trong quận có hai đợt in dồn dập: đầu năm học (giáo trình, phiếu đăng ký) và trước mỗi kỳ kiểm tra (đề, phiếu trả lời). Đúng lúc đó máy hỏng là cả trung tâm chạy đi photo ngoài. Vài cách thợ hay làm cho khách ở khu này:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Hẹn giờ không làm gián đoạn lớp học.</strong> Thợ tới buổi trưa khi lớp nghỉ, hoặc sau giờ học buổi tối; chủ nhật cũng làm nếu hẹn trước.",
+            "<strong>Máy tạm khi phải mang máy về.</strong> Nếu lỗi nặng cần đem về xưởng, hãy hỏi trước khi thợ tới: cửa hàng có máy laser cũ đang sẵn thì cho mượn dùng tạm, tuỳ máy đang có, không phải lúc nào cũng còn.",
+            "<strong>Bảo trì trước kỳ cao điểm.</strong> Vệ sinh khoang sấy, kiểm tra bao lụa, bánh kéo giấy, thay linh kiện sắp mòn trước một hai tuần, đỡ cảnh hỏng giữa đêm in đề.",
+            "<strong>Đổ mực một lượt cho cả dãy máy</strong> theo bảng giá niêm yết, thợ đã có mặt thì làm luôn, không cộng thêm phí đi lại."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Tiền sửa được tính ra sao"
+        },
+        {
+          "t": "p",
+          "text": "Văn phòng luật, kế toán hay phòng khám thường cần biết trước số tiền để duyệt chi. Cửa hàng không đưa ra một con số chung cho mọi máy, vì thay bao lụa Canon 2900 và thay lò sấy HP M404 khác nhau rất xa. Cách làm cụ thể như sau:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Gọi hoặc nhắn Zalo <strong>0934 393 550</strong> kèm ảnh tờ in lỗi và tên máy: tư vấn miễn phí, lỗi mạng hay driver nhiều khi chỉnh từ xa được luôn.",
+            "Thợ tới kiểm tra, <strong>báo riêng tiền công và tiền từng linh kiện</strong>; khách đồng ý mới làm, không đồng ý thì thôi, không tính phí kiểm tra.",
+            "Máy đã quá đời, tiền sửa gần bằng mua máy khác thì thợ nói thẳng để chủ văn phòng tự quyết.",
+            "Linh kiện thay mới <strong>bảo hành 1–3 tháng tuỳ loại</strong>, ghi trên phiếu dịch vụ. Cần hoá đơn VAT hay thanh toán cuối tháng thì báo khi hẹn."
+          ]
+        },
+        {
+          "t": "plink",
+          "truoc": "Nếu máy đã chạy quá tải nhiều năm và tính đổi máy, tham khảo",
+          "path": "ban-may-in-cu-gia-re/may-in-cu-dang-ban",
+          "anchor": "các máy in cũ đang có sẵn ở cửa hàng",
+          "sau": "— máy laser đã kiểm tra, có ảnh thật, giao lắp tận nơi trong Quận 3."
+        },
+        {
+          "t": "h2",
+          "text": "Một lần gọi sửa ở Quận 3 diễn ra thế nào"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Báo tên máy và chụp tờ in lỗi",
+              "Tên model in trên mặt trước hoặc nắp máy. Kể thêm máy in khoảng bao nhiêu trang một ngày, lỗi xuất hiện từ khi nào; thông tin này giúp thợ đoán đúng linh kiện cần mang."
+            ],
+            [
+              "Hẹn giờ hợp với lịch văn phòng",
+              "Giờ hành chính, buổi trưa, sau giờ học hay chủ nhật đều được, chỉ cần hẹn trước. Thợ chạy từ Quận 10 qua khoảng 10–15 phút."
+            ],
+            [
+              "Kiểm tra, in thử, báo giá",
+              "Mở máy xem lô sấy, bao lụa, bánh kéo giấy, hộp mực; in vài trang test liên tục để xem máy có nóng, nhăn hay kéo đôi không. Sau đó báo giá công và linh kiện."
+            ],
+            [
+              "Sửa rồi chạy thử đúng việc của khách",
+              "Không chỉ in một trang test: thợ cho máy chạy liền một xấp, đúng loại giấy và đúng file khách hay in, để chắc máy chịu được khối lượng thật."
+            ],
+            [
+              "Ghi phiếu và dặn lịch bảo trì",
+              "Phiếu ghi lỗi, linh kiện đã thay, thời hạn bảo hành. Máy in nhiều thì thợ ghi luôn mốc nên kiểm tra lần sau, ví dụ đầu học kỳ tới."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Tự xử lý vài lỗi nhỏ trong lúc chờ thợ"
+        },
+        {
+          "t": "p",
+          "text": "Văn phòng có người rành máy một chút có thể tự gỡ một số lỗi theo các bài hướng dẫn dưới đây. Lỗi nằm ở lô sấy, bánh răng hay bao lụa thì đừng tự tháo, rất dễ gãy lẫy nhựa."
+        },
+        {
+          "t": "links",
+          "dan": "Bài hướng dẫn hợp với máy in làm việc nặng:",
+          "items": [
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/máy-in-bị-nhòe-mực-tại-sao",
+              "anchor": "Vì sao bản in bị nhoè mực và cách kiểm tra"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/sua-loi-may-in-hay-bi-ket-giay",
+              "anchor": "Sửa lỗi máy in hay bị kẹt giấy"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/hộp-mực-máy-in-17a18a19a-bị-lem-tại-sao",
+              "anchor": "Hộp mực 17A, 18A, 19A in bị lem — nguyên nhân"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/sua-loi-may-in-brother-hl-l2321d-nhay-4",
+              "anchor": "Brother HL-L2321D nháy 4 đèn — cách xử lý"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/sua-may-in-hp-107a-107w",
+              "anchor": "Sửa máy in HP 107A, 107W các lỗi hay gặp"
+            },
+            {
+              "path": "sua-may-in-tai-hcm/ve-sinh-may-in-tan-noi",
+              "anchor": "Vệ sinh, bảo dưỡng máy in tận nơi"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Mẹo cho mùa nồm: để ram giấy trong túi kín, đừng đặt sát cửa sổ hay máy lạnh; trước khi nạp vào khay thì xoè xấp giấy cho tơi. Chừng đó đã bớt hẳn cảnh máy kéo đôi tờ khi in đề."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực thợ nhận sửa máy in trong Quận 3",
+        "mo": "Cửa hàng ở 79 Bắc Hải (Quận 10) cách trung tâm Quận 3 khoảng 2,8 km, thợ chạy qua mất chừng 10–15 phút. Từ 07/2025 Quận 3 cũ gồm các phường Xuân Hoà, Nhiêu Lộc, Bàn Cờ — tìm theo tên quận cũ hay phường mới đều là một khu.",
+        "ket": "Văn phòng trên lầu nhà phố, phòng khám trong hẻm hay trung tâm có nhiều phòng học đều nhận sửa tại chỗ, không tính phí đi lại. Máy photo in đề nặng, khó khiêng thì thợ làm ngay tại vị trí đặt máy."
+      },
+      "faqTieuDe": "Hỏi đáp khi gọi sửa máy in ở Quận 3",
+      "faq": [
+        [
+          "Thợ tới văn phòng ở Quận 3 mất bao lâu?",
+          "Từ cửa hàng 79 Bắc Hải, Quận 10 qua Quận 3 thường khoảng 10–15 phút, giờ tan tầm có thể lâu hơn. Khi gọi thợ sẽ báo giờ dự kiến cụ thể."
+        ],
+        [
+          "Máy in của trung tâm in liên tục bị nóng rồi tự dừng, có sửa được không?",
+          "Phần lớn là do quạt và khoang sấy bám bụi giấy hoặc cảm biến nhiệt bẩn, thợ vệ sinh và kiểm tra tại chỗ khoảng 30 phút. Nếu lô sấy đã mòn thì báo giá thay trước khi làm."
+        ],
+        [
+          "Phải mang máy về xưởng thì văn phòng có máy dùng tạm không?",
+          "Có thể, nhưng tuỳ cửa hàng đang có máy cũ sẵn hay không. Hãy hỏi trước khi thợ tới để chuẩn bị; không hứa chắc lúc nào cũng còn máy."
+        ],
+        [
+          "Có làm buổi trưa, sau giờ học hoặc chủ nhật không?",
+          "Có. Cửa hàng mở thứ 2 đến thứ 7, 8:00–17:00, còn kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật, miễn là hẹn trước để thợ xếp lịch và mang đúng linh kiện."
+        ],
+        [
+          "Sửa máy in hết bao nhiêu tiền?",
+          "Tuỳ lỗi và tuỳ model nên không có giá chung. Thợ kiểm tra rồi báo tiền công và tiền linh kiện, khách đồng ý mới làm; không sửa thì không tính phí kiểm tra. Nạp mực đi kèm tính theo bảng giá niêm yết."
+        ],
+        [
+          "Linh kiện thay mới được bảo hành bao lâu?",
+          "Từ 1 đến 3 tháng tuỳ loại linh kiện, ghi rõ trên phiếu dịch vụ. Trong thời gian bảo hành máy lỗi lại đúng chỗ đó thì gọi 0934 393 550 để thợ qua kiểm tra."
+        ],
+        [
+          "Có nhận bảo trì định kỳ cho trường học, trung tâm không?",
+          "Có. Nhiều nơi chọn bảo trì theo học kỳ: trước đợt thi và đầu năm học thợ qua vệ sinh, kiểm tra linh kiện mòn, đổ mực cả dãy máy, để máy không hỏng đúng lúc in nhiều nhất."
+        ]
+      ],
+      "lanCan": "Thợ phụ trách Quận 3 cũng nhận sửa máy in ở các quận giáp ranh. Văn phòng ở sát ranh giới bấm khu vực gần mình:"
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-quan-5",
+      "loai": "sua-may-in",
+      "quan": "quan-5",
+      "title": "Sửa Máy In Quận 5 Tại Nhà — Máy In Kim, In Phiếu, Kẹt Giấy",
+      "desc": "Sửa máy in tại chỗ Quận 5 cho sạp, tiệm sỉ Chợ Lớn: máy in kim Epson LQ mờ, đứt ruy băng, lệch dòng phiếu nhiều liên; laser bám bụi vải. Báo giá trước khi làm.",
+      "h1": "Sửa máy in tận nơi Quận 5 cho sạp chợ, tiệm sỉ và nhà thuốc — máy in kim, máy in phiếu, máy laser",
+      "moBai": [
+        "Ở Quận 5, máy in ít khi nằm trong văn phòng. Nó đặt trên quầy sạp vải Soái Kình Lâm, dưới kệ tiệm thuốc bắc Hải Thượng Lãn Ông, trong kho hàng sỉ quanh chợ Kim Biên, cạnh quầy nhà thuốc đối diện Bệnh viện Chợ Rẫy. Nó in phiếu xuất kho, hoá đơn ba liên giấy than, nhãn dán thùng — sáng ra máy in kim kéo lệch dòng là cả buổi giao hàng phải ghi tay. Thợ Tin Học Hitech đi từ 79 Bắc Hải (Quận 10), thường <strong>khoảng 10–15 phút</strong> là tới, sửa ngay tại quầy.",
+        "Thợ quen nhất ba nhóm máy của khu này: <strong>máy in kim Epson LQ-310, LQ-590, LQ-2190</strong> in phiếu nhiều liên; máy laser nhỏ HP, Canon, Brother in đơn hàng; máy in phun Epson mực bình in nhãn, in tem màu. Trước khi đụng tới linh kiện, thợ nói rõ máy hỏng chỗ nào và <strong>báo giá công cộng linh kiện</strong>, chủ tiệm gật đầu mới làm."
+      ],
+      "cungQuanDan": "Ở Quận 5, chung một số 0934 393 550 cho cả ba việc:",
+      "cungQuan": [
+        {
+          "path": "home/nap-muc-may-in-quan-5",
+          "anchor": "nạp mực máy in Quận 5"
+        },
+        {
+          "path": "sua-may-tinh-tan-noi/sua-may-tinh-quan-5",
+          "anchor": "sửa máy tính tại nhà Quận 5"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Lỗi hay gặp ở máy in phiếu, máy in kim khu Chợ Lớn"
+        },
+        {
+          "t": "p",
+          "text": "Máy in ở tiệm sỉ chạy giấy liên tục, nhiều liên, giữa bụi vải và bụi thùng carton, nên bệnh khác hẳn máy văn phòng. Đây là các ca thợ gặp nhiều nhất ở Quận 5:"
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Thợ làm gì",
+            "Tại chỗ hay mang về"
+          ],
+          "rows": [
+            [
+              "Phiếu in kim mờ, liên dưới cùng gần như trắng",
+              "Ruy băng khô mực, cần chỉnh độ dày giấy để sai nấc",
+              "Thay ruy băng, chỉnh cần độ dày theo số liên, in thử bộ phiếu thật",
+              "Tại chỗ, khoảng 15 phút"
+            ],
+            [
+              "Ruy băng bị xé tua, đứt giữa chừng",
+              "Băng cũ xoắn, đầu kim có cạnh sắc móc vào băng",
+              "Lắp băng mới, vệ sinh mặt đầu kim, kiểm tra bánh răng cuốn băng",
+              "Tại chỗ, 15–20 phút"
+            ],
+            [
+              "Dòng chữ có vệt trắng ngang chạy suốt trang",
+              "Gãy một hoặc vài kim trên đầu in",
+              "In test xác định kim gãy, báo giá thay đầu kim hoặc sửa kim",
+              "Kiểm tra tại chỗ; thay đầu kim thường mang về 1–2 ngày"
+            ],
+            [
+              "Giấy liên tục chạy xiên, xuống vài tờ là lệch dòng",
+              "Bánh xích kéo giấy lỏng, giấy đặt lệch, cảm biến đầu giấy bẩn",
+              "Căn lại hai bánh xích, vệ sinh cảm biến, đặt lại vị trí nạp giấy",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Phiếu in sẵn của công ty in chữ đè lên ô, lệch lề",
+              "Khổ giấy và lề trong phần mềm chưa khớp mẫu phiếu",
+              "Tạo khổ giấy riêng trong Windows, chỉnh lề và điểm bắt đầu in cho khớp mẫu",
+              "Tại chỗ, 20–40 phút"
+            ],
+            [
+              "Hoá đơn ba, bốn liên kẹt giữa trục, nhàu giấy than",
+              "Giấy quá dày so với nấc chỉnh, trục cao su chai, đường giấy có ghim bấm",
+              "Gỡ giấy kẹt, lấy dị vật, vệ sinh trục, chỉnh lại nấc độ dày",
+              "Tại chỗ, 15–30 phút"
+            ],
+            [
+              "Laser in đơn hàng bị lem, có vết bẩn dọc theo mép giấy",
+              "Bụi vải, bụi carton bám đường giấy và trục sấy",
+              "Thổi bụi, lau đường giấy, vệ sinh quạt và trục, đổi bánh kéo giấy nếu đã chai",
+              "Tại chỗ, 30–45 phút"
+            ],
+            [
+              "Máy in phun in nhãn bị nhoè, thiếu màu trên tem",
+              "Đầu phun khô vì ít in, ống dẫn mực có bọt khí",
+              "Rửa đầu phun, xả bọt ống mực, in mẫu nhãn để cân màu",
+              "Tại chỗ, 30–45 phút; tắc lâu ngày mang về"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Ruy băng các đời LQ, bánh kéo giấy laser thông dụng và đồ vệ sinh bụi thợ mang sẵn. Ca phải thay đầu kim thì thợ để lại máy dự phòng nếu tiệm cần in gấp."
+        },
+        {
+          "t": "h2",
+          "text": "Sửa ngay tại sạp, tại quầy — không bắt khiêng máy ra khỏi chợ"
+        },
+        {
+          "t": "p",
+          "text": "Sạp trong chợ An Đông, chợ Kim Biên hay dãy vải Soái Kình Lâm chỉ đủ chỗ một cái quầy. Thợ đi bộ vào tận sạp, sửa ngay trên mặt quầy rồi dọn gọn. Kho trên lầu hay tiệm sâu trong hẻm cũng vậy: máy ở đâu sửa ở đó."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Hẹn theo giờ chợ.</strong> Chợ mở từ sáng sớm, trưa đông khách. Có thể hẹn thợ tới trước giờ bán hoặc lúc chợ vãn buổi chiều.",
+            "<strong>Làm cả tuần, kể cả chủ nhật.</strong> Cửa hàng mở thứ 2 đến thứ 7 từ 8:00 đến 17:00; riêng kỹ thuật đi tận nơi nhận hẹn cả chủ nhật, cứ gọi trước để xếp lịch.",
+            "<strong>Cài sẵn phần mềm in phiếu.</strong> Nhiều tiệm do cô chú lớn tuổi đứng quầy. Thợ cài driver, đặt sẵn khổ phiếu, để biểu tượng in ngoài màn hình và chỉ lại tới khi chủ tiệm tự in được.",
+            "<strong>Nhà thuốc, phòng khám quanh Chợ Rẫy</strong> in toa, in phiếu thu liên tục: thợ ưu tiên xử lý để quầy không bị dồn khách."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Cách tính tiền sửa máy in ở Quận 5"
+        },
+        {
+          "t": "p",
+          "text": "Máy gãy một kim với máy gãy năm kim, máy chỉ bám bụi với máy mòn trục sấy, chi phí chênh nhau xa. Nên không có giá đồng loạt; tiệm biết số tiền trước khi thợ làm."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Gọi hỏi, gửi ảnh qua Zalo 0934 393 550 không mất tiền.</strong> Lỗi lệch lề, không nhận lệnh nhiều khi thợ hướng dẫn qua điện thoại là xong.",
+            "<strong>Báo giá tách hai phần</strong>: tiền công và tiền linh kiện, có tên linh kiện cụ thể. Tiệm đồng ý thì làm, không đồng ý thì thôi.",
+            "<strong>Sửa không được không lấy công.</strong> Máy LQ đời cũ mà đầu kim hư nặng, thay tốn gần bằng máy khác thì thợ nói thẳng.",
+            "<strong>Nạp mực, thay ruy băng đi kèm tính theo bảng giá niêm yết</strong>, không đội giá vì đã tới tận nơi.",
+            "<strong>Linh kiện thay mới bảo hành 1–3 tháng tuỳ loại</strong>, ghi trên phiếu dịch vụ để tiệm giữ."
+          ]
+        },
+        {
+          "t": "plink",
+          "truoc": "Máy đã quá đời, sửa không còn đáng tiền thì tham khảo",
+          "path": "ban-may-in-cu-gia-re/may-in-cu-dang-ban",
+          "anchor": "danh sách máy in cũ đang bán, có ảnh và giá",
+          "sau": "— máy đã qua kiểm tra, thợ chở tới và cài đặt tại tiệm."
+        },
+        {
+          "t": "h2",
+          "text": "Các bước từ lúc gọi tới lúc máy in lại được phiếu"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Gọi hoặc nhắn Zalo, chụp một tờ phiếu in lỗi",
+              "Cho biết tên máy (in trên nắp, ví dụ LQ-310), máy in ra sao, phiếu mấy liên. Một tấm ảnh tờ phiếu lỗi thường đủ để đoán bệnh và mang đúng đồ."
+            ],
+            [
+              "Chọn giờ hẹn hợp với giờ bán",
+              "Sáng sớm, giữa buổi hay lúc vãn chợ tuỳ tiệm. Từ Quận 10 qua thường khoảng 10–15 phút; kẹt xe khu Chợ Lớn thì thợ gọi báo."
+            ],
+            [
+              "Kiểm tra tại quầy và báo giá",
+              "Mở nắp, xem ruy băng, đầu kim, bánh xích, đường giấy; in trang test để chốt lỗi. Báo tiền công và linh kiện, chủ tiệm đồng ý mới làm."
+            ],
+            [
+              "Sửa xong in thử bằng phiếu thật của tiệm",
+              "Thợ in đúng mẫu phiếu xuất kho, hoá đơn nhiều liên hoặc nhãn tiệm đang dùng, kiểm cả liên cuối có đọc rõ không."
+            ],
+            [
+              "Bàn giao và ghi phiếu bảo hành",
+              "Phiếu dịch vụ ghi lỗi đã xử lý, linh kiện thay và thời hạn bảo hành. Tiệm cần hoá đơn hoặc gom công nợ cuối tháng thì báo để ghi luôn."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Mẹo giữ máy in kim, máy in phiếu bền hơn ở tiệm sỉ"
+        },
+        {
+          "t": "p",
+          "text": "Phủ khăn lên máy khi đóng tiệm, nhất là sạp vải. Ruy băng mờ thì thay sớm, in tiếp trên băng khô rất mau gãy kim. Các bài dưới đây chỉ chi tiết:"
+        },
+        {
+          "t": "links",
+          "dan": "Bài hướng dẫn hợp với máy in phiếu và máy in kim:",
+          "items": [
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-cach-thay-ruy-bang-may-in-hoa-dhon-epson-lq-300-310-2190",
+              "anchor": "Cách thay ruy băng máy in hoá đơn Epson LQ-300, LQ-310, LQ-2190"
+            },
+            {
+              "path": "home/thay-ruy-bang-muc-may-in-kim-epson-lq-300-lq-310",
+              "anchor": "Thay ruy băng mực máy in kim Epson LQ-300, LQ-310"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/hướng-dẫn-sửa-lỗi-máy-in-kéo-giấy-liên-tục-đơn-giản-nhất",
+              "anchor": "Sửa lỗi máy in kéo giấy liên tục"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/lỗi-máy-in-bị-kẹt-giấy",
+              "anchor": "Máy in bị kẹt giấy — gỡ giấy sao cho khỏi hỏng máy"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/cach-xu-ly-may-in-epson-in-khong-dung-mau-mang-in-bi-soc",
+              "anchor": "Máy in Epson in sai màu, bị sọc khi in nhãn"
+            },
+            {
+              "path": "home/ho-tro-cai-dat-driver-may-in-mien-phi",
+              "anchor": "Hỗ trợ cài driver máy in miễn phí từ xa"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Đã thay ruy băng, chỉnh nấc giấy mà phiếu vẫn có vệt trắng ngang thì nhiều khả năng đã gãy kim. Đừng tự tháo đầu in: cáp đầu kim rất mảnh, kéo mạnh là hỏng thêm. Gọi <strong>0934 393 550</strong> để thợ tới kiểm tra."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực thợ đi sửa máy in trong Quận 5",
+        "mo": "Cửa hàng 79 Bắc Hải (Quận 10) cách trung tâm Quận 5 khoảng 3,6 km, chạy xe chừng 12 phút; giờ cao điểm khu Chợ Lớn có thể lâu hơn. Từ 07/2025 Quận 5 cũ gồm các phường An Đông, Chợ Quán, Chợ Lớn — tìm theo tên quận cũ hay phường mới đều là một khu.",
+        "ket": "Sạp trong chợ, tiệm mặt tiền, kho trên lầu hay nhà thuốc trong hẻm đều nhận, không tính tiền đi lại. Máy in kim khổ lớn LQ-2190 hay máy laser đặt trong kho thì thợ sửa ngay chỗ đặt máy."
+      },
+      "faqTieuDe": "Chủ tiệm Quận 5 hay hỏi gì khi gọi sửa máy in",
+      "faq": [
+        [
+          "Máy in kim Epson LQ-310 in phiếu mờ thì có phải thay đầu in không?",
+          "Đa số không. Phiếu mờ thường do ruy băng đã khô hoặc cần chỉnh độ dày giấy để sai nấc so với số liên. Thợ thay ruy băng, chỉnh lại nấc rồi in thử bộ phiếu thật. Chỉ khi có vệt trắng ngang cố định trên mọi dòng mới tính tới chuyện gãy kim."
+        ],
+        [
+          "Phiếu in sẵn của công ty bị in lệch ô, thợ chỉnh được không?",
+          "Được, làm tại chỗ. Thợ tạo khổ giấy riêng đúng kích thước phiếu trong Windows, chỉnh lề và điểm bắt đầu in trong phần mềm bán hàng hoặc phần mềm kho, rồi in thử tới khi chữ nằm gọn trong ô."
+        ],
+        [
+          "Sạp trong chợ chật, thợ có vào tận nơi sửa không?",
+          "Có. Thợ đi bộ vào sạp, sửa trên mặt quầy, tiệm chỉ cần chừa chỗ nhỏ để mở nắp máy."
+        ],
+        [
+          "Có hẹn được sáng sớm trước giờ chợ hoặc chủ nhật không?",
+          "Được. Cửa hàng mở thứ 2 đến thứ 7 từ 8:00 đến 17:00, còn kỹ thuật đi tận nơi nhận hẹn cả tuần, kể cả chủ nhật. Muốn thợ tới sớm trước giờ bán hay lúc vãn chợ thì gọi 0934 393 550 hẹn trước một hôm."
+        ],
+        [
+          "Máy laser ở kho hay bị bẩn giấy, có cách nào đỡ không?",
+          "Nguyên nhân chính là bụi vải, bụi carton. Thợ vệ sinh đường giấy, trục, quạt và chỉ chỗ đặt máy xa kệ hàng, có tấm che khi không dùng. Vệ sinh vài tháng một lần là máy bớt lem, bớt kẹt hẳn."
+        ],
+        [
+          "Tiền sửa tính ra sao, có bảo hành không?",
+          "Thợ kiểm tra rồi báo tiền công và tiền linh kiện trước, tiệm đồng ý mới làm. Không sửa được thì không lấy công. Linh kiện thay mới bảo hành 1–3 tháng tuỳ loại, ghi rõ trên phiếu dịch vụ."
+        ],
+        [
+          "Cô chú lớn tuổi không rành máy tính, thợ có cài sẵn để bấm in luôn không?",
+          "Có. Thợ cài driver, đặt sẵn mẫu phiếu, để biểu tượng in ngoài màn hình và chỉ lại tới khi người đứng quầy tự in được. Quên thao tác thì nhắn Zalo, thợ hướng dẫn lại."
+        ]
+      ],
+      "lanCan": "Thợ đi Quận 5 cũng nhận sửa máy in ở các quận liền kề. Khách ở giáp ranh chọn khu vực gần mình:"
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-quan-11",
+      "loai": "sua-may-in",
+      "quan": "quan-11",
+      "title": "Sửa Máy In Quận 11 Tại Nhà — Epson, Canon Mực Bình Đèn Đỏ",
+      "desc": "Sửa máy in tại nhà Quận 11: Epson L3110, L3210 nháy đèn đỏ, tắc đầu phun, in sọc, Canon G2010 báo lỗi, wifi không in. Báo giá trước, thợ tới khoảng 10 phút.",
+      "h1": "Sửa máy in tận nơi Quận 11 — máy phun mực bình Epson, Canon báo đèn, tắc đầu phun, in sọc",
+      "moBai": [
+        "Ở Quận 11, chiếc máy in hay hỏng nhất không nằm trong văn phòng mà nằm trên bàn học của con: một con Epson L3110 hoặc Canon G2010 mực bình in bài tập, có tuần để im không ai đụng. Tới hôm cần in gấp thì đèn đỏ nháy, bản in sọc hoặc mất màu. Xưởng may gia công, tiệm tạp hoá, cửa hàng phụ tùng quanh chợ Thiếc cũng dùng toàn máy phun mực bình và gặp đúng mấy bệnh đó.",
+        "Mực In Hitech có cửa hàng ở <strong>79 Bắc Hải, Quận 10</strong>, sát ranh Quận 11, thợ chạy xe <strong>khoảng 10 phút</strong> là tới. Nhận sửa máy in phun Epson L-series, Canon G-series, máy laser nhỏ HP, Canon, Brother dùng trong gia đình. Thợ xem máy, nói rõ hỏng chỗ nào, <strong>báo giá công và linh kiện trước</strong>, khách gật đầu mới bắt tay vào làm."
+      ],
+      "cungQuanDan": "Cũng số hotline đó, ở Quận 11 còn nhận thêm:",
+      "cungQuan": [
+        {
+          "path": "home/nap-muc-may-in-quan-11",
+          "anchor": "nạp mực máy in Quận 11"
+        },
+        {
+          "path": "sua-may-tinh-tan-noi/sua-may-tinh-quan-11",
+          "anchor": "sửa máy tính tại nhà Quận 11"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Bệnh thường gặp của máy in phun mực bình ở Quận 11"
+        },
+        {
+          "t": "p",
+          "text": "Máy mực bình in rẻ nhưng kén một điều: phải in đều. Để lâu thì khô đầu phun, in nhiều thì đầy hộp mực thải, đổ mực vụng tay thì tràn hoặc lọt khí vào ống. Bảng dưới gom các lỗi thợ gặp nhiều nhất trong quận:"
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Thợ làm gì",
+            "Tại chỗ hay mang về"
+          ],
+          "rows": [
+            [
+              "Epson L3110, L3150, L1110 nháy luân phiên hai đèn đỏ, không in được trang nào",
+              "Bộ đếm mực thải đã chạm ngưỡng, máy tự khoá để mực không tràn ra bàn",
+              "Reset bộ đếm bằng phần mềm đúng model; kiểm tra miếng thấm, no mực thì thay hoặc vệ sinh",
+              "Tại chỗ, khoảng 20–40 phút"
+            ],
+            [
+              "In ra có sọc trắng ngang đều đặn trên chữ và hình",
+              "Một phần lỗ đầu phun bị khô sau nhiều ngày không in",
+              "Chạy chương trình làm sạch đúng số lần, kiểm tra mẫu nozzle, nếu cần thì thông đầu phun thủ công",
+              "Tại chỗ nếu tắc nhẹ; khô cứng thì mang về ngâm 1–2 ngày"
+            ],
+            [
+              "Mất hẳn một màu: in ảnh thiếu vàng, chữ đen ra xanh",
+              "Ống dẫn màu đó bị khí, mực trong bình cạn dưới vạch hoặc đầu phun màu đó tắc",
+              "Châm mực đúng vạch, hút khí trong ống, mồi lại mực lên đầu phun",
+              "Tại chỗ, 30–45 phút"
+            ],
+            [
+              "Mực rỉ ra đáy máy, giấy in ra lem vệt mực",
+              "Đổ mực quá đầy, nắp bình hở, ống dẫn tuột hoặc miếng thấm đã ngấm no",
+              "Lau rửa khay, kiểm tra nắp và ống, thay miếng thấm nếu cần",
+              "Tại chỗ; ống dẫn gãy phải thay thì có khi hẹn hôm sau"
+            ],
+            [
+              "Canon G1010, G2010 nháy đèn cam và báo mã E hoặc P",
+              "Lỗi kẹt giấy, hộp mực thải đầy (thường gặp mã 5B00), đầu phun tiếp xúc kém hoặc lỗi cơ cụm đầu phun",
+              "Đọc số lần nháy để chốt mã lỗi; reset mực thải, lau tiếp điểm đầu phun, kiểm tra trục",
+              "Phần lớn tại chỗ; lỗi cơ cụm đầu phun mang về"
+            ],
+            [
+              "Máy kéo giấy lệch, nhăn tờ, kéo hai tờ một lúc",
+              "Ru-lô kéo giấy bám bụi giấy và mực, mặt cao su đã trơn",
+              "Vệ sinh ru-lô, chỉnh lại khay, thay ru-lô nếu mòn",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Máy wifi in từ laptop được nhưng điện thoại thì không",
+              "Máy in nhảy sang IP khác sau khi modem khởi động lại, điện thoại vào nhầm mạng hoặc thiếu ứng dụng in của hãng",
+              "Kết nối lại wifi, cố định IP cho máy in, cài ứng dụng Epson Smart Panel hoặc Canon PRINT, in thử từ từng điện thoại trong nhà",
+              "Tại chỗ, 15–20 phút; nhiều khi hướng dẫn qua Zalo là xong"
+            ],
+            [
+              "Laser nhỏ in bài cho con ra nhạt, có vệt bẩn mép trang",
+              "Hộp mực sắp hết hoặc trống in trầy sau nhiều lần nạp",
+              "Nạp mực; trống trầy thì báo giá thay trống",
+              "Tại chỗ, 15–30 phút"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Nhiều nhất là <strong>đèn đỏ do đầy mực thải</strong> và <strong>tắc đầu phun sau kỳ nghỉ</strong> — sau Tết, sau hè máy in các nhà đồng loạt giở chứng. Thợ mang sẵn phần mềm reset cho các đời Epson L, miếng thấm, ống hút khí và dung dịch thông đầu phun, nên đa số ca xong ngay lần ghé đầu."
+        },
+        {
+          "t": "h2",
+          "text": "Gần cửa hàng: mang máy tới hay để thợ ghé nhà?"
+        },
+        {
+          "t": "p",
+          "text": "Quận 11 là quận gần cửa hàng nhất, từ khu Lãnh Binh Thăng hay Ba Tháng Hai qua 79 Bắc Hải chỉ vài đoạn đường. Vì vậy khách có hai lựa chọn, chọn cái nào tiện hơn cho mình:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Mang máy tới 79 Bắc Hải</strong> từ thứ Hai đến thứ Bảy, 8:00–17:00. Máy phun mực bình nhẹ, bỏ túi là chở được; lỗi reset hay tắc nhẹ thường ngồi chờ là xong. Nhớ khoá van mực, giữ máy nằm thẳng khi chở.",
+            "<strong>Gọi thợ tới nhà</strong> khi không ai chở máy, máy đặt trong xưởng, hoặc cần sửa ngoài giờ. Kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật, hẹn trước là được; tới nơi thợ kiểm tra luôn laptop, điện thoại trong nhà để máy nào cũng in được.",
+            "<strong>Hỏi trước qua Zalo 0934 393 550</strong>: gửi ảnh mặt máy có đèn đang sáng và trang in lỗi, thợ nói lỗi này tự làm được hay cần mang máy."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Cách tính tiền sửa máy in tại Quận 11"
+        },
+        {
+          "t": "p",
+          "text": "Cùng là nháy đèn đỏ nhưng có máy chỉ cần reset, có máy phải thay cả cụm miếng thấm, nên thợ không báo một con số chung qua điện thoại mà làm theo nguyên tắc:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Xem máy, chẩn đoán xong mới báo giá</strong>, tách riêng tiền công và tiền linh kiện, gọi đúng tên linh kiện cần thay. Khách đồng ý thì làm, không đồng ý thì thôi.",
+            "<strong>Không sửa được thì không lấy tiền công.</strong> Đầu phun đã chết hẳn, thay đầu phun gần bằng mua máy khác thì thợ nói thật để nhà mình tính.",
+            "<strong>Đổ mực đi kèm khi sửa</strong> tính theo giá mực bình thường, không cộng thêm vì đã có thợ ở đó.",
+            "<strong>Linh kiện thay mới bảo hành 1–3 tháng</strong> tuỳ loại, ghi trên phiếu sửa. Máy lỗi lại đúng chỗ đã sửa trong thời hạn thì thợ quay lại xử lý."
+          ]
+        },
+        {
+          "t": "plink",
+          "truoc": "Máy đã quá đời, sửa chỗ này lại hỏng chỗ kia thì có thể tham khảo",
+          "path": "ban-may-in-cu-gia-re/may-in-cu-dang-ban",
+          "anchor": "danh sách máy in cũ đang bán có ảnh chụp thật",
+          "sau": "— máy đã được thợ kiểm tra, phù hợp để con in bài ở nhà."
+        },
+        {
+          "t": "h2",
+          "text": "Các bước khi gọi thợ sửa máy in ở Quận 11"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Gọi hoặc nhắn Zalo 0934 393 550",
+              "Đọc tên máy (ví dụ L3210, G2010), tả đèn nào nháy, máy để không in bao lâu. Kèm ảnh trang in lỗi càng tốt."
+            ],
+            [
+              "Hẹn thợ tới hoặc mang máy qua cửa hàng",
+              "Thợ đi từ 79 Bắc Hải sang mất khoảng 10 phút, tuỳ kẹt xe trên Ba Tháng Hai."
+            ],
+            [
+              "In mẫu kiểm tra, chốt lỗi, báo giá",
+              "Thợ in trang kiểm tra đầu phun, đọc bộ đếm mực thải, xem bình mực và ống dẫn, nói rõ cần làm gì và bao nhiêu tiền."
+            ],
+            [
+              "Sửa và in thử đúng thứ nhà mình hay in",
+              "Xong việc in thử một trang bài tập, một trang màu và in từ điện thoại phụ huynh cho chắc."
+            ],
+            [
+              "Ghi phiếu, dặn cách giữ máy",
+              "Phiếu ghi lỗi, phần đã thay, thời hạn bảo hành, kèm vài lời dặn để đầu phun khỏi khô."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Giữ máy mực bình bền hơn"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>In một trang màu mỗi tuần</strong>, kể cả lúc con nghỉ hè, để đầu phun không khô.",
+            "<strong>Đừng bấm làm sạch đầu phun liên tục</strong>: mỗi lần làm sạch là xả mực vào hộp thải, đèn đỏ sẽ tới sớm.",
+            "<strong>Châm mực khi còn khoảng một phần tư bình</strong>, để cạn đáy dễ lọt khí vào ống.",
+            "<strong>Ở xưởng may, phủ khăn khi không in</strong>: bụi vải bám ru-lô làm máy kéo giấy lệch."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Tự xử lý trước khi gọi thợ"
+        },
+        {
+          "t": "p",
+          "text": "Một số lỗi nhà mình làm được nếu quen máy tính. Site có sẵn hướng dẫn từng bước cho đúng các đời máy hay gặp ở Quận 11:"
+        },
+        {
+          "t": "links",
+          "dan": "Hướng dẫn reset và xử lý lỗi cho máy in phun mực bình:",
+          "items": [
+            {
+              "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l3110",
+              "anchor": "Reset Epson L3110 khi nháy đèn đỏ đầy mực thải"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/download-phan-mem-reset-epson-l3150",
+              "anchor": "Phần mềm reset Epson L3150 bản wifi"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/tool-reset-bo-dem-epson-l3210",
+              "anchor": "Công cụ reset bộ đếm Epson L3210"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l1110",
+              "anchor": "Reset máy in Epson L1110 chỉ in đen trắng"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+              "anchor": "Reset mực thải Canon G1010, G2010, G3010"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi",
+              "anchor": "Canon G1010 nháy đèn, G2010 báo lỗi — đọc mã và cách xử lý"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Reset xong mà miếng thấm đã no mực thì máy vẫn in nhưng mực có thể tràn xuống bàn. Máy in nhiều năm chưa thay miếng thấm thì nên để thợ kiểm tra."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực nhận sửa máy in tận nơi trong Quận 11",
+        "mo": "Cửa hàng 79 Bắc Hải cách Quận 11 chừng 2,5 km, thợ đi khoảng 10 phút, giờ cao điểm có thể lâu hơn một chút. Từ 07/2025 Quận 11 cũ gồm các phường Minh Phụng, Bình Thới, Hoà Bình, Phú Thọ — tìm theo tên quận cũ hay phường mới đều là một khu.",
+        "ket": "Nhà trong hẻm quanh Lạc Long Quân, Minh Phụng, Hoà Bình; khu gần Công viên Đầm Sen, Trường đua Phú Thọ; tiệm tạp hoá cạnh chợ Bình Thới hay cửa hàng phụ tùng ở chợ Thiếc đều nhận, không tính phí đi lại. Xưởng may trên lầu không tiện khiêng máy xuống thì thợ lên sửa tại chỗ."
+      },
+      "faqTieuDe": "Phụ huynh và chủ cửa hàng Quận 11 hay hỏi",
+      "faq": [
+        [
+          "Máy Epson L3110 của con nháy hai đèn đỏ thay nhau, có phải hư nặng không?",
+          "Thường là không. Đó là máy báo bộ đếm mực thải đã đầy và tự khoá. Thợ reset bộ đếm và kiểm tra miếng thấm, phần lớn làm tại chỗ chưa tới một tiếng. Chỉ cần thay miếng thấm khi nó đã ngấm no mực."
+        ],
+        [
+          "Máy để cả mùa hè không in, giờ in ra sọc và nhạt, có cứu được không?",
+          "Đa số cứu được bằng làm sạch đúng quy trình và thông đầu phun. Mực khô quá cứng thì thợ mang đầu phun về ngâm một đến hai ngày, có báo trước."
+        ],
+        [
+          "Nhà gần Quận 10, mang máy tới cửa hàng được không?",
+          "Được. Cửa hàng 79 Bắc Hải mở thứ Hai đến thứ Bảy, 8:00–17:00. Thợ xem và làm ngay, lỗi nhẹ chờ lấy về luôn."
+        ],
+        [
+          "Chủ nhật hoặc buổi tối có thợ tới nhà ở Quận 11 không?",
+          "Có. Cửa hàng nghỉ chủ nhật nhưng kỹ thuật tận nơi vẫn đi cả tuần. Gọi hoặc nhắn Zalo 0934 393 550 để hẹn giờ trước, thợ mang đúng đồ nghề cho đời máy nhà mình."
+        ],
+        [
+          "Canon G2010 báo lỗi 5B00 nghĩa là gì?",
+          "Đó là mã báo hộp mực thải đầy trên dòng Canon G. Thợ reset bằng phần mềm và kiểm tra miếng thấm như với Epson; các mã khác thì đọc số lần nháy đèn để biết đúng lỗi."
+        ],
+        [
+          "Sửa xong được bảo hành bao lâu?",
+          "Linh kiện thay mới bảo hành từ 1 đến 3 tháng tuỳ loại, ghi rõ trên phiếu sửa. Trong thời hạn mà lỗi lại đúng chỗ đã sửa thì thợ xử lý lại, không tính công."
+        ]
+      ],
+      "lanCan": "Thợ đi Quận 11 cũng nhận sửa máy in ở các quận giáp ranh. Nhà ở gần ranh giới thì bấm vào khu vực của mình:"
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-quan-phu-nhuan",
+      "loai": "sua-may-in",
+      "quan": "quan-phu-nhua",
+      "title": "Sửa Máy In Phú Nhuận Tại Nhà — In Màu Sai, Mất Wifi, AirPrint",
+      "desc": "Sửa máy in tận nơi Phú Nhuận: in màu lệch, ảnh sọc, kẹt giấy ảnh, máy wifi mất kết nối, MacBook và iPhone không thấy máy. Báo giá công, linh kiện trước khi làm.",
+      "h1": "Sửa máy in tại nhà Quận Phú Nhuận — chuyên máy in màu, máy in wifi cho studio và shop online",
+      "moBai": [
+        "Ở Phú Nhuận, cái máy in ít khi nằm trong một văn phòng lớn. Nó đặt trên kệ của một studio chụp sản phẩm, trong góc căn hộ của shop bán hàng qua Facebook và Shopee, cạnh quầy thu ngân quán cà phê trên Phan Xích Long, hoặc trên bàn làm việc của người làm thiết kế tự do. Máy thường là máy in màu hoặc máy in wifi, in từ MacBook, iPhone nhiều hơn từ máy bàn. Vì vậy bệnh cũng khác: màu ra lệch so với màn hình, ảnh có sọc ngang, máy không kéo giấy ảnh, hay đổi modem xong cả nhà không ai in được nữa.",
+        "Mực In Hitech nhận sửa tận nơi trong Quận Phú Nhuận: máy in phun Epson L805, L8050, Canon G-series, HP Smart Tank; máy laser màu HP, Brother; máy đa năng có wifi. Thợ tới chỗ đặt máy, xem tận mắt bản in lỗi, rồi <strong>báo giá công và linh kiện trước, khách gật đầu mới làm</strong>. Thời gian tới khoảng <strong>15 phút từ cửa hàng Quận 10</strong>, tuỳ giờ kẹt xe trên Nguyễn Văn Trỗi và Hoàng Văn Thụ."
+      ],
+      "cungQuanDan": "Một số hotline 0934 393 550 nhận luôn hai việc khác ở Phú Nhuận:",
+      "cungQuan": [
+        {
+          "path": "home/nap-muc-may-in-quan-phu-nhua",
+          "anchor": "bơm mực máy in Phú Nhuận"
+        },
+        {
+          "path": "sua-may-tinh-tan-noi/sua-may-tinh-quan-phu-nhuan",
+          "anchor": "sửa máy tính tại nhà Phú Nhuận"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Lỗi in màu và in không dây hay gặp ở Phú Nhuận"
+        },
+        {
+          "t": "p",
+          "text": "Bảng dưới gom những ca thợ gặp nhiều nhất ở studio, shop online và quán xá trong quận. Nhìn bản in hoặc thông báo trên máy là đoán được phần lớn nguyên nhân, và biết trước ca nào xong tại chỗ."
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Thợ làm gì",
+            "Tại chỗ hay mang về"
+          ],
+          "rows": [
+            [
+              "Ảnh in ra ngả xanh hoặc ngả đỏ, da người bị tái",
+              "Một kênh màu phun yếu, hoặc chọn sai loại giấy trong driver nên máy pha màu sai",
+              "In mẫu kiểm tra béc, thông kênh yếu, chỉnh lại loại giấy và chế độ màu trong driver",
+              "Tại chỗ, 30–45 phút"
+            ],
+            [
+              "Ảnh có vạch ngang mảnh chạy đều trang",
+              "Đầu phun thiếu béc, hoặc đầu phun lệch hàng sau khi vận chuyển máy",
+              "Vệ sinh đầu phun, căn chỉnh đầu in (head alignment), in lại ảnh thử",
+              "Tại chỗ; đầu phun khô cứng thì mang về"
+            ],
+            [
+              "Ảnh in không viền bị lem mép, mặt sau giấy dính mực",
+              "Tấm đệm thấm dưới khay đã no mực sau nhiều lần in tràn lề",
+              "Vệ sinh hoặc thay tấm đệm, reset bộ đếm mực thải",
+              "Tại chỗ, 20–40 phút"
+            ],
+            [
+              "Máy không kéo giấy ảnh, giấy bìa dày, báo hết giấy",
+              "Bánh kéo giấy bị trơn, khay sau chỉnh sai cữ, giấy vượt định lượng máy chịu được",
+              "Làm sạch hoặc thay bánh kéo, hướng dẫn nạp giấy đúng khay, đúng định lượng",
+              "Tại chỗ, 20–30 phút"
+            ],
+            [
+              "Đổi modem hoặc mật khẩu wifi xong, máy báo offline",
+              "Máy vẫn nhớ mạng cũ, chưa được kết nối lại vào wifi mới",
+              "Đưa máy vào mạng mới, đặt IP cố định để lần sau không rớt",
+              "Tại chỗ, 15–20 phút"
+            ],
+            [
+              "MacBook, iPhone không thấy máy in (AirPrint)",
+              "Máy và điện thoại khác băng tần 2.4/5 GHz, hoặc modem chặn dò thiết bị",
+              "Cấu hình lại modem và máy in, thêm máy vào Mac, in thử từ iPhone",
+              "Tại chỗ, 15–30 phút"
+            ],
+            [
+              "Mac in ra chữ lỗi font, sai khổ, hoặc thiếu tuỳ chọn màu",
+              "Mac đang dùng driver chung, chưa cài driver riêng của hãng cho macOS",
+              "Cài driver đúng bản macOS, đặt sẵn preset khổ giấy và loại giấy hay dùng",
+              "Tại chỗ, 15–20 phút"
+            ],
+            [
+              "Laser màu báo lỗi drum, belt, hoặc in bị bóng mờ lặp lại",
+              "Cụm trống hoặc băng chuyển ảnh tới tuổi, có khi chỉ do bộ đếm chưa reset",
+              "Kiểm tra cụm drum và belt; còn tốt thì reset, mòn thì báo giá thay",
+              "Reset tại chỗ; thay cụm có khi hẹn lại để đặt linh kiện"
+            ],
+            [
+              "Laser màu in lệch màu, chữ đen có viền xanh đỏ",
+              "Máy cần căn chỉnh lại vị trí màu, hoặc hộp mực lắp lệch",
+              "Chạy hiệu chỉnh màu, lắp lại hộp mực, in trang test",
+              "Tại chỗ, 15–20 phút"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Với máy in phun, nhiều lỗi màu chỉ là chọn sai loại giấy. Giấy ảnh bóng mà driver để giấy thường thì ảnh loang, đậm; thợ chỉnh và lưu sẵn cài đặt cho khách."
+        },
+        {
+          "t": "h2",
+          "text": "Căn hộ chung cư, quán đang mở cửa: thợ làm sao cho gọn"
+        },
+        {
+          "t": "p",
+          "text": "Nhiều shop online và studio ở Phú Nhuận đặt máy trong căn hộ, nên thợ đã quen các thủ tục:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Chung cư cần đăng ký khách</strong>: khi hẹn, khách báo tên toà và số căn; thợ mang theo căn cước để ban quản lý ghi sổ. Toà cần đăng ký trước thì khách báo lễ tân giúp.",
+            "<strong>Quán cà phê, nhà hàng đang bán</strong>: thợ ưu tiên hẹn giờ vắng khách, làm gọn trong góc quầy, không trải đồ nghề ra lối đi.",
+            "<strong>Máy in ảnh đặt cạnh đồ chụp, vải nền, hàng mẫu</strong>: thợ lót khăn, dùng khay hứng mực khi xả đầu phun để không dây mực ra đồ của khách.",
+            "<strong>Hẹn cả ngoài giờ</strong>: cửa hàng mở thứ 2 đến thứ 7 từ 8:00 đến 17:00, còn kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật nếu hẹn trước."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Tiền sửa được tính ra sao"
+        },
+        {
+          "t": "p",
+          "text": "Không có giá chung cho sửa máy in màu, vì cùng triệu chứng ảnh sọc nhưng có máy chỉ cần vệ sinh đầu phun, có máy phải thay cả đầu. Mực In Hitech tính theo cách sau:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Tư vấn qua điện thoại, Zalo không mất tiền.</strong> Lỗi wifi, AirPrint, driver Mac nhiều khi hướng dẫn qua Zalo là khách tự làm được.",
+            "<strong>Tới nơi xem máy rồi mới báo giá</strong>, tách rõ tiền công và tiền linh kiện, nói tên linh kiện cần thay. Khách chưa đồng ý thì thợ không động vào.",
+            "<strong>Không sửa được thì không thu tiền công.</strong> Đầu phun hỏng hẳn trên máy đã cũ, tiền thay gần bằng mua máy khác thì thợ nói thẳng.",
+            "<strong>Bảo hành linh kiện thay mới từ 1 đến 3 tháng</strong> tuỳ loại, ghi trên phiếu giao cho khách."
+          ]
+        },
+        {
+          "t": "plink",
+          "truoc": "Máy hư nặng, không đáng sửa thì tham khảo",
+          "path": "ban-may-in-cu-gia-re/may-in-cu-dang-ban",
+          "anchor": "danh sách máy in cũ đang bán có ảnh thật",
+          "sau": "— có cả máy in màu, máy có wifi cho shop nhỏ, giao tận nơi trong Phú Nhuận."
+        },
+        {
+          "t": "h2",
+          "text": "Các bước từ lúc gọi đến lúc in lại được"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Gửi Zalo ảnh bản in lỗi và tên máy",
+              "Chụp tờ in bị sọc hoặc lệch màu, chụp nhãn tên máy và màn hình báo lỗi nếu có. Nói thêm đang in từ máy nào: Windows, MacBook hay điện thoại. Chừng đó đủ để thợ đoán hướng và mang đúng đồ."
+            ],
+            [
+              "Hẹn giờ, báo trước thủ tục toà nhà",
+              "Chốt giờ thợ tới, khách báo tên toà, số căn hoặc địa chỉ quán. Thợ đi từ 79 Bắc Hải, thường mất khoảng 15 phút, có khi lâu hơn vào giờ tan tầm."
+            ],
+            [
+              "Kiểm tra, in mẫu, báo giá",
+              "In trang kiểm tra béc hoặc trang test màu, xem đường giấy, xem kết nối mạng. Báo nguyên nhân, báo giá công và linh kiện; khách đồng ý mới làm."
+            ],
+            [
+              "Sửa và in lại bằng file thật của khách",
+              "Xong phần kỹ thuật, thợ in lại đúng tấm ảnh, đúng nhãn đơn hàng hay menu khách đang cần, từ đúng thiết bị khách hay dùng, để chắc chắn màu và kết nối đã ổn."
+            ],
+            [
+              "Giao phiếu, hướng dẫn giữ máy",
+              "Phiếu ghi lỗi, phần đã thay và thời hạn bảo hành. Thợ dặn cách giữ máy in phun không khô đầu và cách tự nối lại wifi."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Mấy việc tự làm trước khi gọi"
+        },
+        {
+          "t": "p",
+          "text": "Một số lỗi màu và lỗi kết nối có thể tự thử trước. Các bài dưới đây viết từng bước:"
+        },
+        {
+          "t": "links",
+          "dan": "Bài hướng dẫn hợp với máy in màu và máy in wifi:",
+          "items": [
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/cach-xu-ly-may-in-epson-in-khong-dung-mau-mang-in-bi-soc",
+              "anchor": "Epson in sai màu, bản in bị sọc — cách tự xử lý"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/hướng-dẫn-cài-đặt-điện-thoại-với-máy-in-wifi",
+              "anchor": "Kết nối điện thoại với máy in wifi từng bước"
+            },
+            {
+              "path": "home/ho-tro-cai-dat-driver-may-in-mien-phi",
+              "anchor": "Nhờ cài driver máy in miễn phí từ xa"
+            },
+            {
+              "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l805",
+              "anchor": "Reset bộ đếm mực thải Epson L805"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-g2010-khong-ra-muc",
+              "anchor": "Canon G-series không ra mực — kiểm tra gì trước"
+            },
+            {
+              "path": "thu-thuat-tin-hoc/huong-dan-reset-may-in-mau-brother-hl-3150-nhanh-nhat",
+              "anchor": "Reset máy in laser màu Brother HL-3150"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Đừng bấm vệ sinh đầu phun năm sáu lần liền khi ảnh còn sọc: mỗi lần tốn khá nhiều mực và làm đầy tấm thấm mực thải. Thử hai lần không đỡ thì gọi thợ."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực nhận sửa máy in trong Quận Phú Nhuận",
+        "mo": "Cửa hàng ở 79 Bắc Hải, Quận 10, cách trung tâm Phú Nhuận khoảng 3,5 km; thợ chạy qua mất chừng 15 phút, giờ cao điểm có thể lâu hơn. Từ 07/2025 Phú Nhuận cũ gồm các phường Đức Nhuận, Cầu Kiệu, Phú Nhuận — tìm theo tên quận cũ hay phường mới đều là một khu.",
+        "ket": "Căn hộ, nhà trong hẻm, studio trên lầu hay quán mặt tiền đều nhận, không thu phí đi lại. Máy in ảnh khổ lớn hoặc laser màu nặng thì thợ sửa ngay chỗ máy đang đặt, khách không phải bê xuống."
+      },
+      "faqTieuDe": "Hỏi đáp khi sửa máy in màu, máy in wifi ở Phú Nhuận",
+      "faq": [
+        [
+          "Ảnh in từ Epson L805 lệch màu so với màn hình MacBook, có chỉnh được không?",
+          "Được phần lớn. Trước hết thợ kiểm tra béc in, nếu có kênh màu yếu thì thông trước. Sau đó chỉnh loại giấy, chế độ màu trong driver cho đúng giấy ảnh khách dùng. Màn hình và giấy không giống hệt nhau, nhưng sẽ hết ngả xanh, ngả đỏ rõ rệt."
+        ],
+        [
+          "Đổi nhà mạng, đổi modem thì có phải gọi thợ cài lại máy in không?",
+          "Thường không cần. Máy cần được kết nối lại vào wifi mới, gửi Zalo tên máy là thợ hướng dẫn qua điện thoại. Modem có cấu hình đặc biệt hoặc làm mãi không được thì thợ tới, khoảng 15–20 phút là xong."
+        ],
+        [
+          "iPhone không thấy máy in dù cùng mạng wifi là vì sao?",
+          "Hay gặp nhất là điện thoại vào băng 5 GHz còn máy in chỉ bắt 2.4 GHz, hoặc modem bật chế độ cách ly thiết bị. Thợ chỉnh lại modem và máy in để AirPrint nhận máy, rồi in thử ngay từ iPhone của khách."
+        ],
+        [
+          "Laser màu báo thay drum có phải thay ngay không?",
+          "Chưa chắc. Có máy báo vì bộ đếm tới hạn trong khi trống vẫn in đẹp, reset là dùng tiếp. Nếu bản in có vệt mờ lặp đều hoặc màu loang thì trống đã mòn, thợ báo giá linh kiện trước khi thay."
+        ],
+        [
+          "Thợ vào chung cư có cần khách làm gì không?",
+          "Khách báo tên toà, số căn khi hẹn. Toà nào yêu cầu đăng ký khách trước thì khách báo lễ tân giúp; thợ mang căn cước để ghi sổ ở ban quản lý."
+        ],
+        [
+          "Chủ nhật có thợ tới Phú Nhuận không?",
+          "Có. Cửa hàng chỉ mở thứ 2 đến thứ 7, nhưng kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật. Gọi hoặc nhắn Zalo 0934 393 550 hẹn trước để xếp lịch."
+        ],
+        [
+          "Linh kiện thay xong bảo hành bao lâu?",
+          "Từ 1 đến 3 tháng tuỳ loại linh kiện, ghi rõ trên phiếu dịch vụ. Lỗi do linh kiện đó thì thợ quay lại xử lý."
+        ]
+      ],
+      "lanCan": "Thợ đi Phú Nhuận cũng nhận sửa máy in ở các quận giáp ranh. Ở gần ranh giới thì chọn khu vực của mình:"
     }
   ]
 }

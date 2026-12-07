@@ -339,12 +339,21 @@ const PILLARS = [
   { key: 'liên-hệ', label: 'Liên hệ', href: 'liên-hệ' },
 ];
 
+/* 07/12/2026: Quận 1 và Quận 11 mỗi quận có 2 trang nạp mực cùng nằm trong menu nên tự giẫm chân
+   (Q1: trang con đứng ~10, trang chính vắng). Giữ trang chính trong menu, rút trang con ra,
+   trang con vẫn còn nguyên (không đổi slug, không xoá) và trỏ về trang chính qua CLUSTER_DAN. */
+const MENU_AN = new Set([
+  'home/nạp-mực-in-đường-trần-hưng-đạo-quận-1-tại-nhà',
+  'home/nạp-mực-máy-in-quận-11-tốc-độ-giá-cả',
+]);
+
 function buildMenu(pages) {
   const byPath = new Map(pages.map(p => [p.path, p]));
   const menu = [];
   for (const pil of PILLARS) {
     const children = pages
       .filter(p => p.path.startsWith(pil.key + '/') && p.path.split('/').length === 2)
+      .filter(p => !MENU_AN.has(p.path))
       .sort((a, b) => shortLabel(a.title).localeCompare(shortLabel(b.title), 'vi'));
     // href: trang mục lục nếu tồn tại, không thì trang chủ (với pillar 'home')
     const self = byPath.get(pil.key);
@@ -960,6 +969,19 @@ function boostLinkBlock(cfgBoost, prefix) {
    nhất với nó. Vẫn đủ để Google thấy quan hệ giữa các trang và khách vẫn có đường đi, nhưng
    không trang nào chứa đoạn văn giống trang khác. */
 const CLUSTER_DAN = {
+  /* 07/12/2026: trang con Quận 1 / Quận 11 rút khỏi menu, dẫn về trang nạp mực chính của quận */
+  'home/nạp-mực-in-đường-trần-hưng-đạo-quận-1-tại-nhà': {
+    to: 'home/nap-muc-may-in-quan-1',
+    truoc: 'Ở các phường khác của Quận 1 như Bến Nghé, Đa Kao, Tân Định thì xem trang chung',
+    anchor: 'nạp mực máy in Quận 1',
+    sau: '— cùng bảng giá, cùng đội kỹ thuật.',
+  },
+  'home/nạp-mực-máy-in-quận-11-tốc-độ-giá-cả': {
+    to: 'home/nap-muc-may-in-quan-11',
+    truoc: 'Thông tin đầy đủ về khu vực phục vụ, thời gian tới và giá theo từng dòng máy có ở trang',
+    anchor: 'nạp mực máy in tại nhà Quận 11',
+    sau: '.',
+  },
   'home/nap-muc-may-in-gia-re-tp-hcm---chi-con-80k': {
     to: 'bang-gia-nap-muc-may-in-tan-noi',
     truoc: 'Muốn biết chính xác máy mình hết bao nhiêu, tra theo mã máy in trong',

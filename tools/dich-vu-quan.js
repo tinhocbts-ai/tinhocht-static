@@ -128,11 +128,25 @@ function renderKhoi(b, prefix, pageSet, blocks) {
   }
   if (b.t === 'bang-gia-may-tinh') return bangGiaMayTinh();
   if (b.t === 'cung-quan') return cungQuan(b.page, prefix, pageSet);
+  /* Ảnh thật do cửa hàng chụp (tools/anh-that-quan.js). Ảnh dọc thu hẹp lại để không chiếm cả màn hình. */
+  if (b.t === 'anh') {
+    const kt = KT_ANH[b.ten];
+    if (!kt) return '';
+    const doc = kt[1] > kt[0];
+    return `<figure class="anh-huong-dan${doc ? ' anh-doc' : ''}">
+        <img src="${prefix}assets/img/p/${encodeURIComponent(b.ten)}.webp" alt="${esc(b.alt)}"
+             width="${kt[0]}" height="${kt[1]}" loading="lazy" decoding="async">
+        ${b.chu ? '<figcaption>' + esc(b.chu) + '</figcaption>' : ''}
+      </figure>`;
+  }
   if (b.t === 'callout') { blocks.push({ t: 'p', text: boTag(b.text) }); return `<p class="callout-note">${b.text}</p>`; }
   return '';
 }
 
 /* API chính: trả về { html, blocks } — blocks để bộ sinh dữ liệu có cấu trúc đọc FAQ/Service */
+let KT_ANH = {};
+try { KT_ANH = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img-size-anh-that.json'), 'utf8')); } catch (e) {}
+
 function renderDichVuQuan(p, prefix, cfg, pageSet) {
   const blocks = [{ t: 'h1', text: p.h1 }];
   const out = [`<h1>${esc(p.h1)}</h1>`];

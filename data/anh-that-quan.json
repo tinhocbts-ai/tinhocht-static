@@ -1,0 +1,36 @@
+{
+  "_ghi_chu": "07/12/2026: ảnh thật do anh chủ gửi (Telegram/Zalo), ảnh gốc ở _kho-cu/tinhocht-wp/export/anh-goc/sua-quan/ (ngoài repo). tools/anh-that-quan.js xoay, che sticker số điện thoại lạ, đóng dấu Mực In Hitech, xuất assets/img/p/<ten>.webp. Khai ảnh vào trang bằng khối {\"t\":\"anh\",\"ten\":...} trong data/dich-vu-quan.json.",
+  "anh": [
+    { "src": "11", "ten": "sua-may-in-canon-mf216n-van-phong" },
+    { "src": "09", "ten": "sua-may-in-hp-m201dw-in-mang" },
+    { "src": "19", "ten": "bo-dao-giay-in-2-mat-duplex" },
+    { "src": "15", "ten": "may-in-hp-mo-cua-sau-kiem-tra-banh-keo-giay" },
+    { "src": "24", "ten": "thao-may-in-laser-van-phong-kiem-tra-co-khi" },
+
+    { "src": "02", "ten": "cum-say-may-in-hp-p1005-thao-vo" },
+    { "src": "21", "ten": "bao-lua-cum-say-moi-thay-cho-may-in-laser" },
+    { "src": "23", "ten": "thao-cum-say-va-lo-say-may-in-laser" },
+    { "src": "18", "ten": "may-in-canon-lbp-2900-hop-muc-12a" },
+    { "src": "01", "ten": "bo-nguon-may-in-hp-kiem-tra-linh-kien" },
+
+    { "src": "05", "ten": "may-in-hp-laser-107a", "xoay": 270 },
+    { "src": "14", "ten": "khoang-hop-quang-va-khay-giay-may-in-laser" },
+    { "src": "17", "ten": "may-in-hp-hop-muc-35a-85a-thao-bo-mach" },
+    { "src": "28", "ten": "may-in-laser-thao-vo-ve-sinh-bui", "che": [[1140, 225, 140, 125]] },
+    { "src": "22", "ten": "khung-may-in-laser-hop-quang-va-nguon" },
+
+    { "src": "06", "ten": "may-in-epson-l1250-muc-binh", "che": [[160, 840, 280, 80]] },
+    { "src": "08", "ten": "epson-l1250-in-trang-kiem-tra-dau-phun", "che": [[370, 940, 210, 110]] },
+    { "src": "29", "ten": "may-in-canon-g-muc-binh-mieng-tham-muc-thai" },
+    { "src": "20", "ten": "thao-may-in-canon-g3010-sua-tai-ban" },
+
+    { "src": "03", "ten": "may-in-brother-dcp-t520w-wifi-muc-binh", "xoay": 270 },
+    { "src": "07", "ten": "may-in-epson-l1250-wifi", "che": [[360, 1280, 200, 110]] },
+    { "src": "10", "ten": "may-in-brother-hl-1211w-wifi" },
+    { "src": "12", "ten": "may-in-canon-lbp-6030w-wifi" },
+
+    { "src": "04", "ten": "may-in-hp-p1005-da-sua-boc-mang", "xoay": 270 },
+    { "src": "16", "ten": "may-in-hp-hop-muc-35a-85a-mo-nap" },
+    { "src": "30", "ten": "may-in-laser-thao-het-vo-kiem-tra-truc-keo" }
+  ]
+}

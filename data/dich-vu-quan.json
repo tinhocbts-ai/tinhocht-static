@@ -365,6 +365,12 @@
           "text": "Thợ mang theo sẵn linh kiện hay hỏng nhất của các dòng máy phổ biến — bánh kéo giấy, gạt, trống Canon 2900 / HP 12A, bao lụa máy nhỏ, chip HP, ruy băng LQ — nên phần lớn ca ở Tân Phú xong ngay lần ghé đầu. Linh kiện hiếm hơn thì hẹn lại, thường trong ngày hôm sau."
         },
         {
+          "t": "anh",
+          "ten": "may-in-hp-hop-muc-35a-85a-mo-nap",
+          "alt": "Máy in HP mở nắp, lắp hộp mực 35A/85A",
+          "chu": "Máy in laser HP dùng hộp mực 35A/85A, kiểu máy hay gặp ở tiệm photo, cửa hàng in đơn."
+        },
+        {
           "t": "h2",
           "text": "Chi phí sửa máy in ở Tân Phú tính thế nào"
         },
@@ -417,6 +423,18 @@
               "Phiếu ghi lỗi, linh kiện đã thay, thời hạn bảo hành. Công ty cần hoá đơn VAT hoặc công nợ cuối tháng thì ghi luôn vào phiếu."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-laser-thao-het-vo-kiem-tra-truc-keo",
+          "alt": "Máy in laser tháo hết vỏ để kiểm tra trục kéo giấy",
+          "chu": "Tháo hết vỏ kiểm tra trục kéo giấy khi máy kéo nhiều tờ hoặc không kéo giấy."
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-hp-p1005-da-sua-boc-mang",
+          "alt": "Máy in HP LaserJet P1005 đã sửa xong, bọc màng chờ giao khách",
+          "chu": "HP LaserJet P1005 sửa xong, bọc màng chờ giao trả khách."
         },
         {
           "t": "h2",
@@ -519,6 +537,12 @@
       ],
       "khoi": [
         {
+          "t": "anh",
+          "ten": "sua-may-in-canon-mf216n-van-phong",
+          "alt": "Máy in đa năng Canon imageCLASS MF216n in, scan, photo dùng trong văn phòng",
+          "chu": "Máy đa năng Canon MF216n: in, scan, photo chung một máy, loại hay gặp ở văn phòng Quận 1."
+        },
+        {
           "t": "h2",
           "text": "Lỗi máy in văn phòng hay gặp ở Quận 1 và cách thợ xử lý"
         },
@@ -584,6 +608,18 @@
           "text": "Thợ đi Quận 1 mang sẵn dây mạng, máy tính có driver các hãng, bánh kéo giấy và chip của các dòng HP, Canon, Brother phổ biến. Máy Ricoh, Fuji Xerox khổ A3 thì nên đọc trước mã máy và mã lỗi để thợ chuẩn bị đúng linh kiện."
         },
         {
+          "t": "anh",
+          "ten": "sua-may-in-hp-m201dw-in-mang",
+          "alt": "Máy in HP LaserJet Pro M201dw in mạng LAN và wifi, in 2 mặt tự động",
+          "chu": "HP LaserJet Pro M201dw có cổng mạng, wifi và in 2 mặt tự động; mất kết nối mạng là lỗi gọi thợ nhiều nhất."
+        },
+        {
+          "t": "anh",
+          "ten": "bo-dao-giay-in-2-mat-duplex",
+          "alt": "Bộ đảo giấy in 2 mặt của máy in laser đã tháo ra kiểm tra",
+          "chu": "Bộ đảo giấy in 2 mặt (duplex) đã tháo ra: kẹt giấy ở mặt thứ hai thường do bánh xe và lò xo ở đây."
+        },
+        {
           "t": "h2",
           "text": "Sửa máy trong cao ốc: thủ tục ra vào và giờ làm"
         },
@@ -599,6 +635,12 @@
             "<strong>Cần người có quyền vào router hoặc máy chủ</strong> khi sửa lỗi in mạng, scan về thư mục. Nếu công ty có bộ phận IT riêng, thợ làm cùng IT để không đụng vào cấu hình khác.",
             "<strong>Máy nặng không phải khiêng đi.</strong> Máy đa năng A3 ở hành lang hay phòng chung đều sửa tại chỗ."
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-hp-mo-cua-sau-kiem-tra-banh-keo-giay",
+          "alt": "Thợ mở cửa sau máy in HP để kiểm tra bánh kéo giấy và đường giấy",
+          "chu": "Mở cửa sau kiểm tra bánh kéo giấy và đường đi của giấy trước khi kết luận phải thay linh kiện."
         },
         {
           "t": "h2",
@@ -654,6 +696,12 @@
               "Phiếu ghi lỗi, linh kiện thay, hạn bảo hành, kèm IP máy in và tên thư mục scan để lần sau dễ tra. Hoá đơn VAT gửi qua email công ty."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "thao-may-in-laser-van-phong-kiem-tra-co-khi",
+          "alt": "Máy in laser văn phòng tháo vỏ, tháo cụm sấy để kiểm tra cơ khí",
+          "chu": "Máy hỏng cơ khí nặng thì tháo vỏ kiểm tra từng cụm; ca này mới cần mang máy về."
         },
         {
           "t": "h2",
@@ -756,6 +804,12 @@
       ],
       "khoi": [
         {
+          "t": "anh",
+          "ten": "cum-say-may-in-hp-p1005-thao-vo",
+          "alt": "Cụm sấy máy in HP LaserJet P1005 sau khi tháo vỏ ngoài",
+          "chu": "Máy in laser chạy cả ngày mòn nhanh nhất ở cụm sấy — chỗ có nhãn vàng cảnh báo nhiệt."
+        },
+        {
           "t": "h2",
           "text": "Máy in chạy cả ngày hay hỏng kiểu gì"
         },
@@ -827,6 +881,18 @@
           "text": "Thợ đi Quận 3 thường mang sẵn <strong>bao lụa, lô ép, bánh kéo giấy, gạt mực và trống</strong> cho Canon 2900/6030, HP 107/M211 và Brother 2321D, vì đây là những chiếc máy chiếm phần lớn bàn làm việc trong khu. Model ít gặp hơn thì thợ hẹn lại lần hai, thường trong ngày hôm sau."
         },
         {
+          "t": "anh",
+          "ten": "bao-lua-cum-say-moi-thay-cho-may-in-laser",
+          "alt": "Bao lụa cụm sấy mới chuẩn bị thay cho máy in laser bị nhăn giấy",
+          "chu": "Bao lụa mới cầm trên tay, chuẩn bị thay cho máy in ra giấy nhăn, mực bám không chắc."
+        },
+        {
+          "t": "anh",
+          "ten": "thao-cum-say-va-lo-say-may-in-laser",
+          "alt": "Cụm sấy và lô sấy đã tháo khỏi máy in laser HP để thay thế",
+          "chu": "Cụm sấy và lô sấy đã tháo ra khỏi máy, kiểm tra độ mòn trước khi báo giá thay."
+        },
+        {
           "t": "h2",
           "text": "Mùa thi, đầu năm học: máy không được phép nằm"
         },
@@ -842,6 +908,12 @@
             "<strong>Bảo trì trước kỳ cao điểm.</strong> Vệ sinh khoang sấy, kiểm tra bao lụa, bánh kéo giấy, thay linh kiện sắp mòn trước một hai tuần, đỡ cảnh hỏng giữa đêm in đề.",
             "<strong>Đổ mực một lượt cho cả dãy máy</strong> theo bảng giá niêm yết, thợ đã có mặt thì làm luôn, không cộng thêm phí đi lại."
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-canon-lbp-2900-hop-muc-12a",
+          "alt": "Máy in Canon LBP 2900 mở nắp, lắp hộp mực 12A",
+          "chu": "Canon LBP 2900 dùng hộp mực 12A — dòng máy in hồ sơ, đề kiểm tra phổ biến ở văn phòng, trung tâm."
         },
         {
           "t": "h2",
@@ -895,6 +967,12 @@
               "Phiếu ghi lỗi, linh kiện đã thay, thời hạn bảo hành. Máy in nhiều thì thợ ghi luôn mốc nên kiểm tra lần sau, ví dụ đầu học kỳ tới."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "bo-nguon-may-in-hp-kiem-tra-linh-kien",
+          "alt": "Bo nguồn máy in HP tháo ra để đo kiểm linh kiện",
+          "chu": "Máy không lên nguồn thì tháo bo nguồn đo từng linh kiện, báo giá rồi mới sửa."
         },
         {
           "t": "h2",
@@ -1001,6 +1079,12 @@
       ],
       "khoi": [
         {
+          "t": "anh",
+          "ten": "may-in-hp-laser-107a",
+          "alt": "Máy in HP Laser 107a in phiếu, in đơn hàng cho cửa hàng",
+          "chu": "HP Laser 107a nhỏ gọn, hay dùng in phiếu và đơn hàng ở cửa hàng, kho."
+        },
+        {
           "t": "h2",
           "text": "Lỗi hay gặp ở máy in phiếu, máy in kim khu Chợ Lớn"
         },
@@ -1072,6 +1156,12 @@
           "text": "Ruy băng các đời LQ, bánh kéo giấy laser thông dụng và đồ vệ sinh bụi thợ mang sẵn. Ca phải thay đầu kim thì thợ để lại máy dự phòng nếu tiệm cần in gấp."
         },
         {
+          "t": "anh",
+          "ten": "may-in-laser-thao-vo-ve-sinh-bui",
+          "alt": "Máy in laser tháo vỏ để vệ sinh bụi vải, bụi kho trong đường giấy và quạt",
+          "chu": "Tháo vỏ vệ sinh bụi vải, bụi kho bám trong đường giấy và quạt — chuyện thường gặp ở máy đặt trong chợ, trong kho."
+        },
+        {
           "t": "h2",
           "text": "Sửa ngay tại sạp, tại quầy — không bắt khiêng máy ra khỏi chợ"
         },
@@ -1087,6 +1177,18 @@
             "<strong>Cài sẵn phần mềm in phiếu.</strong> Nhiều tiệm do cô chú lớn tuổi đứng quầy. Thợ cài driver, đặt sẵn khổ phiếu, để biểu tượng in ngoài màn hình và chỉ lại tới khi chủ tiệm tự in được.",
             "<strong>Nhà thuốc, phòng khám quanh Chợ Rẫy</strong> in toa, in phiếu thu liên tục: thợ ưu tiên xử lý để quầy không bị dồn khách."
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "khoang-hop-quang-va-khay-giay-may-in-laser",
+          "alt": "Khoang hộp quang và khay giấy máy in laser khi đã tháo vỏ",
+          "chu": "Hộp quang và khay giấy sau khi tháo vỏ: bụi bám vào đây làm bản in có vệt mờ."
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-hp-hop-muc-35a-85a-thao-bo-mach",
+          "alt": "Máy in HP dùng hộp mực 35A/85A tháo bo mạch để kiểm tra",
+          "chu": "Máy HP hộp mực 35A/85A tháo bo mạch kiểm tra khi máy nhận lệnh in nhưng không kéo giấy."
         },
         {
           "t": "h2",
@@ -1141,6 +1243,12 @@
               "Phiếu dịch vụ ghi lỗi đã xử lý, linh kiện thay và thời hạn bảo hành. Tiệm cần hoá đơn hoặc gom công nợ cuối tháng thì báo để ghi luôn."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "khung-may-in-laser-hop-quang-va-nguon",
+          "alt": "Khung máy in laser với hộp quang và bo nguồn sau khi tháo hết vỏ",
+          "chu": "Khung máy đã tháo hết vỏ: hộp quang ở giữa, bo nguồn bên phải."
         },
         {
           "t": "h2",
@@ -1247,6 +1355,12 @@
       ],
       "khoi": [
         {
+          "t": "anh",
+          "ten": "may-in-epson-l1250-muc-binh",
+          "alt": "Máy in Epson L1250 mực bình có wifi đặt tại nhà",
+          "chu": "Epson L1250 mực bình — kiểu máy in phun hay gặp ở các nhà có con đi học."
+        },
+        {
           "t": "h2",
           "text": "Bệnh thường gặp của máy in phun mực bình ở Quận 11"
         },
@@ -1318,6 +1432,18 @@
           "text": "Nhiều nhất là <strong>đèn đỏ do đầy mực thải</strong> và <strong>tắc đầu phun sau kỳ nghỉ</strong> — sau Tết, sau hè máy in các nhà đồng loạt giở chứng. Thợ mang sẵn phần mềm reset cho các đời Epson L, miếng thấm, ống hút khí và dung dịch thông đầu phun, nên đa số ca xong ngay lần ghé đầu."
         },
         {
+          "t": "anh",
+          "ten": "epson-l1250-in-trang-kiem-tra-dau-phun",
+          "alt": "Epson L1250 in trang kiểm tra đầu phun sau khi thông đầu phun",
+          "chu": "In trang kiểm tra đầu phun (nozzle check) sau khi thông: đủ vạch các màu mới bàn giao."
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-canon-g-muc-binh-mieng-tham-muc-thai",
+          "alt": "Máy in Canon G mực bình tháo vỏ, lộ miếng thấm mực thải đã đầy",
+          "chu": "Canon G mực bình tháo vỏ: miếng thấm mực thải (lớp mút đen phía dưới) đã ngấm đầy mực."
+        },
+        {
           "t": "h2",
           "text": "Gần cửa hàng: mang máy tới hay để thợ ghé nhà?"
         },
@@ -1385,6 +1511,12 @@
               "Phiếu ghi lỗi, phần đã thay, thời hạn bảo hành, kèm vài lời dặn để đầu phun khỏi khô."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "thao-may-in-canon-g3010-sua-tai-ban",
+          "alt": "Máy in Canon PIXMA G3010 tháo vỏ trên bàn sửa",
+          "chu": "Canon G3010 tháo vỏ trên bàn: lỗi nặng như lọt khí ống dẫn mực mới phải tháo tới mức này."
         },
         {
           "t": "h2",
@@ -1500,6 +1632,12 @@
       ],
       "khoi": [
         {
+          "t": "anh",
+          "ten": "may-in-brother-dcp-t520w-wifi-muc-binh",
+          "alt": "Máy in màu Brother DCP-T520W mực bình có wifi, in scan photo",
+          "chu": "Brother DCP-T520W: in màu mực bình, có wifi, in được từ điện thoại."
+        },
+        {
           "t": "h2",
           "text": "Lỗi in màu và in không dây hay gặp ở Phú Nhuận"
         },
@@ -1577,6 +1715,12 @@
           "text": "Với máy in phun, nhiều lỗi màu chỉ là chọn sai loại giấy. Giấy ảnh bóng mà driver để giấy thường thì ảnh loang, đậm; thợ chỉnh và lưu sẵn cài đặt cho khách."
         },
         {
+          "t": "anh",
+          "ten": "may-in-epson-l1250-wifi",
+          "alt": "Máy in màu Epson L1250 wifi đặt cạnh bàn làm việc",
+          "chu": "Epson L1250 có wifi: đổi modem hay mật khẩu wifi là máy mất kết nối, phải cài lại."
+        },
+        {
           "t": "h2",
           "text": "Căn hộ chung cư, quán đang mở cửa: thợ làm sao cho gọn"
         },
@@ -1592,6 +1736,12 @@
             "<strong>Máy in ảnh đặt cạnh đồ chụp, vải nền, hàng mẫu</strong>: thợ lót khăn, dùng khay hứng mực khi xả đầu phun để không dây mực ra đồ của khách.",
             "<strong>Hẹn cả ngoài giờ</strong>: cửa hàng mở thứ 2 đến thứ 7 từ 8:00 đến 17:00, còn kỹ thuật tận nơi làm cả tuần, kể cả chủ nhật nếu hẹn trước."
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-brother-hl-1211w-wifi",
+          "alt": "Máy in laser Brother HL-1211W có wifi",
+          "chu": "Brother HL-1211W in qua wifi, dùng nhiều ở căn hộ và văn phòng nhỏ."
         },
         {
           "t": "h2",
@@ -1645,6 +1795,12 @@
               "Phiếu ghi lỗi, phần đã thay và thời hạn bảo hành. Thợ dặn cách giữ máy in phun không khô đầu và cách tự nối lại wifi."
             ]
           ]
+        },
+        {
+          "t": "anh",
+          "ten": "may-in-canon-lbp-6030w-wifi",
+          "alt": "Máy in laser Canon LBP 6030w có wifi",
+          "chu": "Canon LBP 6030w: in wifi từ laptop, điện thoại; không thấy máy trên mạng thì thợ cài lại tại chỗ."
         },
         {
           "t": "h2",

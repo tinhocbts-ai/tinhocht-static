@@ -150,6 +150,9 @@ try { KT_ANH = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'im
 function renderDichVuQuan(p, prefix, cfg, pageSet) {
   const blocks = [{ t: 'h1', text: p.h1 }];
   const out = [`<h1>${esc(p.h1)}</h1>`];
+  /* 07/12/2026: đoạn trả lời thẳng ngay dưới H1 (ai, ở đâu, bao lâu, lỗi gì, tính tiền ra sao, gọi số nào)
+     — dạng đoạn AI Overview và đoạn trích nổi bật hay lấy nguyên văn. */
+  if (p.traLoi) { blocks.push({ t: 'p', text: p.traLoi }); out.push(`<p class="tra-loi-nhanh">${esc(p.traLoi)}</p>`); }
   for (const m of p.moBai) { blocks.push({ t: 'p', text: boTag(m) }); out.push(`<p>${m}</p>`); }
   out.push(cungQuan(p, prefix, pageSet));
   for (const b of p.khoi) out.push(renderKhoi(b, prefix, pageSet, blocks));

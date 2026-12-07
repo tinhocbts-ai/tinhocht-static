@@ -1089,6 +1089,32 @@ function themVaoBlocks(page) {
   }
 }
 
+/* 07/12/2026: 5 trang sửa máy in mới (Q1, Q3, Q5, Q11, Phú Nhuận) chỉ được link từ menu và từ nhau.
+   Anh chủ đổi hướng so với 17/09: muốn chiếm thêm chỗ khu trung tâm, nên trang nạp mực và sửa máy tính
+   CÙNG QUẬN (Google ghé thường xuyên) mỗi trang một câu dẫn viết riêng sang trang sửa máy in của quận đó. */
+const DAN_SUA_IN = {
+  'home/nap-muc-may-in-quan-1': ['Máy in văn phòng ở Quận 1 bị kẹt giấy in 2 mặt, mất kết nối mạng hay scan không chạy thì xem', 'sửa máy in tận nơi Quận 1', '— thợ làm trong giờ trưa hoặc ngoài giờ cho các toà nhà.'],
+  'home/nap-muc-may-in-quan-3': ['Nạp mực xong mà bản in vẫn nhăn, mờ hay máy kéo nhiều tờ thì lỗi nằm ở cụm sấy, bánh kéo — xem', 'sửa máy in tại nhà Quận 3', '.'],
+  'home/nap-muc-may-in-quan-5': ['Tiệm ở khu Chợ Lớn dùng máy in kim in phiếu kho, hoá đơn nhiều liên bị mờ, lệch dòng thì xem', 'sửa máy in Quận 5, máy in kim Epson LQ', '.'],
+  'home/nap-muc-may-in-quan-11': ['Máy Epson, Canon mực bình nháy đèn đỏ, tắc đầu phun hay in sọc thì xem', 'sửa máy in tại nhà Quận 11', '— reset, thông đầu phun tại chỗ.'],
+  'home/nap-muc-may-in-quan-phu-nhua': ['Máy in màu in sai màu, máy wifi không tìm thấy trên điện thoại hay MacBook thì xem', 'sửa máy in Phú Nhuận', '.'],
+  'sua-may-tinh-tan-noi/sua-may-tinh-quan-1': ['Văn phòng Quận 1 cần sửa luôn máy in mạng, máy đa năng dùng chung thì xem', 'sửa máy in văn phòng Quận 1', '.'],
+  'sua-may-tinh-tan-noi/sua-may-tinh-quan-3': ['Máy in laser chạy cả ngày ở văn phòng, trung tâm Quận 3 hay hỏng cụm sấy, kẹt giấy — xem', 'sửa máy in Quận 3', '.'],
+  'sua-may-tinh-tan-noi/sua-may-tinh-quan-5': ['Máy in phiếu, máy in kim ở cửa hàng Quận 5 có trang riêng:', 'sửa máy in tận nơi Quận 5', '.'],
+  'sua-may-tinh-tan-noi/sua-may-tinh-quan-11': ['Máy in phun mực bình ở nhà báo lỗi, in mất màu thì xem', 'sửa máy in Quận 11', '.'],
+  'sua-may-tinh-tan-noi/sua-may-tinh-quan-phu-nhuan': ['Máy in wifi, máy in màu ở căn hộ, studio Phú Nhuận có trang riêng:', 'sửa máy in tại nhà Phú Nhuận', '.'],
+};
+function danSuaIn(p, prefix, pageSet) {
+  const o = DAN_SUA_IN[p]; if (!o) return '';
+  const m = p.match(/quan-(1|3|5|11|phu-nhuan?)$/); if (!m) return '';
+  const dich = 'sua-may-in-tai-hcm/sua-may-in-quan-' + (m[1].startsWith('phu') ? 'phu-nhuan' : m[1]);
+  if (!pageSet.has(dich)) return '';
+  return `
+      <aside class="dan-cluster">
+        <p>${esc(o[0])} <a href="${prefix}${encPath(dich)}">${esc(o[1])}</a>${o[2] === '.' ? '.' : ' ' + esc(o[2])}</p>
+      </aside>`;
+}
+
 function danCluster(hienTai, prefix, pageSet) {
   const o = CLUSTER_DAN[hienTai];
   if (!o || !pageSet.has(o.to)) return '';
@@ -1365,6 +1391,7 @@ function build() {
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới
          trang liên quan nhất, để Google thấy quan hệ mà không sinh đoạn trùng nhau */
       body += danCluster(page.path, prefix, PAGE_SET);
+      body += danSuaIn(page.path, prefix, PAGE_SET);
       /* Hai trang Quận 10 gắn với hồ sơ Google Map của cửa hàng: nêu đúng tên hồ sơ + link Maps/đánh giá */
       if (CUA_HANG_MAP.has(page.path)) body += khoiCuaHangMap();
       /* Trang dịch vụ theo quận: thêm hỏi–đáp riêng và khu vực giáp ranh (chỉ thêm, không sửa bài gốc) */

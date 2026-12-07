@@ -78,6 +78,11 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
 .btn-primary:hover { background: #e8691f; }
 .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.7); }
 .btn-outline:hover { background: rgba(255,255,255,.12); }
+/* Nút viền trắng chỉ hợp nền tối (hero). Trong thân bài nền sáng thì chữ trắng biến mất — đổi màu ở đây. */
+.page-content .btn-outline { color: var(--brand-dark); border-color: var(--brand-dark); }
+.page-content .btn-outline:hover { background: rgba(15,61,92,.08); }
+.page-content .btn-outline[href*="zalo.me"] { background: #0068ff; border-color: #0068ff; color: #fff; }
+.page-content .btn-outline[href*="zalo.me"]:hover { background: #0057d6; }
 .btn-lg { font-size: 1.05rem; padding: 14px 32px; }
 
 /* Sections */

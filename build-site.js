@@ -932,6 +932,18 @@ const BOOST_LINK = {
     anchor: 'máy in kẹt giấy liên tục — rách bao lụa, hỏng trục ép',
     lead: 'Đã đổi giấy, lấy giấy đúng cách mà vẫn kẹt lại hoài thì lỗi nằm ở linh kiện, xem',
   },
+  /* 08/12/2026: trang sửa máy in bill Quận 10 (đích của hồ sơ Map Hitech 79 Bắc Hải) — dẫn vào từ
+     trang bill cũ và trang sửa máy in Quận 10 để Google tìm ra. */
+  'nap-muc-may-in-bill---thay-muc-may-in-hoa-don': {
+    to: 'sua-may-in-tai-hcm/sua-may-in-bill-quan-10',
+    anchor: 'sửa máy in bill, máy in hóa đơn tại quán ở Quận 10',
+    lead: 'Quán ở gần cửa hàng 79 Bắc Hải có máy in bill không in, không cắt giấy hay mất kết nối thì xem',
+  },
+  'sua-may-in-tai-hcm/sua-may-in-quan-10': {
+    to: 'sua-may-in-tai-hcm/sua-may-in-bill-quan-10',
+    anchor: 'sửa và cài đặt máy in bill cho quán cà phê, quán ăn Quận 10',
+    lead: 'Máy in hóa đơn ở quầy thu ngân, máy in phiếu bếp có trang riêng:',
+  },
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l3110': {
     to: 'Phan-mem-reset-may-in/phan-mem-reset-epson-l1210',
     anchor: 'phần mềm reset Epson L1210',
@@ -1050,7 +1062,9 @@ function bangThoiGianDiChuyen() {
 /* Hồ sơ Google Map "Mực in Hitech - Nạp mực, sửa máy in tận nơi" (79 Bắc Hải, CID 3399204240452265071).
    Tên hồ sơ đổi theo bảng hiệu ngày 03/12/2026. Không ghi giờ ở đây: giờ trên Map (T2–T7 8–17h)
    khác giờ ở chân trang, chủ shop chưa chốt. */
-const CUA_HANG_MAP = new Set(['sua-may-in-tai-hcm/sua-may-in-quan-10', 'home/nap-muc-may-in-quan-10']);
+/* 08/12/2026: thêm trang sửa máy in bill Quận 10 (trang dựng từ data/dich-vu-quan.json — khối in ở nhánh DVQ) */
+const CUA_HANG_MAP = new Set(['sua-may-in-tai-hcm/sua-may-in-quan-10', 'home/nap-muc-may-in-quan-10',
+  'sua-may-in-tai-hcm/sua-may-in-bill-quan-10']);
 function khoiCuaHangMap() {
   return `
       <section class="dia-ban cua-hang-map">
@@ -1376,6 +1390,7 @@ function build() {
       const r = renderDichVuQuan(DVQ_BY_PATH.get(page.path), prefix, cfg, PAGE_SET);
       body = r.html;
       page.blocks = r.blocks;
+      if (CUA_HANG_MAP.has(page.path)) body += khoiCuaHangMap();
     } else if (page.path === PRICE_PATH) {
       body = renderPricePage(page, allPages, prefix);
       body += danCluster(page.path, prefix, PAGE_SET);

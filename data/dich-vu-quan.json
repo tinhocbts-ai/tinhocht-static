@@ -1887,6 +1887,215 @@
       ],
       "lanCan": "Thợ đi Phú Nhuận cũng nhận sửa máy in ở các quận giáp ranh. Ở gần ranh giới thì chọn khu vực của mình:",
       "traLoi": "Sửa máy in tại nhà Phú Nhuận: Mực In Hitech (79 Bắc Hải, Quận 10) tới căn hộ, studio, văn phòng nhỏ trong khoảng 15 phút tuỳ giờ kẹt xe. Hay gặp: máy in màu in sai màu, sọc ảnh; máy wifi mất kết nối sau khi đổi modem; MacBook, iPhone không tìm thấy máy (AirPrint); laser màu báo lỗi drum. Báo giá trước khi sửa, linh kiện thay mới bảo hành 1–3 tháng. Gọi hoặc Zalo 0934 393 550."
+    },
+    {
+      "path": "sua-may-in-tai-hcm/sua-may-in-bill-quan-10",
+      "loai": "sua-may-in",
+      "quan": "quan-10",
+      "_ghi_chu": "08/12/2026: trang đích cho hồ sơ Google Map \"Mực in Hitech - Nạp mực, sửa máy in tận nơi\" (79 Bắc Hải). Mảng bill là của mucinht.com (phan-vung-keyword-2026-07.md) → trang này CHỈ giữ góc địa phương Quận 10, KHÔNG link sang mucinht (chủ shop 08/12: không link chéo giữa các web). Không ghi giá, thời hạn bảo hành: chưa có số liệu cho máy in bill.",
+      "title": "Sửa Máy In Bill, Máy In Hóa Đơn Quận 10 Tận Nơi Cho Quán",
+      "desc": "Sửa máy in bill Quận 10 tại quán: không in, in mờ, không cắt giấy, kẹt giấy, mất kết nối LAN/Wi-Fi. Xprinter, Epson TM-T82, Gprinter. Báo giá trước.",
+      "h1": "Sửa máy in bill, máy in hóa đơn Quận 10 — kỹ thuật tới tận quán từ 79 Bắc Hải",
+      "traLoi": "Sửa máy in bill, máy in hóa đơn Quận 10: Mực in Hitech ở 79 Bắc Hải, phường Hòa Hưng nhận sửa và cài đặt máy in bill, máy in tem cho quán cà phê, quán ăn, shop quanh Bắc Hải, Hòa Hưng, Diên Hồng, Vườn Lài. Lỗi hay gặp: không in, in mờ hoặc ra giấy trắng, không cắt giấy, kẹt giấy, mất kết nối LAN/Wi-Fi. Nhận máy Xprinter, Epson TM-T82, TM-U220, Gprinter, Zywell. Kiểm tra rồi báo giá trước khi làm. Gọi hoặc Zalo 0934 393 550.",
+      "moBai": [
+        "Ở quán cà phê, quán ăn hay shop, máy in bill đứng là quầy thu ngân đứng theo: khách chờ hoá đơn, bếp không nhận được phiếu order, nhân viên phải ghi tay giữa giờ đông. Cửa hàng Mực in Hitech nằm ngay trong Quận 10, số 79 Bắc Hải, nên quán quanh Bắc Hải, Hòa Hưng, Diên Hồng, Vườn Lài gọi là kỹ thuật tới <strong>khoảng 20 phút</strong>, kiểm tra máy ngay tại quầy.",
+        "Máy in bill phần lớn là <strong>máy in nhiệt</strong> khổ 80 mm hoặc 58 mm: Xprinter, Epson TM-T82, Gprinter, Zywell. Máy không dùng mực mà in bằng nhiệt lên giấy cảm nhiệt, nên bệnh nằm ở đầu in nhiệt, dao cắt, trục cao su và đường kết nối với máy tính, máy POS. Riêng Epson TM-U220 là máy in kim, in bằng ruy băng — hay gặp ở bếp, quầy cần in liên giấy. Kỹ thuật xem đúng loại máy rồi mới nói lỗi và <strong>báo giá trước khi làm</strong>."
+      ],
+      "cungQuanDan": "Cùng cửa hàng 79 Bắc Hải, chung số 0934 393 550:",
+      "cungQuan": [
+        {
+          "path": "sua-may-in-tai-hcm/sua-may-in-quan-10",
+          "anchor": "sửa máy in văn phòng Quận 10"
+        },
+        {
+          "path": "home/nap-muc-may-in-quan-10",
+          "anchor": "nạp mực máy in Quận 10"
+        }
+      ],
+      "khoi": [
+        {
+          "t": "h2",
+          "text": "Lỗi máy in bill hay gặp ở quán, shop Quận 10"
+        },
+        {
+          "t": "p",
+          "text": "Máy in bill ở quầy chạy cả ngày, đặt gần máy pha, bếp nóng, hơi dầu mỡ và bụi giấy. Đây là các lỗi chủ quán gọi nhiều nhất:"
+        },
+        {
+          "t": "table",
+          "cols": [
+            "Lỗi",
+            "Thường do",
+            "Kỹ thuật làm gì"
+          ],
+          "rows": [
+            [
+              "Bấm in không ra bill, đèn báo đỏ hoặc nháy",
+              "Hết giấy, nắp chưa đóng khít, cảm biến giấy bẩn, adapter nguồn yếu",
+              "Kiểm tra nắp, cảm biến, nguồn; in trang tự kiểm tra để biết lỗi nằm ở máy hay ở máy tính"
+            ],
+            [
+              "Bill ra giấy trắng, không có chữ",
+              "Lắp ngược cuộn giấy, giấy không phải giấy nhiệt, đầu in hỏng",
+              "Lắp lại đúng mặt nhiệt, thử giấy khác; vẫn trắng thì kiểm tra đầu in và bo mạch"
+            ],
+            [
+              "In mờ, mất nét một dải dọc trên bill",
+              "Đầu in nhiệt bám bụi giấy, mật độ in đặt thấp, đầu in mòn hoặc chết điểm",
+              "Vệ sinh đầu in, chỉnh lại mật độ in; chết điểm thì báo giá thay đầu in nhiệt"
+            ],
+            [
+              "Không cắt giấy, cắt dở, báo lỗi dao",
+              "Mảnh giấy kẹt trong dao cắt, bánh răng dao mòn hoặc gãy",
+              "Gỡ giấy kẹt, vệ sinh cụm dao; mòn, gãy thì báo giá thay dao cắt"
+            ],
+            [
+              "Kẹt giấy, bill chạy xiên, nhăn",
+              "Trục cao su chai hoặc mòn, cuộn giấy sai khổ, lõi giấy to so với ngăn",
+              "Vệ sinh hoặc thay trục cao su, chỉ quán chọn đúng khổ giấy"
+            ],
+            [
+              "Mất kết nối LAN/Wi-Fi, máy bếp không ra phiếu order",
+              "Đổi modem, router làm máy in đổi IP; máy in khác lớp mạng với máy bán hàng",
+              "Lấy IP từ trang tự kiểm tra, đặt IP cố định, khai lại cổng in trên máy tính và phần mềm bán hàng"
+            ],
+            [
+              "Epson TM-U220 in nhạt, chữ đứt nét",
+              "Ruy băng khô mực",
+              "Thay ruy băng, in thử phiếu thật của quán"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Một số lỗi tự kiểm được trước khi gọi: mở nắp xem còn giấy, lắp giấy đúng mặt (cào nhẹ móng tay, mặt nào hiện vệt đen là mặt nhiệt, quay về phía đầu in), tắt máy chờ vài phút rồi bật lại nếu máy in liên tục bị nóng. Không chọc vật kim loại vào dao cắt hay đầu in."
+        },
+        {
+          "t": "h2",
+          "text": "Linh kiện hay phải thay: đầu in nhiệt, dao cắt, trục cao su"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Đầu in nhiệt</strong> — phần đắt nhất của máy in bill. Bill mờ đều cả tờ thường chỉ cần vệ sinh; bill có vệt trắng dọc cố định ở cùng một chỗ mới là dấu hiệu đầu in chết điểm.",
+            "<strong>Dao cắt</strong> — máy in bill khổ 80 mm thường có dao tự cắt. Kẹt giấy vụn là lỗi hay gặp nhất; dao mòn thì bill cắt không đứt, phải xé tay.",
+            "<strong>Trục cao su</strong> — trục ép giấy vào đầu in. Trục chai, mòn làm giấy chạy xiên, kẹt và in không đều.",
+            "<strong>Adapter nguồn, cáp USB, cổng LAN</strong> — hỏng vặt nhưng làm máy chập chờn, lúc in lúc không."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Trước khi thay linh kiện nào, kỹ thuật nói rõ tên linh kiện và chi phí để chủ quán quyết. Máy đã quá cũ, đầu in và dao cắt cùng hỏng, sửa tốn gần bằng đổi máy thì kỹ thuật nói thẳng để quán tính."
+        },
+        {
+          "t": "h2",
+          "text": "Cài đặt máy in bill, máy in tem tại quán"
+        },
+        {
+          "t": "p",
+          "text": "Quán mới mở, đổi máy bán hàng hay thêm máy in bếp thì kỹ thuật tới cài ngay tại quầy:"
+        },
+        {
+          "t": "steps",
+          "buoc": [
+            [
+              "Xem quán in từ đâu",
+              "Máy tính, máy POS hay điện thoại, máy tính bảng; máy in nối qua USB, LAN hay Wi-Fi. Mỗi kiểu cài một cách."
+            ],
+            [
+              "Cài driver, đặt khổ giấy",
+              "Cài driver đúng hãng (Xprinter, Epson, Gprinter, Zywell), đặt khổ 80 mm hoặc 58 mm cho khớp máy, để bill không bị cắt chữ hoặc thừa lề."
+            ],
+            [
+              "Đặt IP cố định cho máy in mạng",
+              "Máy in LAN, Wi-Fi được đặt IP cố định để sau này đổi modem, cúp điện máy in vẫn giữ địa chỉ, bếp không mất phiếu order."
+            ],
+            [
+              "Khai máy in trong phần mềm bán hàng",
+              "Chọn máy in nào ra bill thu ngân, máy nào ra phiếu bếp, phiếu pha chế; với máy in tem thì đặt đúng cỡ tem quán đang dùng."
+            ],
+            [
+              "In thử và chỉ lại cho nhân viên",
+              "In bill, phiếu bếp, tem thật của quán; chỉ nhân viên cách thay cuộn giấy, xử lý khi hết giấy hoặc kẹt giấy."
+            ]
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "Giấy in bill K80, K57 — chọn đúng khổ máy"
+        },
+        {
+          "t": "p",
+          "text": "<strong>K80</strong> là giấy in nhiệt khổ 80 mm, dùng cho máy in bill khổ 80 mm — loại phổ biến ở quán cà phê, quán ăn. <strong>K57</strong> là khổ 57 mm, dùng cho máy in bill nhỏ khổ 58 mm và máy in cầm tay. Mua sai khổ thì giấy không vừa ngăn, chạy xiên, dễ kẹt."
+        },
+        {
+          "t": "p",
+          "text": "Giấy nhiệt chất lượng kém hay nhiều bụi, bám vào đầu in làm bill mau mờ. Quán in nhiều nên dùng một loại giấy ổn định và lau đầu in khi thay vài cuộn. Gọi đặt giấy thì báo khổ máy, kỹ thuật mang theo khi ghé."
+        },
+        {
+          "t": "p",
+          "text": "Cần chọn máy in bill mới hoặc cũ cho quán, hay lấy giấy in nhiệt số lượng lớn, anh/chị nói khi gọi để kỹ thuật tư vấn đúng loại máy, đúng khổ giấy."
+        },
+        {
+          "t": "links",
+          "dan": "Trang liên quan trên Tin Học Hitech:",
+          "items": [
+            {
+              "path": "nap-muc-may-in-bill---thay-muc-may-in-hoa-don",
+              "anchor": "Nạp mực máy in bill, thay mực máy in hoá đơn"
+            },
+            {
+              "path": "nap-muc-may-in-bill---thay-muc-may-in-hoa-don/thay-muc-may-in-bill-epson-tm-u220",
+              "anchor": "Thay mực (ruy băng) máy in bill Epson TM-U220"
+            },
+            {
+              "path": "home/ho-tro-cai-dat-driver-may-in-mien-phi",
+              "anchor": "Hỗ trợ cài driver máy in từ xa"
+            }
+          ]
+        },
+        {
+          "t": "callout",
+          "text": "Máy in bill đang đứng giữa giờ bán? Gọi hoặc nhắn Zalo <strong>0934 393 550</strong>, gửi kèm ảnh tờ bill lỗi hoặc đèn báo trên máy để kỹ thuật mang đúng đồ."
+        }
+      ],
+      "diaBan": {
+        "h2": "Khu vực kỹ thuật tới sửa máy in bill trong Quận 10",
+        "mo": "Cửa hàng ở 79 Bắc Hải, phường Hòa Hưng (phường 15 cũ), ngay trong Quận 10. Quán ở Hòa Hưng, Diên Hồng, Vườn Lài gọi là kỹ thuật tới khoảng 20 phút.",
+        "ket": "Quán gần tiệm có thể mang máy in bill tới 79 Bắc Hải để kiểm tra. Quán đang bán, không rời máy được thì gọi kỹ thuật tới tận quầy. Cửa hàng mở thứ 2 đến thứ 7 từ 8:00 đến 17:00; chủ nhật cửa hàng nghỉ nhưng kỹ thuật vẫn nhận hẹn tận nơi, gọi trước để xếp lịch."
+      },
+      "faqTieuDe": "Chủ quán Quận 10 hay hỏi gì về máy in bill",
+      "faq": [
+        [
+          "Máy in bill in ra giấy trắng có phải hỏng đầu in không?",
+          "Thường không. Hay gặp nhất là lắp ngược cuộn giấy hoặc dùng giấy không phải giấy nhiệt. Cào nhẹ móng tay lên giấy, mặt nào hiện vệt đen là mặt nhiệt, mặt đó phải quay về phía đầu in. Lắp đúng mà vẫn trắng mới tính tới đầu in hoặc bo mạch."
+        ],
+        [
+          "Máy in bill không cắt giấy thì sửa tại quán được không?",
+          "Kỹ thuật kiểm tra ngay tại quán. Nếu do mảnh giấy vụn kẹt trong dao thì gỡ và vệ sinh tại chỗ. Nếu dao cắt đã mòn hoặc gãy bánh răng thì báo giá thay dao cắt, chủ quán đồng ý mới làm."
+        ],
+        [
+          "Đổi modem Wi-Fi xong máy in bếp không ra phiếu order nữa, vì sao?",
+          "Máy in mạng thường bị đổi địa chỉ IP sau khi đổi modem, router, nên máy bán hàng gửi lệnh sai chỗ. Kỹ thuật in trang tự kiểm tra để lấy IP, đặt IP cố định cho máy in rồi khai lại trong phần mềm bán hàng."
+        ],
+        [
+          "Giấy K80 và K57 khác nhau thế nào?",
+          "K80 là khổ 80 mm cho máy in bill khổ 80 mm, K57 là khổ 57 mm cho máy khổ 58 mm và máy cầm tay. Xem khổ máy trên tem dán hoặc ngăn giấy, mua đúng khổ để giấy không chạy xiên, không kẹt."
+        ],
+        [
+          "Quán mới mở cần cài máy in bill, máy in tem thì có cài tại quán không?",
+          "Có. Kỹ thuật tới quán cài driver, đặt khổ giấy, đặt IP cho máy in mạng, khai máy in thu ngân, máy in bếp, máy in tem trong phần mềm bán hàng rồi in thử bằng bill, tem thật của quán."
+        ],
+        [
+          "Sửa máy in bill tính tiền thế nào?",
+          "Kỹ thuật kiểm tra máy rồi báo giá trước, nói rõ tiền công và linh kiện cần thay; chủ quán đồng ý mới làm. Gọi hoặc gửi ảnh lỗi qua Zalo 0934 393 550 để được tư vấn trước."
+        ],
+        [
+          "Chủ nhật máy in bill hỏng thì có người tới không?",
+          "Cửa hàng 79 Bắc Hải mở thứ 2 đến thứ 7 từ 8:00 đến 17:00, chủ nhật nghỉ. Kỹ thuật đi tận nơi vẫn nhận hẹn cả chủ nhật, nên gọi trước 0934 393 550 để xếp lịch."
+        ]
+      ],
+      "lanCan": "Quán, văn phòng ở quận giáp Quận 10 cần sửa máy in thì chọn khu vực gần mình:"
     }
   ]
 }

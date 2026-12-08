@@ -415,7 +415,7 @@ file `D:\AUTOMATION\adsgoogle\data\keywords\2026-11-17\TU-KHOA-MOI-theo-web.md`.
 `node tools/anh-man-hinh.js` (ảnh gốc ở `adsgoogle/data/sites/tinhocht/anh-huy-lenh-in/`). Máy in ảo "Canon LBP2900" (driver Print To PDF, cổng LPT1
 để lệnh kẹt thật) đã gỡ sau khi chụp. Chưa chụp được: trạng thái "Deleting" (lệnh xoá đi luôn) và thư mục spool\PRINTERS trong File Explorer.
 
-## 🖨️ 2 bài mới Canon G1010/G2010 (28/11/2026) — BẢN NHÁP TRÊN MÁY, CHƯA commit, CHƯA push
+## 🖨️ 2 bài mới Canon G1010/G2010 (28/11/2026) — ĐÃ PUSH 28/11 (efd3376, abc4692), cả 2 URL và 3 ảnh trả 200
 
 Thuộc kế hoạch cụm máy màu: Nam Phong để nguyên, nhóm lỗi máy màu đặt ở tinhocht
 (xem `..\tinhocnamphong.net\_config\CHIEN-LUOC-CUM-MAY-MAU-2026-11.md` mục 10). Chủ shop bảo "viết đi" và gửi 3 ảnh máy G2010 thật.
@@ -430,4 +430,12 @@ Thuộc kế hoạch cụm máy màu: Nam Phong để nguyên, nhóm lỗi máy 
 - `tools/new-pages.js`: thêm `quyTrinh[].kieu = 'muc'` (các mục ngang hàng, không đánh "Bước n").
 - Đo trùng 5 từ liền: hai bài với nhau 14,7%; với trang reset G1010 ~14% (phần lớn là header/footer).
 - Chưa kiểm trên máy thật: nút bấm tiếp tục in của G2010 sau E02/E08 (bài ghi Black hoặc Color); chỗ mở IJ Printer Assistant Tool trên Windows.
-- Việc tiếp: chủ shop duyệt → `node tools/ngay-dang.js` sau commit → push. Chấm GSC sau 4 và 8 tuần kể từ ngày push.
+- Chủ shop duyệt "đẩy lên" 28/11. Chưa gửi yêu cầu lập chỉ mục. Chấm GSC 26/12/2026 và 23/01/2027.
+
+- 03/12/2026: thêm khối "Cửa hàng Mực in Hitech" (tên hồ sơ Map mới + link Maps/đánh giá) vào 2 trang Q10 qua build-site.js CUA_HANG_MAP — việc map, xem google-map/gbp/ho-so/hitech-q10/TOI-UU.md. Chưa push.
+
+- 04/12/2026: đã push khối cửa hàng Hitech lên GitHub Pages (commit aaac611), kiểm live OK. Ghi phía map: google-map/SESSION-NOTES.md.
+- 04/12/2026: đổi giờ chân trang + JSON-LD theo hồ sơ Map Hitech (commit 113823e). Ghi phía map: google-map/SESSION-NOTES.md.
+- 08/12/2026: trang mới `sua-may-in-tai-hcm/sua-may-in-bill-quan-10` (sửa/cài máy in bill Quận 10, đích cho hồ sơ Map Hitech 79 Bắc Hải) — khai trong data/dich-vu-quan.json, khối cửa hàng Map qua CUA_HANG_MAP, BOOST_LINK từ trang bill cũ + trang sửa máy in Q10, 1 link ngữ cảnh sang mucinht bill hub. Không ghi giá/bảo hành. Đã build NOINDEX=0, CHƯA commit, CHƯA push — chờ chủ shop duyệt. Sau push: `node tools/ngay-dang.js`.
+
+- 08/12/2026: trang mới sua-may-in-tai-hcm/sua-may-in-bill-quan-10 (đích link cho hồ sơ Map Hitech Q10, đẩy in bill) + khối cửa hàng Hitech trên trang này; không link sang web khác. Việc map: google-map/SESSION-NOTES.md.

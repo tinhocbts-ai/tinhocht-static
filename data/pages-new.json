@@ -3,6 +3,144 @@
   "_can_cu": "Chọn model dựa trên: (1) gợi ý tìm kiếm của Google cho thấy có người tìm, (2) tinhocnamphong.net cùng hệ thống đã có sẵn file tải nên link tải là thật, (3) site đang xếp hạng tốt cụm reset Epson nên viết thêm model là đi trên nền uy tín sẵn có.",
   "pages": [
     {
+      "_ghichu": "Epson L120 — ~100 luot/th (Google Ads 12/2026), model don nang pho bien, site chua co. Anh AdjProg tai su dung tu bai L310. Khong gan link tai crack; day CTA goi/key.",
+      "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l120",
+      "title": "Phần Mềm Reset Epson L120 — Hướng Dẫn Reset Bộ Đếm Mực Thải",
+      "desc": "Cách reset bộ đếm mực thải Epson L120 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không nhận lệnh in dù bình mực còn đầy.",
+      "h1": "Phần mềm reset Epson L120 — hướng dẫn reset bộ đếm mực thải",
+      "model": "Epson L120",
+      "dongMay": "L120",
+      "loi": "nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo \"Service Required\" hoặc \"Ink pad is at the end of its service life\"",
+      "anh": [
+        { "file": "l3th7l", "viTri": 0, "alt": "Màn hình Waste ink pad counter của Adjustment Program khi reset Epson L120", "chu": "Bước quan trọng: tích <strong>Main pad counter</strong> rồi bấm Initialize để đưa bộ đếm mực thải về 0." },
+        { "file": "7ikcm2", "viTri": 0, "alt": "File AdjProg.exe trong thư mục phần mềm reset Epson", "chu": "File chạy tên <strong>AdjProg.exe</strong>, mô tả là “Adjustment program for EPSON Inkjet Printer / Scanner”." }
+      ],
+      "dacDiem": [
+        "Khổ A4, 4 màu, dùng mực Epson <strong>664</strong> loại đổ bình (khác dòng mới dùng mực 003)",
+        "<strong>Chỉ in</strong> — không scan, không copy, không wifi; kết nối bằng dây USB",
+        "Máy đời cũ nhưng cực bền, còn rất nhiều ở văn phòng, tiệm photo, nơi in giấy tờ hằng ngày",
+        "Vì hay in số lượng lớn, bộ đếm mực thải đầy nhanh hơn các máy chỉ in thỉnh thoảng"
+      ],
+      "viSaoDay": "L120 thường được mua về <strong>in số lượng lớn</strong> — hoá đơn, giấy tờ, tài liệu — nên mỗi ngày chạy liên tục. Ngoài mực in ra giấy, mỗi chu trình làm sạch đầu in lại đẩy một ít mực xuống miếng thấm mực thải. In càng nhiều, miếng thấm càng mau đầy, tới ngưỡng là máy tự khoá để mực thải khỏi tràn ra bo mạch.",
+      "luuYRieng": [
+        "L120 dùng mực <strong>664</strong>, bản Adjustment Program cũng là bản riêng cho đời máy này — không dùng chung với L1210, L3210 (vốn dùng mực 003).",
+        "Máy chỉ có cổng USB: cắm dây thẳng vào máy tính là phần mềm thấy máy, không phải dò wifi."
+      ],
+      "faqRieng": [
+        [ "Reset Epson L120 có mất bảo hành hay hỏng máy không ?", "Không. Reset bộ đếm chỉ ghi lại con số đếm mực thải trong bộ nhớ máy về 0, không đụng tới phần cứng. L120 đời cũ gần như đã hết hạn bảo hành từ lâu, và đây là việc bảo trì bình thường thợ nào cũng làm." ],
+        [ "Reset xong một thời gian L120 lại báo 2 đèn thì sao ?", "Bình thường với máy in nhiều: bộ đếm đầy lại thì reset lần nữa. Nhưng nếu khoảng cách giữa hai lần reset ngày càng ngắn, hoặc đáy máy có mùi mực, ẩm ướt thì miếng thấm mực thải đã quá bão hoà — cần thay miếng thấm chứ không chỉ reset. Gọi 0934 393 550 để kiểm tra." ],
+        [ "Máy L120 còn đầy mực mà không in được là bị gì ?", "Lượng mực trong bình không liên quan tới lỗi này. Máy khoá vì bộ đếm mực <em>thải</em> (mực bỏ đi khi làm sạch đầu in) báo đầy, không phải vì hết mực in. Reset bộ đếm là in tiếp." ]
+      ],
+      "moBai": "Epson <strong>L120</strong> là máy in phun đơn năng khổ A4, dùng mực 664, rất phổ biến ở văn phòng và tiệm in giấy tờ vì bền và in được nhiều. Khi bộ đếm mực thải đầy, máy nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo “Service Required”, không nhận lệnh in dù bình mực còn đầy. Cách xử lý là reset lại bộ đếm bằng Adjustment Program.",
+      "dauHieu": [
+        "Hai đèn giấy và mực nháy đỏ xen kẽ ngay khi bật máy, máy không in",
+        "Máy tính báo Service Required hoặc “Ink pad is at the end of its service life”",
+        "Bình mực nhìn còn đầy nhưng lệnh in treo trong hàng đợi, không ra giấy"
+      ],
+      "buocRieng": {
+        "2": "Giải nén file vừa tải, chạy <strong>AdjProg.exe</strong> bằng chuột phải → <strong>Run as administrator</strong>. L120 chỉ có cổng USB nên cắm dây thẳng vào máy tính rồi bật máy in lên.",
+        "8": "Tắt máy in bằng nút nguồn, chờ khoảng 10 giây rồi bật lại. Hai đèn đỏ hết nháy, chỉ còn đèn nguồn sáng là xong — in thử một trang."
+      },
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l110-l210-l300"
+      ]
+    },
+    {
+      "_ghichu": "Epson L360/L365 — ~100 luot/th gop (Google Ads 12/2026), rat pho bien VN, cung ho AdjProg voi L310 (anh slcmvv co san L360/L365 trong o Model Name). Khong gan link tai crack; day CTA goi/key.",
+      "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365",
+      "title": "Phần Mềm Reset Epson L360, L365 — Hướng Dẫn Reset Bộ Đếm",
+      "desc": "Cách reset bộ đếm mực thải Epson L360 và L365 bằng Adjustment Program: sửa máy nháy 2 đèn đỏ, báo tràn bộ đếm, không in được dù còn mực. Có lưu ý riêng cho bản L365 có wifi.",
+      "h1": "Phần mềm reset Epson L360 / L365 — hướng dẫn reset bộ đếm mực thải",
+      "model": "Epson L360",
+      "dongMay": "L360, L365",
+      "loi": "nháy 2 đèn đỏ (đèn giấy và đèn mực) luân phiên và máy tính báo tràn bộ đếm mực thải",
+      "anh": [
+        { "file": "slcmvv", "viTri": 0, "alt": "Ô Model Name của Adjustment Program có sẵn L360 và L365 trong danh sách", "chu": "Màn hình Adjustment Program: ô <strong>Model Name</strong> có sẵn L360, L365 — chọn đúng đời máy của bạn, chọn sai thì reset không ăn." },
+        { "file": "13t51fl", "viTri": 0, "alt": "Màn hình Waste ink pad counter, tích Main pad counter rồi bấm Initialize", "chu": "Tích <strong>Main pad counter</strong>, bấm <strong>Initialize</strong> để đưa bộ đếm về 0, rồi Finish." }
+      ],
+      "dacDiem": [
+        "Khổ A4, 4 màu, dùng mực Epson <strong>664</strong> loại đổ bình",
+        "Máy <strong>đa năng</strong>: in – scan – copy (khác L120, L130 chỉ in)",
+        "L360 không wifi; <strong>L365 có wifi</strong> — đây là điểm khác nhau đáng kể duy nhất giữa hai đời",
+        "Một trong những máy in phun bán chạy nhất ở Việt Nam, gặp rất nhiều ở nhà và văn phòng"
+      ],
+      "viSaoDay": "L360 và L365 làm cả in lẫn scan, copy nên gần như ngày nào cũng chạy. Mỗi lần bật máy hoặc để lâu không dùng, máy tự chạy chu trình làm sạch đầu in và đẩy mực thừa xuống miếng thấm mực thải. Qua một thời gian miếng thấm đầy tới ngưỡng, máy khoá lại và báo 2 đèn đỏ — đây là cơ chế bảo vệ, không phải máy hỏng.",
+      "luuYRieng": [
+        "L360 và L365 <strong>cùng một bản Adjustment Program</strong> (chung họ với L310, L220). Trong ô Model Name chọn đúng L360 hay L365 theo máy của bạn.",
+        "Với <strong>L365 có wifi</strong>: khi reset vẫn phải <strong>cắm dây USB</strong> nối máy in với máy tính, phần mềm không reset qua wifi được. Reset xong rút dây, in qua wifi lại bình thường."
+      ],
+      "faqRieng": [
+        [ "Epson L360 và L365 reset có giống nhau không ?", "Gần như giống hệt. Hai máy dùng chung bản Adjustment Program và chung các bước. Khác biệt duy nhất: L365 có wifi nên khi reset nhớ cắm dây USB (phần mềm không chạy qua wifi), còn L360 vốn chỉ có USB nên không phải bận tâm." ],
+        [ "Chọn nhầm L360 thành L310 trong phần mềm có sao không ?", "Có — reset sẽ không ăn. L310, L360, L365 tuy cùng họ nhưng là các dòng riêng trong danh sách Model Name. Chọn sai thì phần mềm vẫn chạy, vẫn báo thành công nhưng bộ đếm không về 0, bật lại máy đèn vẫn nháy. Chọn lại đúng model rồi làm lại." ],
+        [ "Reset L365 xong in qua wifi lại được không ?", "Được. Việc cắm dây USB chỉ để phần mềm reset nhìn thấy máy. Reset xong, tắt bật lại máy, rút dây USB thì L365 vẫn in qua wifi như cũ, không mất kết nối mạng đã lưu." ]
+      ],
+      "moBai": "Epson <strong>L360</strong> và <strong>L365</strong> là hai máy in phun đa năng (in – scan – copy) khổ A4 rất phổ biến ở Việt Nam, dùng mực 664. Khi bộ đếm mực thải đầy, máy nháy 2 đèn đỏ luân phiên và báo tràn bộ đếm, không in được dù bình còn mực. Hai máy chỉ khác nhau ở chỗ L365 có wifi; cách reset bộ đếm thì như nhau — chạy Adjustment Program đưa bộ đếm về 0.",
+      "dauHieu": [
+        "Đèn giấy và đèn mực nháy đỏ luân phiên khi bật máy",
+        "Máy tính báo tràn bộ đếm mực thải / “Ink pad is at the end of its service life”",
+        "Máy copy, scan vẫn được nhưng lệnh in thì treo, không ra giấy"
+      ],
+      "buocRieng": {
+        "2": "Giải nén file, chạy <strong>AdjProg.exe</strong> bằng chuột phải → <strong>Run as administrator</strong>. <strong>Cắm dây USB</strong> nối máy in với máy tính (kể cả L365 có wifi — reset không chạy qua wifi), rồi bật máy in lên.",
+        "8": "Tắt máy in, chờ 10 giây rồi bật lại. Hết nháy 2 đèn, chỉ còn đèn nguồn sáng. In thử một trang; với L365 có thể rút dây USB rồi in qua wifi lại."
+      },
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l110-l210-l300"
+      ]
+    },
+    {
+      "_ghichu": "Epson L130/L220 — ~60 luot/th gop (Google Ads 12/2026), cung ho AdjProg L310. Khong gan link tai crack; day CTA goi/key.",
+      "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220",
+      "title": "Phần Mềm Reset Epson L130, L220 — Hướng Dẫn Reset Bộ Đếm",
+      "desc": "Cách reset bộ đếm mực thải Epson L130 và L220 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không in được. L130 chỉ in, L220 in–scan–copy.",
+      "h1": "Phần mềm reset Epson L130 / L220 — hướng dẫn reset bộ đếm mực thải",
+      "model": "Epson L130",
+      "dongMay": "L130, L220",
+      "loi": "nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo \"Service Required\" / tràn bộ đếm mực thải",
+      "anh": [
+        { "file": "sryn85", "viTri": 0, "alt": "Danh sách Particular adjustment mode, chọn Waste ink pad counter để reset Epson L130 L220", "chu": "Trong danh sách, kéo tới <strong>Waste ink pad counter</strong>, chọn rồi bấm OK." },
+        { "file": "l3th7l", "viTri": 0, "alt": "Màn hình Waste ink pad counter, tích Main pad counter rồi Check hoặc Initialize", "chu": "Tích <strong>Main pad counter</strong>, bấm <strong>Initialize</strong> để đưa bộ đếm về 0." }
+      ],
+      "dacDiem": [
+        "Khổ A4, 4 màu, dùng mực Epson <strong>664</strong> loại đổ bình",
+        "<strong>L130 chỉ in</strong>; <strong>L220 in – scan – copy</strong> — đây là điểm khác nhau chính giữa hai đời",
+        "Cả hai đều không wifi, kết nối bằng dây USB",
+        "Máy đời cũ, nhỏ gọn, còn nhiều ở nhà và văn phòng in ít"
+      ],
+      "viSaoDay": "Dù L130 chỉ in hay L220 làm thêm scan, copy, cả hai đều tự chạy chu trình làm sạch đầu in mỗi lần bật máy và đẩy mực thừa xuống miếng thấm mực thải. Những máy này hay bị bật – tắt nhiều lần trong ngày để in vài tờ, mà mỗi lần bật là một lần hao bộ đếm, nên máy <strong>in ít vẫn đầy bộ đếm</strong> rồi khoá lại.",
+      "luuYRieng": [
+        "L130 và L220 <strong>cùng một bản Adjustment Program</strong>, chung họ với L310, L360. Chọn đúng L130 hay L220 trong ô Model Name theo máy của bạn.",
+        "L220 có scan nhưng reset chỉ đụng tới bộ đếm in — chức năng scan, copy không ảnh hưởng gì khi reset."
+      ],
+      "faqRieng": [
+        [ "L130 và L220 khác nhau chỗ nào, reset có khác không ?", "Khác ở chức năng: L130 chỉ in, L220 in được và scan, copy được. Về reset bộ đếm mực thải thì hai máy dùng chung bản phần mềm và chung các bước, chỉ cần chọn đúng model trong danh sách." ],
+        [ "Máy L130 báo 2 đèn đỏ, reset là hết hẳn hay bị lại ?", "Reset là in tiếp ngay. Bộ đếm sẽ đầy lại sau một thời gian in nữa và cần reset lần sau — đó là chuyện bình thường. Chỉ khi hai lần reset ngày càng sát nhau, hoặc đáy máy ẩm mực thì mới cần thay miếng thấm mực thải. Gọi 0934 393 550 nếu cần kiểm tra." ],
+        [ "Chọn model trong phần mềm không thấy L130 / L220 thì sao ?", "Danh sách Model Name của bản Adjustment Program đúng họ sẽ có sẵn L130, L220 (chung nhóm với L310, L360, L365). Nếu không thấy, nghĩa là đang mở nhầm bản cho dòng máy khác — cần đúng bản phần mềm cho họ máy này. Chọn sai model thì reset không về 0." ]
+      ],
+      "moBai": "Epson <strong>L130</strong> (chỉ in) và <strong>L220</strong> (in – scan – copy) là hai máy in phun khổ A4 đời cũ, dùng mực 664, còn khá nhiều ở nhà và văn phòng. Khi bộ đếm mực thải đầy, máy nháy 2 đèn đỏ và máy tính báo “Service Required”, không in được dù bình còn mực. Hai máy dùng chung cách reset: chạy Adjustment Program đưa bộ đếm về 0.",
+      "dauHieu": [
+        "Đèn giấy và đèn mực nháy đỏ xen kẽ khi bật máy",
+        "Máy tính báo Service Required / tràn bộ đếm mực thải",
+        "Với L220: scan và copy vẫn chạy nhưng in thì bị treo lệnh"
+      ],
+      "buocRieng": {
+        "2": "Giải nén file, chạy <strong>AdjProg.exe</strong> bằng chuột phải → <strong>Run as administrator</strong>. Cả L130 và L220 đều nối bằng dây USB, cắm thẳng vào máy tính rồi bật máy in lên.",
+        "8": "Tắt máy in, chờ 10 giây rồi bật lại cho hết nháy 2 đèn. In thử một trang; với L220 thử thêm một bản copy để chắc máy đã bình thường."
+      },
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l110-l210-l300"
+      ]
+    },
+    {
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l3250-l3251",
       "title": "Phần Mềm Reset Epson L3250/L3251 — Tool Miễn Phí, 8 Bước",
       "desc": "Tải phần mềm reset bộ đếm mực thải Epson L3250, L3251, L3256 và hướng dẫn reset từng bước bằng Adjustment Program. Sửa lỗi 2 đèn đỏ nhấp nháy, in tiếp bình thường.",

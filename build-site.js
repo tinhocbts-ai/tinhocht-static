@@ -1077,6 +1077,38 @@ function khoiCuaHangMap() {
       </section>`;
 }
 
+/* Khối CTA cho cụm reset Epson (chốt 12/12/2026 với chủ shop).
+   Chủ shop chốt: GIỮ bài AdjProg/reset đang xếp hạng (từ khoá khách tìm), chỉ CHÈN khối CTA
+   "gọi / xài key". KHÔNG đưa màn hình công cụ nội bộ của tiệm lên web (tránh lộ app), ảnh bài
+   dùng banner + sơ đồ bước sẵn có. Key reset 130.000đ/máy (giá riêng tinhocht; mucinht khác).
+   Khối giống nhau giữa các trang = coi như lời kêu gọi (boilerplate), cố ý ngắn để không làm
+   tăng độ trùng thân bài của cụm (xem memory trang-reset-trung-nhau-nang). */
+const CTA_RESET = new Set([
+  'Phan-mem-reset-may-in',
+  'Phan-mem-reset-may-in/cach-reset-may-in',
+  'Phan-mem-reset-may-in/adjustment-program-epson',
+  'Phan-mem-reset-may-in/tool-reset-bo-dem-epson-l3210',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l3110',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l1110',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l1210',
+  'Phan-mem-reset-may-in/download-phan-mem-reset-epson-l3150',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l3250-l3251',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l4150-l4160',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l805',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l1800',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l110-l210-l300',
+  'Phan-mem-reset-may-in/Phan-mem-reset-may-in-epson-l350',
+  'thu-thuat-tin-hoc/thu-thuat-may-in/phan-mem-reset-may-in-epson-l310',
+]);
+function khoiCtaReset() {
+  return `
+      <section class="them-noi-dung cta-reset">
+        <h3>Cần key reset hay ngại dính virus?</h3>
+        <p>Bản Adjustment Program tải trôi nổi trên mạng hay bị đóng gói lại kèm mã độc và thường bắt tắt Windows Defender mới chạy được — tắt diệt virus là mở cửa cho mọi thứ khác lọt vào máy. Reset một cái máy in mà rước virus vào thì không đáng.</p>
+        <p><strong>Gọi hoặc nhắn Zalo <a href="tel:${cfg.hotlineTel}">${cfg.hotlineDisplay}</a></strong> — tiệm gửi key reset dùng được ngay (130.000đ một máy), hoặc kỹ thuật tới tận nơi tại TP.HCM reset giúp, in thử đạt rồi mới tính tiền.</p>
+      </section>`;
+}
+
 function noiDungThem(p) {
   const o = THEM[p];
   if (!o || !o.khoi) return '';
@@ -1384,6 +1416,7 @@ function build() {
     let body;
     if (NEW_BY_PATH.has(page.path)) {
       body = renderNewPage(NEW_BY_PATH.get(page.path), prefix, cfg, new Map(pages.map(x => [x.path, x.title])));
+      if (CTA_RESET.has(page.path)) body += khoiCtaReset();
     } else if (DVQ_BY_PATH.has(page.path)) {
       /* Trang sửa máy tính / sửa máy in theo quận: nội dung viết lại, blocks sinh kèm để
          dữ liệu có cấu trúc đọc được hỏi–đáp (FAQPage) và trích mô tả cho danh sách con */
@@ -1403,6 +1436,7 @@ function build() {
       if (BOOST_LINK[page.path]) body += boostLinkBlock(BOOST_LINK[page.path], prefix);
       /* Hai trang trùng lặp nặng nhất: nối thêm phần nội dung riêng đã viết sẵn */
       if (THEM[page.path]) { body += noiDungThem(page.path); themVaoBlocks(page); }
+      if (CTA_RESET.has(page.path)) body += khoiCtaReset();
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới
          trang liên quan nhất, để Google thấy quan hệ mà không sinh đoạn trùng nhau */
       body += danCluster(page.path, prefix, PAGE_SET);

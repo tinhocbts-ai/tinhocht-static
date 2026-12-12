@@ -1134,6 +1134,10 @@
       "h1": "Máy Epson của bạn dùng bản reset nào — bảng tra theo model",
       "model": "Epson",
       "dongMay": "L110, L210, L310, L360, L805, L1110, L1210, L1800, L3110, L3150, L3210, L3250, L4150",
+      "anh": [
+        { "file": "slcmvv", "alt": "Giao diện Epson Adjustment Program — chọn đời máy ở ô Model Name (L130, L220, L310, L360, L365)", "chu": "Màn hình Adjustment Program: bấm Select rồi chọn đúng đời máy ở ô Model Name — chọn sai thì reset không ăn.", "viTri": 0 },
+        { "file": "7ikcm2", "alt": "File AdjProg.exe trong thư mục Adjustment Program sau khi giải nén", "chu": "File chạy tên AdjProg.exe, mô tả là “Adjustment program for EPSON Inkjet Printer / Scanner”.", "viTri": 1 }
+      ],
       "loi": "nháy 2 đèn đỏ và báo tràn bộ đếm mực thải",
       "faqChung": false,
       "luuYChung": false,

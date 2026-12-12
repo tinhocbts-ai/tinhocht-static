@@ -3,6 +3,98 @@
   "_can_cu": "Chọn model dựa trên: (1) gợi ý tìm kiếm của Google cho thấy có người tìm, (2) tinhocnamphong.net cùng hệ thống đã có sẵn file tải nên link tải là thật, (3) site đang xếp hạng tốt cụm reset Epson nên viết thêm model là đi trên nền uy tín sẵn có.",
   "pages": [
     {
+      "_ghichu": "Epson L380/L385 — ~40 luot/th gop (Google Ads 12/2026), doi ke cua L360/L365, muc 664. CA HAI deu co wifi; khac nhau o do phan giai scan (L385 1200x2400 net hon L380 600x1200) — KHONG phai wifi. Anh AdjProg generic. Khong gan link tai; day CTA goi/key. CHUA PUSH (lo giu lai de theo doi).",
+      "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l380-l385",
+      "title": "Phần Mềm Reset Epson L380, L385 — Hướng Dẫn Reset Bộ Đếm",
+      "desc": "Cách reset bộ đếm mực thải Epson L380 và L385 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không in được dù còn mực. Hai máy dùng chung cách reset.",
+      "h1": "Phần mềm reset Epson L380 / L385 — hướng dẫn reset bộ đếm mực thải",
+      "model": "Epson L380",
+      "dongMay": "L380, L385",
+      "loi": "nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo \"Service Required\" / tràn bộ đếm mực thải",
+      "anh": [
+        { "file": "sryn85", "viTri": 0, "alt": "Danh sách Particular adjustment mode, chọn Waste ink pad counter khi reset Epson L380 L385", "chu": "Trong <strong>Particular adjustment mode</strong>, kéo tới <strong>Waste ink pad counter</strong>, chọn rồi bấm OK." },
+        { "file": "13t51fl", "viTri": 0, "alt": "Màn hình Waste ink pad counter, tích Main pad counter rồi bấm Initialize", "chu": "Tích <strong>Main pad counter</strong>, bấm <strong>Initialize</strong> để đưa bộ đếm về 0." }
+      ],
+      "dacDiem": [
+        "Khổ A4, 4 màu, dùng mực Epson <strong>664</strong> loại đổ bình",
+        "Máy <strong>đa năng</strong>: in – scan – copy, là đời kế của L360/L365",
+        "Cả hai <strong>đều có wifi</strong>; khác nhau ở độ phân giải scan — L385 quét 1200×2400 nét hơn L380 600×1200",
+        "Máy phổ biến ở nhà và văn phòng nhỏ in tài liệu, giấy tờ hằng ngày"
+      ],
+      "viSaoDay": "Nhiều người thấy vô lý vì L380, L385 in chưa nhiều mà đã báo đầy. Mấu chốt là máy có cả scan và copy: mỗi lần khởi động hay sau mỗi lần copy, đầu in lại được súc rửa và một ít mực bị gạt bỏ xuống miếng thấm mực thải. Lượng mực thải này cộng dồn theo <strong>số lần dùng máy</strong> chứ không theo số trang in — nên máy bị bật, tắt nhiều lần trong ngày sẽ đầy bộ đếm sớm và tự khoá lại dù giấy tờ in ra chẳng bao nhiêu.",
+      "luuYRieng": [
+        "L380 và L385 <strong>cùng một bản Adjustment Program</strong> (chung họ mực 664 với L310, L360). Trong ô Model Name chọn đúng L380 hay L385 theo máy của bạn.",
+        "Khi reset vẫn phải <strong>cắm dây USB</strong> nối máy in với máy tính, phần mềm không chạy qua wifi. Reset xong rút dây, in qua wifi lại bình thường."
+      ],
+      "faqRieng": [
+        [ "Epson L380 và L385 khác nhau chỗ nào, reset có khác không ?", "Khác chính ở độ phân giải scan: L385 quét 1200×2400 dpi nét hơn, L380 là 600×1200 dpi; phần in, copy, wifi gần như nhau. Về reset bộ đếm thì hai máy dùng chung bản phần mềm và chung các bước, chỉ cần chọn đúng model trong danh sách." ],
+        [ "Máy L380 báo 2 đèn đỏ nhưng mực còn đầy là bị gì ?", "Lỗi này không liên quan tới lượng mực in. Máy khoá vì bộ đếm mực <em>thải</em> (mực bỏ đi khi làm sạch đầu in) báo đầy, không phải vì hết mực. Reset bộ đếm về 0 là máy in tiếp." ],
+        [ "L380 có phải đời cũ của L360 không ?", "L380, L385 là đời kế của L360, L365, cùng dùng mực 664 và cùng là máy in – scan – copy. Cách reset giống nhau. Nếu bạn còn cả hai đời máy trong nhà thì mỗi máy vẫn chọn đúng tên model của nó khi reset." ]
+      ],
+      "moBai": "Epson <strong>L380</strong> và <strong>L385</strong> là hai máy in phun đa năng (in – scan – copy) khổ A4, dùng mực 664, là đời kế của L360/L365. Khi bộ đếm mực thải đầy, máy nháy 2 đèn đỏ và máy tính báo “Service Required”, không in được dù bình còn mực. Hai máy chỉ khác nhau ở độ phân giải scan; cách reset bộ đếm thì như nhau — chạy Adjustment Program đưa bộ đếm về 0.",
+      "dauHieu": [
+        "Đèn giấy và đèn mực nháy đỏ xen kẽ khi bật máy",
+        "Máy tính báo Service Required / tràn bộ đếm mực thải",
+        "Máy scan, copy vẫn được nhưng lệnh in thì treo, không ra giấy"
+      ],
+      "buocRieng": {
+        "2": "Giải nén file vừa tải, chạy <strong>AdjProg.exe</strong> bằng chuột phải → <strong>Run as administrator</strong>. Cắm dây USB nối máy in với máy tính (kể cả khi máy có wifi — reset không chạy qua wifi), bật máy in lên.",
+        "8": "Tắt máy in, chờ 10 giây rồi bật lại cho hết nháy 2 đèn. In thử một trang; thử thêm một bản copy để chắc máy đã bình thường."
+      },
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220"
+      ]
+    },
+    {
+      "_ghichu": "Epson L5190/L5290 — ~50 luot/th gop (Google Ads 12/2026), EcoTank van phong in-scan-copy-FAX, muc 003 (da xac minh web 12/12). L5290 co ADF 30 to, L5190 khong. Wifi+LAN nhung reset qua USB. Anh AdjProg generic. Khong gan link tai; day CTA goi/key. CHUA PUSH.",
+      "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l5190-l5290",
+      "title": "Phần Mềm Reset Epson L5190, L5290 — Hướng Dẫn Reset Bộ Đếm",
+      "desc": "Cách reset bộ đếm mực thải Epson L5190 và L5290 bằng Adjustment Program: xử lý máy văn phòng in–scan–copy–fax báo tràn bộ đếm, không in được dù còn mực. Lưu ý máy có wifi/LAN vẫn reset qua USB.",
+      "h1": "Phần mềm reset Epson L5190 / L5290 — hướng dẫn reset bộ đếm mực thải",
+      "model": "Epson L5190",
+      "dongMay": "L5190, L5290",
+      "loi": "báo tràn bộ đếm mực thải / \"Service Required\" trên màn hình và không nhận lệnh in",
+      "anh": [
+        { "file": "l3th7l", "viTri": 0, "alt": "Màn hình Waste ink pad counter của Adjustment Program khi reset Epson L5190 L5290", "chu": "Bước chính: tích <strong>Main pad counter</strong> rồi bấm <strong>Initialize</strong> để đưa bộ đếm mực thải về 0." },
+        { "file": "7ikcm2", "viTri": 0, "alt": "File AdjProg.exe của phần mềm reset Epson sau khi giải nén", "chu": "File chạy tên <strong>AdjProg.exe</strong>, mô tả “Adjustment program for EPSON Inkjet Printer / Scanner”." }
+      ],
+      "dacDiem": [
+        "Máy văn phòng EcoTank khổ A4, dùng mực Epson <strong>003</strong> (khác dòng 664 đời cũ)",
+        "Đa năng: <strong>in – scan – copy – fax</strong>, có wifi, Wi-Fi Direct và cổng mạng LAN",
+        "<strong>L5290 có khay nạp tài liệu ADF 30 tờ</strong> (scan, copy nhiều trang tự động); L5190 chỉ có kính scan phẳng",
+        "Chạy công suất văn phòng, in và copy nhiều nên bộ đếm mực thải đầy nhanh"
+      ],
+      "viSaoDay": "L5190 và L5290 là máy văn phòng, mỗi ngày in, copy, nhiều nơi còn fax liên tục. Ngoài mực in ra giấy, mỗi chu trình làm sạch đầu in lại đẩy một ít mực xuống miếng thấm mực thải. Máy chạy càng nhiều thì miếng thấm càng mau đầy, tới ngưỡng là máy tự khoá và báo tràn bộ đếm để mực thải khỏi tràn ra bo mạch.",
+      "luuYRieng": [
+        "L5190 và L5290 dùng mực <strong>003</strong>, bản Adjustment Program là bản riêng cho đời máy này — không dùng chung với các dòng mực 664 như L360, L380.",
+        "Máy có wifi và cổng LAN, nhưng khi reset vẫn phải <strong>cắm dây USB</strong> nối thẳng vào máy tính; phần mềm reset không chạy qua wifi hay qua mạng."
+      ],
+      "faqRieng": [
+        [ "Epson L5190 và L5290 khác nhau chỗ nào, reset có khác không ?", "Khác chính ở khay nạp tài liệu: L5290 có ADF 30 tờ để scan, copy nhiều trang tự động, còn L5190 chỉ đặt từng tờ lên kính. Cả hai đều in – scan – copy – fax, dùng mực 003. Về reset bộ đếm thì chung bản phần mềm và chung các bước." ],
+        [ "Máy L5190 có LAN và wifi, reset qua mạng được không ?", "Không. Dù máy nối mạng để in chung, phần mềm reset chỉ nhìn thấy máy khi <strong>cắm dây USB</strong> trực tiếp vào máy tính. Reset xong rút dây USB ra, in qua wifi hay LAN lại bình thường." ],
+        [ "Reset xong L5290 vẫn báo lỗi thì kiểm tra gì ?", "Mở lại phần mềm bấm Check: con số còn cao nghĩa là lần trước chọn nhầm model (L5190/L5290 tên gần giống) hoặc chưa cắm USB. Con số đã về 0 mà máy còn báo thì tắt bật lại máy; vẫn lỗi thì có thể máy báo lỗi khác như kẹt giấy, hết mực thật. Không tự xử lý được thì gọi 0934 393 550." ]
+      ],
+      "moBai": "Epson <strong>L5190</strong> và <strong>L5290</strong> là máy in phun văn phòng EcoTank khổ A4, làm được in – scan – copy – fax, dùng mực 003. Khi bộ đếm mực thải đầy, máy báo tràn bộ đếm / “Service Required” và không nhận lệnh in dù bình còn mực. Hai máy chỉ khác nhau ở khay nạp tài liệu (L5290 có ADF); cách reset bộ đếm thì như nhau — chạy Adjustment Program đưa bộ đếm về 0.",
+      "dauHieu": [
+        "Màn hình máy báo tràn bộ đếm mực thải hoặc Service Required",
+        "Máy scan, copy, fax vẫn được nhưng lệnh in thì treo, không ra giấy",
+        "Bình mực nhìn còn đầy mà máy vẫn không in — lỗi này không liên quan lượng mực"
+      ],
+      "buocRieng": {
+        "2": "Giải nén file vừa tải, chạy <strong>AdjProg.exe</strong> bằng chuột phải → <strong>Run as administrator</strong>. Máy có wifi, LAN nhưng vẫn phải <strong>cắm dây USB</strong> nối thẳng vào máy tính rồi bật máy in lên.",
+        "8": "Tắt máy in, chờ 10 giây rồi bật lại. Máy hết báo tràn bộ đếm, in thử một trang; rút dây USB rồi in qua wifi/LAN lại bình thường."
+      },
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l3250-l3251",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l1110"
+      ]
+    },
+    {
       "_ghichu": "Epson L120 — ~100 luot/th (Google Ads 12/2026), model don nang pho bien, site chua co. Anh AdjProg tai su dung tu bai L310. Khong gan link tai crack; day CTA goi/key.",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l120",
       "title": "Phần Mềm Reset Epson L120 — Hướng Dẫn Reset Bộ Đếm Mực Thải",

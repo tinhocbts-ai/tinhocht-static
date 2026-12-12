@@ -1090,6 +1090,8 @@ const CTA_RESET = new Set([
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l120',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l380-l385',
+  'Phan-mem-reset-may-in/phan-mem-reset-epson-l5190-l5290',
   'Phan-mem-reset-may-in/tool-reset-bo-dem-epson-l3210',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l3110',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l1110',

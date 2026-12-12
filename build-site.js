@@ -1114,6 +1114,23 @@ function khoiCtaReset() {
       </section>`;
 }
 
+/* 12/12/2026 — cụm reset Canon: chủ shop chốt reset bằng key TỪ XA giá 220.000đ/máy (KHÔNG nêu tên
+   phần mềm dùng để reset), hộp mực laser có chip thì mời gọi để báo giá chip mới nhất (không ghi giá). */
+const CTA_CANON = new Set([
+  'Phan-mem-reset-may-in/reset-may-in-canon',
+  'Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010',
+  'thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap',
+]);
+
+function khoiCtaCanon() {
+  return `
+      <section class="them-noi-dung cta-reset cta-canon">
+        <h3>Canon báo 5B00, 1700, P07 — reset từ xa, khỏi mang máy đi</h3>
+        <p>Đa số máy in phun Canon <strong>reset được bằng key từ xa</strong>: kỹ thuật kết nối vào máy tính đang cắm máy in qua UltraViewer, reset bộ đếm mực thải và in thử ngay trong lúc còn kết nối. Phí <strong>220.000đ một máy</strong>.</p>
+        <p>Máy laser Canon nạp mực xong vẫn báo hết mực thường do <strong>chip hộp mực</strong> — nhắn mã hộp mực để có giá chip mới nhất. <strong>Gọi hoặc nhắn Zalo <a href="tel:${cfg.hotlineTel}">${cfg.hotlineDisplay}</a></strong>, gửi kèm tên máy và mã lỗi đang hiện.</p>
+      </section>`;
+}
+
 function noiDungThem(p) {
   const o = THEM[p];
   if (!o || !o.khoi) return '';
@@ -1422,6 +1439,7 @@ function build() {
     if (NEW_BY_PATH.has(page.path)) {
       body = renderNewPage(NEW_BY_PATH.get(page.path), prefix, cfg, new Map(pages.map(x => [x.path, x.title])));
       if (CTA_RESET.has(page.path)) body += khoiCtaReset();
+      if (CTA_CANON.has(page.path)) body += khoiCtaCanon();
     } else if (DVQ_BY_PATH.has(page.path)) {
       /* Trang sửa máy tính / sửa máy in theo quận: nội dung viết lại, blocks sinh kèm để
          dữ liệu có cấu trúc đọc được hỏi–đáp (FAQPage) và trích mô tả cho danh sách con */
@@ -1442,6 +1460,7 @@ function build() {
       /* Hai trang trùng lặp nặng nhất: nối thêm phần nội dung riêng đã viết sẵn */
       if (THEM[page.path]) { body += noiDungThem(page.path); themVaoBlocks(page); }
       if (CTA_RESET.has(page.path)) body += khoiCtaReset();
+      if (CTA_CANON.has(page.path)) body += khoiCtaCanon();
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới
          trang liên quan nhất, để Google thấy quan hệ mà không sinh đoạn trùng nhau */
       body += danCluster(page.path, prefix, PAGE_SET);

@@ -3,6 +3,104 @@
   "_can_cu": "Chọn model dựa trên: (1) gợi ý tìm kiếm của Google cho thấy có người tìm, (2) tinhocnamphong.net cùng hệ thống đã có sẵn file tải nên link tải là thật, (3) site đang xếp hạng tốt cụm reset Epson nên viết thêm model là đi trên nền uy tín sẵn có.",
   "pages": [
     {
+      "_ghichu": "12/12/2026 — TRANG TRU reset Canon. Volume Google Ads VN: reset may in canon 90, cach reset may in canon 50, service tool canon 170, ix6770 ~100 gop, canon 2900 reset ~100 gop, g1010 nhay den 7 lan 20. Chu shop chot: dong nao reset key duoc -> lam TU XA 220k, KHONG neu ten phan mem; dong phai thay chip -> goi bao gia moi nhat. Khong lan sang trang G1010 (chi tiet G-series) va bai 'toan tap' (iX6560/iX6770): trang nay la bang tra ma loi + phan nhom may, link sang 2 trang do. Ma loi da doi chieu so tay Canon: 5B00/5B01 = absorber day; 1700/1701 = sap day, bam OK in tiep; P07 = 5B00 tren man hinh dong G; den nguon + den cam nhay XEN KE 7 lan = 5B00/5B01. Danh sach dong PIXMA/G doi moi reset key duoc CHUA xac nhan -> ghi 'gui model kiem tra truoc'. CHUA PUSH.",
+      "path": "Phan-mem-reset-may-in/reset-may-in-canon",
+      "title": "Reset Máy In Canon: Tra Lỗi 5B00, 1700, P07 Theo Đời Máy",
+      "desc": "Cách reset máy in Canon báo tràn mực thải: tra mã lỗi 5B00, 1700, P07, đèn nháy xen kẽ theo từng dòng G, PIXMA, LBP. Reset từ xa bằng key 220k — gọi 0934 393 550.",
+      "h1": "Reset máy in Canon — tra mã lỗi và cách xử lý theo từng đời máy",
+      "model": "máy in Canon",
+      "dongMay": "G1010, G2010, G3010, G2020, iX6770, iP2770, MP287, LBP 2900",
+      "loi": "báo lỗi 5B00, 1700, P07 hoặc nháy đèn nguồn và đèn cam xen kẽ (tràn bộ đếm mực thải)",
+      "moBai": "Máy in Canon báo <strong>5B00</strong>, <strong>1700</strong>, màn hình nhỏ hiện <strong>P07</strong> hay đèn nguồn và đèn cam nháy xen kẽ — gần như luôn là chuyện bộ đếm mực thải, không phải máy hỏng. Muốn <strong>reset máy in Canon</strong> cho đúng thì phải biết máy đang báo mã gì và thuộc nhóm nào: dòng G bình mực ngoài, PIXMA dùng hộp mực hay máy laser LBP. Bài này gom cả ba nhóm vào một chỗ: tra mã lỗi trước, xem nhóm máy của mình xử lý ra sao, rồi chọn cách làm — tự làm, reset từ xa bằng key, hay gọi kỹ thuật tới tận nơi.",
+      "viSaoTieuDe": "Vì sao máy in Canon tự khoá và báo tràn mực thải",
+      "viSaoDay": "Máy in phun Canon mỗi lần bật lên, mỗi lần làm sạch đầu in đều đẩy một ít mực xuống <strong>miếng thấm mực thải</strong> (ink absorber) nằm dưới đáy máy. Canon đếm lượng mực đó trong bộ nhớ; tới mức cảnh báo thì báo 1700, chạm trần thì báo 5B00 và khoá lệnh in để mực khỏi tràn ra bo mạch. Máy lúc đó vẫn còn mực, đầu in vẫn tốt — chỉ có con số đếm chạm trần. Reset là đưa con số đó về 0. Riêng máy laser LBP không có miếng thấm mực thải nên không có lỗi này; máy laser đời mới khoá lệnh in vì <strong>chip hộp mực</strong>, là chuyện khác hẳn.",
+      "khiNaoTieuDe": "Dấu hiệu máy Canon cần reset bộ đếm",
+      "dauHieuChung": true,
+      "dauHieu": [
+        "Máy tính hoặc màn hình máy in hiện mã 5B00, 5B01, 1700 hoặc 1701",
+        "Dòng G có màn hình nhỏ hiện lần lượt P – 0 – 7 rồi lặp lại",
+        "Đèn nguồn và đèn cam (Alarm) nháy xen kẽ nhau, máy không nhận lệnh in",
+        "Bình mực, hộp mực còn đầy nhưng lệnh in đứng yên trong hàng đợi"
+      ],
+      "luuYChung": false,
+      "luuYRieng": [
+        "Reset chỉ đưa con số đếm về 0, <strong>không hút mực thải ra</strong>. Máy đã reset vài lần mà đáy máy rịn mực hoặc có mùi mực nồng thì miếng thấm đã no thật — cần vệ sinh hoặc thay, chính Canon cũng khuyến cáo thay miếng thấm khi máy báo 5B00.",
+        "Chụp lại mã lỗi hoặc màn hình máy tính <strong>trước khi tắt máy</strong> — gửi kèm khi nhắn kỹ thuật, đúng mã thì xử lý nhanh hơn nhiều.",
+        "Bản <strong>Service Tool</strong> tải trôi nổi phải đúng phiên bản cho đời máy, máy phải vào được Service Mode mới nhận; nhiều bản kèm keygen bắt tắt diệt virus — dễ rước mã độc vào máy tính.",
+        "Máy PIXMA hộp mực báo hết mực, không nhận hộp mực là <strong>lỗi hộp mực</strong>, không phải bộ đếm mực thải — reset bộ đếm không xử lý được."
+      ],
+      "anh": [
+        { "file": "canon-g2010-bang-dieu-khien-den-bao", "viTri": 1, "alt": "Bảng điều khiển máy in Canon G2010 với đèn ON, đèn Alarm và màn hình hiện mã lỗi", "chu": "Bảng điều khiển Canon G2010: <strong>đèn ON</strong>, <strong>đèn Alarm</strong> (cam) và màn hình nhỏ — nơi hiện P07 khi tràn mực thải." }
+      ],
+      "quyTrinh": [
+        {
+          "ten": "Tra mã lỗi máy in Canon: máy đang báo gì",
+          "kieu": "muc",
+          "moTa": "Đọc đúng mã là nửa công việc. Năm trường hợp dưới đây gặp nhiều nhất ở tiệm:",
+          "buoc": [
+            ["5B00, 5B01 — miếng thấm mực thải đã đầy", "Máy <strong>khoá hẳn lệnh in</strong>. Trong <a href=\"https://ij.manual.canon/ij/webmanual/ErrorCode/TS3700%20series/EN/ERR/5B00.html\" target=\"_blank\" rel=\"noopener\">tài liệu mã lỗi của Canon</a>, 5B00 và 5B01 là bộ phận thấm mực thải (ink absorber) đã đầy, hãng khuyên mang tới trung tâm sửa chữa. Thực tế ở tiệm: reset bộ đếm là máy in lại được, kèm kiểm tra miếng thấm nếu máy đã reset nhiều lần."],
+            ["1700, 1701 — mực thải sắp đầy", "Đây là <strong>cảnh báo sớm</strong>, chưa khoá máy: bấm OK (máy không màn hình thì bấm nút Stop/Resume) là in tiếp được thêm một thời gian. Nên reset ngay từ lúc này, đừng đợi lên 5B00 đúng hôm đang cần in gấp. Dòng iX6560, iX6770 hay báo câu “The ink absorber is almost full” chính là mã này."],
+            ["P07 trên màn hình nhỏ của dòng G", "G2010, G3010 và các máy dòng G có màn hình một ô sẽ hiện lần lượt <strong>P – 0 – 7</strong> rồi lặp lại — đó chính là 5B00 hiển thị kiểu rút gọn. Màn hình nhỏ nên nhiều người đọc nhầm thành P08; cứ thấy chữ P kèm số nhấp nháy là đếm lại cho kỹ."],
+            ["Đèn nguồn và đèn cam nháy xen kẽ 7 lần — máy không có màn hình", "Theo bảng mã của Canon, hai đèn <strong>nháy xen kẽ nhau 7 lần</strong> là 5B00/5B01. Cần phân biệt: nếu đèn nguồn sáng đứng và <strong>chỉ riêng đèn cam nháy</strong> thì là lỗi khác (hộp mực, giấy, nắp) — đếm đúng kiểu nháy trước khi kết luận, kẻo reset mà máy vẫn đứng."],
+            ["Báo hết mực, không nhận hộp mực", "Máy PIXMA dùng hộp mực rời (iP2770, MP287, E410…) báo hết mực hay không nhận hộp sau khi bơm mực là chuyện của hộp mực, không phải bộ đếm mực thải. Reset bộ đếm không giúp gì — phải xử lý hộp mực."]
+          ]
+        },
+        {
+          "ten": "Cách xử lý theo từng dòng máy Canon",
+          "kieu": "muc",
+          "moTa": "Cùng là “reset máy in Canon” nhưng mỗi nhóm máy làm một kiểu:",
+          "buoc": [
+            ["Dòng G bình mực ngoài đời đầu: G1000, G2000, G3000, G4000, G1010, G2010, G3010, G4010", "Reset được <strong>bằng key từ xa</strong>, không cần tháo máy, không cần mang đi. Ai muốn tự làm bằng Service Tool thì xem <a href=\"../Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010\">hướng dẫn reset Canon G1010, G2010, G3010</a> — có tổ hợp phím vào Service Mode và từng nút cần bấm."],
+            ["Dòng G đời mới: G1020, G2020, G3020, G570, G670…", "Các đời ra sau không phải máy nào cũng làm từ xa được như đời đầu. <strong>Nhắn tên máy và mã lỗi</strong> để kỹ thuật kiểm tra trước: làm từ xa được thì làm luôn, không được thì kỹ thuật tới tận nơi."],
+            ["PIXMA dùng hộp mực: iP2770, MP287, MG2570, E410, TS3170, TS207, iX6560, iX6770…", "Đa số reset bộ đếm từ xa được, nhưng mỗi đời một khác nên cũng <strong>gửi model kiểm tra trước</strong>. Riêng dòng khổ A3 iX6560, iX6770 có <a href=\"../thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap\">bài hướng dẫn reset riêng</a>."],
+            ["Máy laser LBP 2900, LBP 3300", "Máy laser <strong>không có miếng thấm mực thải</strong> nên không có bộ đếm để reset, không cần key. Người ta hay tìm “reset Canon 2900” khi máy nháy đèn cam hoặc lệnh in đứng — thường do kẹt giấy, hộp mực hết hoặc lệnh in bị treo trong máy tính. Xoá hết lệnh in, tắt máy rút điện 1 phút rồi bật lại; vẫn nháy thì gọi kỹ thuật kiểm tra tận nơi."],
+            ["Máy laser hộp mực có chip: LBP, MF đời mới", "Nhiều hộp mực laser Canon đời mới gắn <strong>chip đếm mực</strong> — hay gặp ở các mã 045, 046, 054, 055 của máy màu và 051, 052, 057 của máy trắng đen. Nạp mực xong máy vẫn báo hết mực hoặc không nhận hộp thì phải <strong>thay chip mới</strong>. Giá chip thay đổi theo từng mã hộp và từng đợt hàng, nên gọi hoặc nhắn Zalo để có giá mới nhất."]
+          ]
+        },
+        {
+          "ten": "Reset máy in Canon từ xa bằng key",
+          "moTa": "Cách nhanh nhất cho máy in phun: không mang máy đi, không chờ thợ, làm xong trong lúc ngồi tại chỗ. Phí <strong>220.000đ một máy</strong>.",
+          "buoc": [
+            ["Gửi tên máy và mã lỗi", "Nhắn Zalo <strong>0934 393 550</strong> tên máy (ghi ở mặt trước hoặc nắp máy, vd G2010, iX6770) kèm ảnh mã lỗi hoặc ảnh đèn đang nháy."],
+            ["Kỹ thuật kiểm tra trước", "Kỹ thuật xác nhận máy của bạn làm từ xa được và báo phí. Đời nào không làm từ xa được thì báo ngay để hẹn tới tận nơi, không để chờ uổng công."],
+            ["Chuẩn bị máy tính và máy in", "Máy tính Windows có mạng, cắm máy in bằng <strong>dây USB trực tiếp</strong> (không qua wifi, không qua bộ chia cổng), bật máy in lên. Cài UltraViewer rồi gửi ID và mật khẩu cho kỹ thuật."],
+            ["Kỹ thuật kết nối và reset", "Kỹ thuật điều khiển máy tính từ xa, chạy reset bộ đếm mực thải và xoá lỗi. Bạn ngồi xem được mọi thao tác trên màn hình."],
+            ["Tắt bật lại máy và in thử", "Tắt máy in, chờ khoảng 10 giây rồi bật lại — đèn hết nháy, mã lỗi hết hiện. In thử một trang ngay khi còn kết nối để chắc máy chạy bình thường."]
+          ],
+          "xong": "Reset xong thì tắt UltraViewer là kỹ thuật không còn truy cập được máy tính của bạn nữa."
+        }
+      ],
+      "bangTraCuu": {
+        "tieuDe": "Bảng tra nhanh: máy Canon của bạn xử lý cách nào",
+        "moTa": "Tìm dòng máy của bạn, xem mã lỗi hay gặp và cách xử lý tương ứng:",
+        "cot": ["Dòng máy", "Mã lỗi, dấu hiệu", "Cách xử lý"],
+        "dong": [
+          { "o": ["<strong>G1000, G2000, G3000, G4000</strong><br>G1010, G2010, G3010, G4010", "5B00, P07; đèn nguồn và đèn cam nháy xen kẽ 7 lần", "<strong>Reset key từ xa — 220.000đ</strong>"], "toi": "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010", "nhan": "Hướng dẫn G1010, G2010, G3010" },
+          { "o": ["G1020, G2020, G3020, G570, G670", "5B00, P07, 1700", "Nhắn model kiểm tra — từ xa hoặc tận nơi"], "ghi": "<a href=\"https://zalo.me/0934393550\" target=\"_blank\" rel=\"noopener\">Nhắn Zalo 0934 393 550</a>" },
+          { "o": ["PIXMA iX6560, iX6770", "1700 (ink absorber is almost full), 5B00", "Reset từ xa — gửi model kiểm tra trước"], "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap", "nhan": "Hướng dẫn iX6560, iX6770" },
+          { "o": ["PIXMA hộp mực: iP2770, MP287, MG2570, E410, TS3170, TS207", "1700, 5B00, 5B01; đèn nháy xen kẽ", "Reset từ xa — gửi model kiểm tra trước"], "ghi": "<a href=\"https://zalo.me/0934393550\" target=\"_blank\" rel=\"noopener\">Nhắn Zalo 0934 393 550</a>" },
+          { "o": ["Laser LBP 2900, LBP 3300", "Đèn cam nháy, lệnh in đứng", "Không có bộ đếm mực thải, không cần key — kiểm tra kẹt giấy, hộp mực"], "toi": "thu-thuat-tin-hoc/thu-thuat-may-in/lỗi-máy-in-bị-kẹt-giấy", "nhan": "Xử lý máy in kẹt giấy" },
+          { "o": ["Laser hộp mực có chip: 045, 046, 054, 055, 051, 052, 057", "Nạp mực xong vẫn báo hết mực, không nhận hộp", "<strong>Thay chip</strong> — gọi để có giá mới nhất"], "ghi": "<a href=\"tel:0934393550\">Gọi 0934 393 550</a>" }
+        ]
+      },
+      "faqRieng": [
+        ["Máy in Canon báo lỗi 5B00 có tự reset được không ?", "Một số đời tự làm được bằng Service Tool, nhưng phải tải đúng phiên bản cho đời máy, vào được Service Mode và bấm đúng thứ tự — sai một bước là bộ đếm không về 0. Bản trôi nổi trên mạng hay kèm keygen, bắt tắt diệt virus. Không muốn mất công thì reset từ xa bằng key, 220.000đ một máy, làm xong trong vài phút."],
+        ["Lỗi 1700 trên máy Canon có cần reset ngay không ?", "Chưa bắt buộc: 1700 chỉ là cảnh báo mực thải sắp đầy, bấm OK là in tiếp được. Nhưng máy sẽ lên 5B00 và khoá hẳn sau một thời gian in nữa, nên reset luôn từ lúc thấy 1700 cho khỏi bị đứng máy giữa chừng."],
+        ["Reset máy in Canon từ xa cần chuẩn bị gì ?", "Một máy tính Windows có mạng, dây USB cắm thẳng từ máy in vào máy tính, máy in đang bật và phần mềm UltraViewer để kỹ thuật kết nối vào. Không cần mang máy đi đâu, không cần mở máy."],
+        ["Reset máy in Canon giá bao nhiêu ?", "Reset bộ đếm mực thải bằng key từ xa là <strong>220.000đ một máy</strong>. Thay chip hộp mực laser thì giá theo từng mã hộp và thời điểm — gọi hoặc nhắn Zalo 0934 393 550 để có giá mới nhất. Vệ sinh, thay miếng thấm hay sửa tận nơi thì kỹ thuật báo giá sau khi xem máy."],
+        ["Canon G1010 nháy đèn 7 lần là lỗi gì ?", "Nếu đèn nguồn và đèn cam <strong>nháy xen kẽ nhau 7 lần</strong> thì đó là 5B00 — tràn bộ đếm mực thải, reset là in lại được. Nếu đèn nguồn sáng đứng và chỉ đèn cam nháy thì là lỗi khác như hết mực, kẹt giấy — reset bộ đếm không xử lý được."],
+        ["Máy in Canon LBP 2900 có cần reset bộ đếm không ?", "Không. LBP 2900 là máy laser, không có miếng thấm mực thải nên không có bộ đếm để reset. Máy nháy đèn cam hay không in thường do kẹt giấy, hộp mực hoặc lệnh in bị treo: xoá lệnh in, tắt máy rút điện một phút rồi bật lại; vẫn lỗi thì gọi kỹ thuật tới tận nơi."],
+        ["Reset xong bao lâu thì máy Canon báo lại ?", "Tuỳ máy in nhiều hay ít — văn phòng in hằng ngày có thể vài tháng, gia đình in ít có khi hơn một năm. Nếu khoảng cách giữa hai lần reset ngắn dần, hoặc đáy máy rịn mực, thì miếng thấm đã no thật: nên vệ sinh hoặc thay miếng thấm, không chỉ reset."]
+      ],
+      "faqChung": false,
+      "lienQuan": [
+        "Phan-mem-reset-may-in/phan-mem-reset-canon-g1010-g2010-g3010",
+        "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap",
+        "thu-thuat-tin-hoc/thu-thuat-may-in/may-in-canon-g1010-nhay-den-g2010-bao-loi",
+        "Phan-mem-reset-may-in/cach-reset-may-in"
+      ]
+    },
+    {
       "_ghichu": "Epson L380/L385 — ~40 luot/th gop (Google Ads 12/2026), doi ke cua L360/L365, muc 664. CA HAI deu co wifi; khac nhau o do phan giai scan (L385 1200x2400 net hon L380 600x1200) — KHONG phai wifi. Anh AdjProg generic. Khong gan link tai; day CTA goi/key. CHUA PUSH (lo giu lai de theo doi).",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l380-l385",
       "title": "Phần Mềm Reset Epson L380, L385 — Hướng Dẫn Reset Bộ Đếm",
@@ -1353,6 +1451,7 @@
       "lienQuan": [
         "Phan-mem-reset-may-in/adjustment-program-epson",
         "Phan-mem-reset-may-in/cach-reset-may-in-brother",
+        "Phan-mem-reset-may-in/reset-may-in-canon",
         "Phan-mem-reset-may-in"
       ]
     },
@@ -1662,6 +1761,7 @@
         ]
       ],
       "lienQuan": [
+        "Phan-mem-reset-may-in/reset-may-in-canon",
         "thu-thuat-tin-hoc/thu-thuat-may-in/huong-dan-reset-may-in-phun-canon-toan-tap",
         "Phan-mem-reset-may-in/cach-reset-may-in"
       ]

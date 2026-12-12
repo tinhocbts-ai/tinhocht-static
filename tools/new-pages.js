@@ -199,6 +199,7 @@ function bangTraCuu(p, prefix, pagesByPath) {
     const co = d.toi && pagesByPath.has(d.toi);
     const link = co
       ? `<a href="${prefix}${d.toi.split('/').map(encodeURIComponent).join('/')}">${esc(d.nhan || 'Xem hướng dẫn')}</a>`
+      : d.ghi ? d.ghi /* 12/12/2026: dòng không có trang riêng thì ghi lời dẫn (vd gọi/Zalo) thay vì "đang cập nhật" */
       : '<span class="chua-co">đang cập nhật</span>';
     return '<tr>' + d.o.map(x => '<td>' + x + '</td>').join('') + '<td>' + link + '</td></tr>';
   }).join('\n          ');
@@ -297,7 +298,7 @@ ${p.viSaoDay ? `
 ${anhBai(p, prefix, 0)}
 ${nhieuQuyTrinh ? '' : '\n      ' + anhQuyTrinh(p) + '\n'}
       <h2 id="khi-nao-can">${esc(p.khiNaoTieuDe || 'Khi nào cần reset ' + p.model)}</h2>
-      ${nhieuQuyTrinh
+      ${nhieuQuyTrinh && !p.dauHieuChung
     ? p.quyTrinh.map(q => `<h3>${esc(q.ten)}</h3>\n      <ul class="check-list">${(q.khiNao || []).map(d => '<li>' + d + '</li>').join('')}</ul>`).join('\n      ')
     : `<ul class="check-list">${dauHieu.map(d => '<li>' + esc(d) + '</li>').join('')}</ul>`}
 

@@ -1131,26 +1131,12 @@ function khoiCtaCanon() {
       </section>`;
 }
 
-/* 14/12/2026: khối ảnh thật trong phần viết thêm ({anh, alt, chu}) — ảnh sinh bằng tools/anh-that-quan.js */
-let KT_ANH_THEM = {};
-try { KT_ANH_THEM = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'img-size-anh-that.json'), 'utf8')); } catch (e) {}
-function anhThem(b, prefix) {
-  const kt = KT_ANH_THEM[b.anh];
-  if (!kt) return '';
-  return `<figure class="anh-huong-dan${kt[1] > kt[0] ? ' anh-doc' : ''}">
-        <img src="${prefix}assets/img/p/${encodeURIComponent(b.anh)}.webp" alt="${esc(b.alt)}"
-             width="${kt[0]}" height="${kt[1]}" loading="lazy" decoding="async">
-        ${b.chu ? '<figcaption>' + esc(b.chu) + '</figcaption>' : ''}
-      </figure>`;
-}
-
-function noiDungThem(p, prefix = "") {
+function noiDungThem(p) {
   const o = THEM[p];
   if (!o || !o.khoi) return '';
   const html = o.khoi.map(b => b.h2 ? `<h2>${esc(b.h2)}</h2>`
     : b.h3 ? `<h3>${esc(b.h3)}</h3>`
     : b.ul ? `<ul class="check-list">${b.ul.map(x => '<li>' + esc(x) + '</li>').join('')}</ul>`
-    : b.anh ? anhThem(b, prefix)
     : `<p>${esc(b.p)}</p>`).join('\n      ');
   return `
       <section class="them-noi-dung">
@@ -1167,7 +1153,6 @@ function themVaoBlocks(page) {
     if (b.h2) page.blocks.push({ t: 'h2', text: b.h2 });
     else if (b.h3) page.blocks.push({ t: 'h3', text: b.h3 });
     else if (b.ul) for (const x of b.ul) page.blocks.push({ t: 'li', text: x });
-    else if (b.anh) continue;
     else page.blocks.push({ t: 'p', text: b.p });
   }
 }
@@ -1473,7 +1458,7 @@ function build() {
       /* Trang trùng chủ đề: trỏ về bài hướng dẫn đang xếp hạng tốt hơn */
       if (BOOST_LINK[page.path]) body += boostLinkBlock(BOOST_LINK[page.path], prefix);
       /* Hai trang trùng lặp nặng nhất: nối thêm phần nội dung riêng đã viết sẵn */
-      if (THEM[page.path]) { body += noiDungThem(page.path, prefix); themVaoBlocks(page); }
+      if (THEM[page.path]) { body += noiDungThem(page.path); themVaoBlocks(page); }
       if (CTA_RESET.has(page.path)) body += khoiCtaReset();
       if (CTA_CANON.has(page.path)) body += khoiCtaCanon();
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới

@@ -5,6 +5,11 @@
     {
       "_ghichu": "12/12/2026 — TRANG TRU reset Canon. Volume Google Ads VN: reset may in canon 90, cach reset may in canon 50, service tool canon 170, ix6770 ~100 gop, canon 2900 reset ~100 gop, g1010 nhay den 7 lan 20. Chu shop chot: dong nao reset key duoc -> lam TU XA 220k, KHONG neu ten phan mem; dong phai thay chip -> goi bao gia moi nhat. Khong lan sang trang G1010 (chi tiet G-series) va bai 'toan tap' (iX6560/iX6770): trang nay la bang tra ma loi + phan nhom may, link sang 2 trang do. Ma loi da doi chieu so tay Canon: 5B00/5B01 = absorber day; 1700/1701 = sap day, bam OK in tiep; P07 = 5B00 tren man hinh dong G; den nguon + den cam nhay XEN KE 7 lan = 5B00/5B01. Danh sach dong PIXMA/G doi moi reset key duoc CHUA xac nhan -> ghi 'gui model kiem tra truoc'. CHUA PUSH.",
       "path": "Phan-mem-reset-may-in/reset-may-in-canon",
+      "taiDs": [
+        { "nhan": "Tải Service Tool cho Canon G1010", "url": "https://drive.google.com/file/d/1nYEZ76RiR2qqmJHZ2yzOvyiGlFmCdEJ2/view?usp=sharing" },
+        { "nhan": "Tải Service Tool cho Canon G2010", "url": "https://drive.google.com/file/d/1qDLo2GCLWwcL08owzZpedkwgqymK4Z8d/view?usp=sharing" },
+        { "nhan": "Tải Service Tool cho Canon G3010", "url": "https://drive.google.com/file/d/1R-p44tepCE9vZ8ldddqShsXyYq1tweoQ/view?usp=sharing" }
+      ],
       "title": "Reset Máy In Canon: Tra Lỗi 5B00, 1700, P07 Theo Đời Máy",
       "desc": "Cách reset máy in Canon báo tràn mực thải: tra mã lỗi 5B00, 1700, P07, đèn nháy xen kẽ theo từng dòng G, PIXMA, LBP. Reset từ xa bằng key 220k — gọi 0934 393 550.",
       "h1": "Reset máy in Canon — tra mã lỗi và cách xử lý theo từng đời máy",
@@ -103,6 +108,9 @@
     {
       "_ghichu": "Epson L380/L385 — ~40 luot/th gop (Google Ads 12/2026), doi ke cua L360/L365, muc 664. CA HAI deu co wifi; khac nhau o do phan giai scan (L385 1200x2400 net hon L380 600x1200) — KHONG phai wifi. Anh AdjProg generic. Khong gan link tai; day CTA goi/key. CHUA PUSH (lo giu lai de theo doi).",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l380-l385",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L380, L385", "url": "https://drive.google.com/file/d/1-cCCFp-Jg1SPGF-KqQtI8cDfjNmNxd9l/view?usp=sharing" }
+      ],
       "title": "Phần Mềm Reset Epson L380, L385 — Hướng Dẫn Reset Bộ Đếm",
       "desc": "Cách reset bộ đếm mực thải Epson L380 và L385 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không in được dù còn mực. Hai máy dùng chung cách reset.",
       "h1": "Phần mềm reset Epson L380 / L385 — hướng dẫn reset bộ đếm mực thải",
@@ -1149,6 +1157,10 @@
     {
       "_ghichu": "TRANG TRỤ TỔNG — 960 lượt/th ở nhóm không nêu model ('cách reset máy in' 170, 'reset máy in' 140). Khách chưa biết máy mình cần gì. Vai trò: phân loại 3 kiểu reset rồi dẫn xuống đúng trang model — cũng là chỗ dồn link nội bộ tự nhiên.",
       "path": "Phan-mem-reset-may-in/cach-reset-may-in",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset máy in Epson (Adjustment Program)", "url": "https://drive.google.com/file/d/1dAhIgzqQL1_RwVf8fafqOavhrbc0MwF0/view?usp=sharing" },
+        { "nhan": "Tải Service Tool reset máy in Canon G1010", "url": "https://drive.google.com/file/d/1nYEZ76RiR2qqmJHZ2yzOvyiGlFmCdEJ2/view?usp=sharing" }
+      ],
       "title": "Cách Reset Máy In — Tra Theo Hãng Epson, Brother, Canon, HP",
       "desc": "Ba kiểu reset máy in hoàn toàn khác nhau tuỳ hãng: bộ đếm mực thải Epson, drum và toner Brother, chip mực HP và Canon. Tra bảng để biết máy của bạn làm cách nào.",
       "h1": "Cách reset máy in — tra theo hãng máy của bạn",
@@ -1479,6 +1491,9 @@
     {
       "_ghichu": "DOI HUONG 01/09/2026: ban dau nham thang cum \"adjustment program epson\" nhung trang tool-reset-bo-dem-epson-l3210 (363 nhap/3 thang, vi tri 5,2) dang giu het cum do — trang tru 0 hien thi suot 9 ngay du da index. Doi sang y dinh KHAC: nguoi chua biet may minh dung ban tool nao. Khong tranh tu khoa voi L3210 nua, ma dan link xuong no.",
       "path": "Phan-mem-reset-may-in/adjustment-program-epson",
+      "taiDs": [
+        { "nhan": "Tải Adjustment Program Epson (bản dùng chung nhiều đời L)", "url": "https://drive.google.com/file/d/1dAhIgzqQL1_RwVf8fafqOavhrbc0MwF0/view?usp=sharing" }
+      ],
       "title": "Máy In Epson Nào Dùng Bản Reset Nào — Bảng Tra 12 Dòng Máy",
       "desc": "Tra nhanh model Epson của bạn dùng bản Adjustment Program nào: L1110, L1210, L310, L3110, L3210, L3250, L805, L1800… Kèm giải thích vì sao mỗi máy một bản riêng.",
       "h1": "Máy Epson của bạn dùng bản reset nào — bảng tra theo model",

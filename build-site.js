@@ -1126,12 +1126,19 @@ const CTA_RESET = new Set([
   'Phan-mem-reset-may-in/Phan-mem-reset-may-in-epson-l350',
   'thu-thuat-tin-hoc/thu-thuat-may-in/phan-mem-reset-may-in-epson-l310',
 ]);
-function khoiCtaReset() {
+/* 16/12/2026 — khối key "thông minh": tự ghi đúng đời máy của trang (lấy từ đường dẫn) để khách thấy
+   đúng máy mình đang tìm; nhắc luôn trường hợp link tải đòi quyền / bị chặn → chuyển sang mua key. */
+function modelTuDuongDan(path) {
+  const ds = [...new Set([...String(path).matchAll(/(?:^|[-\/])l(\d{3,4})(?=$|[-\/])/gi)].map(m => 'L' + m[1]))];
+  return ds.length ? 'Epson ' + ds.join(', ') : '';
+}
+function khoiCtaReset(path) {
+  const may = modelTuDuongDan(path);
   return `
       <section class="them-noi-dung cta-reset">
-        <h3>Cần key reset hay ngại dính virus?</h3>
-        <p>Bản Adjustment Program tải trôi nổi trên mạng hay bị đóng gói lại kèm mã độc và thường bắt tắt Windows Defender mới chạy được — tắt diệt virus là mở cửa cho mọi thứ khác lọt vào máy. Reset một cái máy in mà rước virus vào thì không đáng.</p>
-        <p><strong>Gọi hoặc nhắn Zalo <a href="tel:${cfg.hotlineTel}">${cfg.hotlineDisplay}</a></strong> — tiệm gửi key reset dùng được ngay (130.000đ một máy), hoặc kỹ thuật tới tận nơi tại TP.HCM reset giúp, in thử đạt rồi mới tính tiền.</p>
+        <h3>${may ? 'Tải không được? Lấy key reset ' + may + ' — 130.000đ' : 'Cần key reset hay ngại dính virus?'}</h3>
+        <p>Link tải đòi quyền truy cập, file bị Windows chặn hay tool chạy báo lỗi là chuyện thường gặp. Bản Adjustment Program trôi nổi còn hay kèm mã độc và bắt tắt Windows Defender mới chạy — reset một cái máy in mà rước virus vào thì không đáng.</p>
+        <p><strong>Gọi hoặc nhắn Zalo <a href="tel:${cfg.hotlineTel}">${cfg.hotlineDisplay}</a></strong> — tiệm gửi key reset${may ? ' đúng đời ' + may : ''} dùng được ngay (130.000đ một máy), hoặc kỹ thuật tới tận nơi tại TP.HCM reset giúp, in thử đạt rồi mới tính tiền.</p>
       </section>`;
 }
 
@@ -1459,7 +1466,7 @@ function build() {
     let body;
     if (NEW_BY_PATH.has(page.path)) {
       body = renderNewPage(NEW_BY_PATH.get(page.path), prefix, cfg, new Map(pages.map(x => [x.path, x.title])));
-      if (CTA_RESET.has(page.path)) body += khoiCtaReset();
+      if (CTA_RESET.has(page.path)) body += khoiCtaReset(page.path);
       if (CTA_CANON.has(page.path)) body += khoiCtaCanon();
     } else if (DVQ_BY_PATH.has(page.path)) {
       /* Trang sửa máy tính / sửa máy in theo quận: nội dung viết lại, blocks sinh kèm để
@@ -1480,7 +1487,7 @@ function build() {
       if (BOOST_LINK[page.path]) body += boostLinkBlock(BOOST_LINK[page.path], prefix);
       /* Hai trang trùng lặp nặng nhất: nối thêm phần nội dung riêng đã viết sẵn */
       if (THEM[page.path]) { body += noiDungThem(page.path); themVaoBlocks(page); }
-      if (CTA_RESET.has(page.path)) body += khoiCtaReset();
+      if (CTA_RESET.has(page.path)) body += khoiCtaReset(page.path);
       if (CTA_CANON.has(page.path)) body += khoiCtaCanon();
       /* Nhóm trang nạp mực TP.HCM đang giẫm chân nhau: mỗi trang một câu dẫn riêng trỏ tới
          trang liên quan nhất, để Google thấy quan hệ mà không sinh đoạn trùng nhau */

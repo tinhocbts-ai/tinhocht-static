@@ -252,6 +252,19 @@ function danhSachMay(p, prefix) {
 let cfgHotline = '';
 
 /* ---------- dựng phần thân trang ---------- */
+
+/* 16/12/2026 — dòng key ngay dưới nút tải: link Drive có file đòi quyền / bị chặn thì khách chuyển sang mua key. */
+function modelEpson(p) {
+  const ds = [...new Set([...String(p.path).matchAll(/(?:^|[-\/])l(\d{3,4})(?=$|[-\/])/gi)].map(m => 'L' + m[1]))];
+  return ds.length ? 'Epson ' + ds.join(', ') : p.model;
+}
+function ghiChuKey(p, cfg) {
+  const tel = `<a href="tel:${cfg.hotlineTel}">${esc(cfg.hotlineDisplay)}</a>`;
+  if (/canon/i.test(p.path)) return `Link đòi quyền truy cập hay Service Tool báo lỗi? Gọi/Zalo ${tel} — kỹ thuật reset Canon từ xa qua UltraViewer, 220.000đ một máy.`;
+  if (/hp-|chip/i.test(p.path)) return `Tải không được hoặc reset không ăn? Gọi/Zalo ${tel}, nhắn mã hộp mực để có giá chip mới nhất.`;
+  return `Link đòi quyền truy cập, file bị Windows chặn hay tool báo lỗi? Gọi/Zalo ${tel} lấy key reset ${esc(modelEpson(p))} — 130.000đ, dùng được ngay.`;
+}
+
 function renderNewPage(p, prefix, cfg, pagesByPath) {
   cfgHotline = cfg.hotlineDisplay || '';
   const buoc = cacBuoc(p);
@@ -331,10 +344,12 @@ ${p.taiDs && p.taiDs.length ? `
         <ul>${p.taiDs.map(t => `
           <li><a href="${t.url}" target="_blank" rel="noopener nofollow">${esc(t.nhan)}</a></li>`).join('')}
         </ul>
+        <p class="callout-note">${ghiChuKey(p, cfg)}</p>
       </div>` : p.tai ? `
       <div class="callout callout-download">
         <p><strong>Tải phần mềm:</strong>
           <a href="${p.tai}" target="_blank" rel="noopener nofollow">${esc(p.taiNhan)}</a></p>
+        <p class="callout-note">${ghiChuKey(p, cfg)}</p>
       </div>` : ''}
 
 ${bangTraCuu(p, prefix, pagesByPath)}

@@ -1482,6 +1482,7 @@
         ]
       ],
       "lienQuan": [
+        "Phan-mem-reset-may-in/wic-reset-key-epson",
         "Phan-mem-reset-may-in/adjustment-program-epson",
         "Phan-mem-reset-may-in/cach-reset-may-in-brother",
         "Phan-mem-reset-may-in/reset-may-in-canon",
@@ -1696,6 +1697,7 @@
         ]
       ],
       "lienQuan": [
+        "Phan-mem-reset-may-in/wic-reset-key-epson",
         "Phan-mem-reset-may-in/cach-reset-may-in",
         "Phan-mem-reset-may-in/tool-reset-bo-dem-epson-l3210",
         "Phan-mem-reset-may-in/phan-mem-reset-epson-l1210",
@@ -2717,6 +2719,167 @@
           "alt": "Bảng điều khiển máy in Canon G2010: đèn ON, đèn Alarm, màn hình LCD hiện mã lỗi và các nút Setup, Stop, Black, Color",
           "chu": "Bảng điều khiển Canon G2010 chụp tại tiệm. Đèn ON và đèn Alarm nằm ở cùng vị trí trên G1010; G1010 không có màn hình LCD nên phải đếm số lần đèn nháy."
         }
+      ]
+    },
+    {
+      "_ghichu": "Viết 16/12/2026 theo lịch LICH-RESET-EPSON-TINHOCHT.md (mục 17/12). Từ khoá: wicreset 480, wic reset epson 70, key wicreset 40 (Google Ads 12/2026). Giá chủ shop chốt 16/12: key tiệm 130.000đ/lần/máy, từ 5 key 80.000đ/key; key WIC qua tiệm 140.000đ/key khi mua 5, reset lẻ bằng WIC 220.000đ. Giá WIC hãng đọc 16/12 ở 2manuals.com (product 1138): 1 key $9.99, 2 $8.99, 5 $6.99, 10 $5.99, 25 $3.99. Không ghi 'rẻ nhất' (mucinht 80k). Câu bản quyền Adjustment do chủ shop yêu cầu. Không đưa ảnh màn hình tool tiệm (tránh lộ app).",
+      "path": "Phan-mem-reset-may-in/wic-reset-key-epson",
+      "title": "Key WIC Reset Epson Giá Bao Nhiêu? So Sánh 4 Cách Reset",
+      "desc": "Key WIC Reset hãng $9.99/lần, key reset của tiệm 130.000đ/lần (mua 5 còn 80.000đ). So sánh giá, cách mua, độ an toàn với Adjustment Program miễn phí.",
+      "h1": "Key WIC Reset Epson giá bao nhiêu — so sánh 4 cách reset bộ đếm mực thải",
+      "model": "Epson bằng key",
+      "dongMay": "L110, L120, L130, L210, L220, L310, L360, L380, L805, L1110, L1210, L1800, L3110, L3150, L3210, L3250, L4150, L5190",
+      "loi": "nháy 2 đèn đỏ và báo tràn bộ đếm mực thải",
+      "moBai": "Máy Epson nháy 2 đèn đỏ, máy tính báo <em>Service Required</em> thì có bốn cách reset bộ đếm mực thải: mua key <strong>WIC Reset</strong> của hãng, mua key WIC qua tiệm, dùng <strong>key reset của tiệm</strong>, hoặc tự chạy Adjustment Program miễn phí. Cả hai loại key đều đưa bộ đếm về 0, hiệu quả như nhau, mỗi key dùng <strong>một lần cho một máy</strong>. Khác nhau ở giá, cách trả tiền và ai hỗ trợ khi kẹt. Bảng dưới đây so sánh đủ bốn cách.",
+      "bangSoSanh": {
+        "tieuDe": "So sánh giá key WIC Reset, key của tiệm và Adjustment Program",
+        "moTa": "Giá tính cho <strong>một lần reset một máy</strong>. Key WIC và key của tiệm đều chạy được trên các đời Epson mà WIC đang hỗ trợ.",
+        "cot": [
+          "Cách reset",
+          "Giá 1 lần",
+          "Mua nhiều",
+          "Trả tiền",
+          "Tắt diệt virus?",
+          "Hỗ trợ"
+        ],
+        "dong": [
+          [
+            "<strong>Key reset của tiệm</strong>",
+            "<strong>130.000đ</strong>",
+            "Từ 5 key: <strong>80.000đ/key</strong>",
+            "Chuyển khoản, nhắn Zalo",
+            "Không cần",
+            "Tiếng Việt, gọi là có người"
+          ],
+          [
+            "Key WIC mua qua tiệm",
+            "220.000đ (tiệm reset giúp)",
+            "5 key: 140.000đ/key",
+            "Chuyển khoản, nhắn Zalo",
+            "Không cần",
+            "Tiếng Việt, gọi là có người"
+          ],
+          [
+            "Key WIC mua thẳng của hãng",
+            "$9.99 (khoảng 260.000đ)",
+            "5 key: $6.99/key · 25 key: $3.99/key",
+            "Thẻ quốc tế, PayPal",
+            "Không cần",
+            "Tiếng Anh, qua email"
+          ],
+          [
+            "Adjustment Program miễn phí",
+            "0đ",
+            "—",
+            "—",
+            "Thường phải tắt",
+            "Tiệm không hỗ trợ"
+          ]
+        ],
+        "noiBat": 0,
+        "ghi": "Giá key WIC của hãng xem ngày 16/12/2026 trên trang bán chính thức, tính theo đô la Mỹ nên đổi ra tiền Việt còn tuỳ tỷ giá và phí thẻ."
+      },
+      "viSaoTieuDe": "Key reset là gì, vì sao mỗi lần reset lại cần một key",
+      "viSaoDay": "Máy in phun Epson đếm lượng mực đã xả xuống miếng thấm dưới đáy máy; chạm ngưỡng thì khoá lệnh in. Phần mềm reset đọc được con số đó miễn phí, nhưng muốn <strong>ghi về 0</strong> thì phải nhập một key. Key như thẻ cào: nhập vào, reset xong là key hết hiệu lực. Lần sau máy đầy bộ đếm, hoặc reset máy khác, thì cần key mới. Key của tiệm và key WIC giống nhau ở điểm này, chỉ khác giá và nơi mua.",
+      "khiNaoTieuDe": "Khi nào nên mua key thay vì tự reset",
+      "dauHieuChung": true,
+      "dauHieu": [
+        "Máy nháy 2 đèn đỏ xen kẽ, máy tính báo Service Required hoặc ink pad is at the end of its service life",
+        "Không muốn tắt Windows Defender, tắt diệt virus trên máy tính đang dùng làm việc",
+        "Tải bản reset trên mạng về không chạy, báo lỗi hoặc bị Windows xoá ngay khi giải nén",
+        "Tiệm, văn phòng có nhiều máy Epson cần reset định kỳ — mua 5 key trở lên cho rẻ"
+      ],
+      "luuYChung": false,
+      "luuYRieng": [
+        "Mỗi key dùng <strong>một lần cho một máy</strong>. Reset xong key hết hiệu lực, không chuyển sang máy khác được.",
+        "Máy in nối với máy tính bằng <strong>dây USB</strong>, đang bật và không kẹt giấy.",
+        "Báo đúng <strong>tên đời máy</strong> khi mua key (xem trên mặt máy, ví dụ L3210, L1210) để tiệm kiểm tra máy có trong danh sách hỗ trợ.",
+        "Reset chỉ đưa con số về 0. Nếu miếng thấm đã no mực thật (có mực rỉ dưới đáy máy) thì nên thay miếng thấm hoặc gắn bình chứa mực thải ngoài."
+      ],
+      "quyTrinh": [
+        {
+          "ten": "Reset bằng key của tiệm",
+          "moTa": "Cách nhanh nhất nếu chưa từng reset: tiệm gửi phần mềm kèm key, phần mềm tự nhận đời máy nên khỏi lo chọn sai.",
+          "khiNao": [],
+          "buoc": [
+            [
+              "Nhắn Zalo tên đời máy",
+              "Nhắn Zalo hoặc gọi tiệm, báo đời máy (ví dụ Epson L3210) và số máy cần reset. Tiệm kiểm tra đời máy có trong danh sách hỗ trợ."
+            ],
+            [
+              "Chuyển khoản, nhận phần mềm và key",
+              "Chuyển khoản 130.000đ một máy (từ 5 key: 80.000đ/key). Tiệm gửi file phần mềm và key qua Zalo."
+            ],
+            [
+              "Cắm máy in, mở phần mềm",
+              "Cắm dây USB, bật máy in, mở phần mềm. Phần mềm tự dò máy và hiện đúng tên đời máy. <strong>Không phải tắt diệt virus.</strong>"
+            ],
+            [
+              "Dán key, bấm Reset",
+              "Dán key vào ô key rồi bấm <strong>Reset</strong>. Phần mềm báo đã reset bộ đếm mực thải là xong."
+            ],
+            [
+              "Tắt máy in, bật lại",
+              "Tắt máy in bằng nút nguồn, chờ 10 giây rồi bật lại. Đèn đỏ tắt, in thử một trang."
+            ]
+          ],
+          "xong": "Kẹt ở bước nào thì gọi tiệm, kỹ thuật kết nối UltraViewer vào máy tính làm giúp, key chưa dùng thì vẫn giữ nguyên."
+        },
+        {
+          "ten": "Reset bằng WIC Reset Utility",
+          "moTa": "Dùng khi đã mua key WIC (của hãng hoặc qua tiệm). Phần mềm WIC Reset Utility tải miễn phí ở trang chủ của hãng.",
+          "khiNao": [],
+          "buoc": [
+            [
+              "Tải và cài WIC Reset Utility",
+              "Tải bản cho Windows ở trang chủ WIC (wic.support), cài như phần mềm bình thường."
+            ],
+            [
+              "Mở phần mềm, chọn máy in",
+              "Cắm dây USB, bật máy in rồi mở WIC Reset Utility. Máy in hiện trong danh sách, bấm chọn đúng máy."
+            ],
+            [
+              "Đọc bộ đếm",
+              "Bấm <strong>Read waste counters</strong> để xem bộ đếm đang bao nhiêu phần trăm. Bước này miễn phí, không tốn key."
+            ],
+            [
+              "Bấm Reset, nhập key",
+              "Bấm <strong>Reset waste counters</strong>, dán key vào ô hiện ra rồi bấm <strong>OK</strong>."
+            ],
+            [
+              "Tắt máy in, bật lại",
+              "Khi phần mềm nhắc, tắt máy in bằng nút nguồn rồi bật lại để máy nhận bộ đếm mới."
+            ]
+          ]
+        }
+      ],
+      "faqChung": [
+        "key"
+      ],
+      "faqRieng": [
+        [
+          "Key của tiệm và key WIC khác nhau chỗ nào ?",
+          "Về hiệu quả thì như nhau: đều đưa bộ đếm mực thải về 0, đều dùng một lần cho một máy, chạy được trên các đời Epson mà WIC hỗ trợ. Khác ở giá (130.000đ so với khoảng 260.000đ một key WIC mua lẻ), cách trả tiền (chuyển khoản thay vì thẻ quốc tế) và có người hỗ trợ bằng tiếng Việt."
+        ],
+        [
+          "Mua nhiều key có rẻ hơn không ?",
+          "Có. Key của tiệm mua từ 5 key còn 80.000đ một key; key WIC mua qua tiệm 5 key là 140.000đ một key. Hợp với tiệm photo, văn phòng hoặc thợ có nhiều máy Epson cần reset định kỳ."
+        ],
+        [
+          "Key mua rồi để dành được không ?",
+          "Được. Key chỉ hết hiệu lực sau khi reset xong, chưa dùng thì để dành tới lần máy đầy bộ đếm sau."
+        ],
+        [
+          "Tiệm có hướng dẫn dùng Adjustment Program không ?",
+          "Vì lý do bản quyền phần mềm, Tin Học HT xin phép không hỗ trợ cài đặt hay giải đáp lỗi liên quan đến Adjustment Program. Mong quý khách thông cảm. Cần reset nhanh, sạch thì dùng key của tiệm hoặc key WIC ở trên."
+        ]
+      ],
+      "lienQuan": [
+        "Phan-mem-reset-may-in/adjustment-program-epson",
+        "Phan-mem-reset-may-in/cach-reset-may-in",
+        "Phan-mem-reset-may-in/tool-reset-bo-dem-epson-l3210",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l1210",
+        "Phan-mem-reset-may-in/phan-mem-reset-epson-l805"
       ]
     }
   ]

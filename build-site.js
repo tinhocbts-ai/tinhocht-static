@@ -1108,6 +1108,7 @@ const CTA_RESET = new Set([
   'Phan-mem-reset-may-in',
   'Phan-mem-reset-may-in/cach-reset-may-in',
   'Phan-mem-reset-may-in/adjustment-program-epson',
+  'Phan-mem-reset-may-in/wic-reset-key-epson',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l120',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365',
   'Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220',

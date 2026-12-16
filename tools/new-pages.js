@@ -216,6 +216,26 @@ function bangTraCuu(p, prefix, pagesByPath) {
       </div>`;
 }
 
+/* ---------- bảng so sánh (16/12/2026, trang WIC Reset) ----------
+   "bangSoSanh": { "tieuDe": "...", "moTa": "...", "cot": [...], "dong": [[...ô]], "noiBat": 0, "ghi": "..." }
+   Ô cho phép HTML ngắn (<strong>). noiBat = chỉ số dòng tô nổi (lựa chọn của tiệm). */
+function bangSoSanh(p) {
+  const b = p.bangSoSanh;
+  if (!b || !Array.isArray(b.dong)) return '';
+  return `
+      <h2 id="so-sanh">${esc(b.tieuDe)}</h2>
+      ${b.moTa ? '<p>' + b.moTa + '</p>' : ''}
+      <div class="price-table-wrap">
+        <table class="price-table">
+          <thead><tr>${b.cot.map(c => '<th>' + esc(c) + '</th>').join('')}</tr></thead>
+          <tbody>
+          ${b.dong.map((d, i) => `<tr${i === b.noiBat ? ' class="dong-noi-bat"' : ''}>${d.map((x, j) => (j === 0 ? '<th scope="row">' : '<td>') + x + (j === 0 ? '</th>' : '</td>')).join('')}</tr>`).join('\n          ')}
+          </tbody>
+        </table>
+      </div>
+      ${b.ghi ? '<p class="callout-note">' + b.ghi + '</p>' : ''}`;
+}
+
 /* ---------- danh sách máy in cũ đang bán ----------
    Dữ liệu: data/may-in-cu.json — sinh từ tab Pool của Google Sheet bot Chợ Tốt, ảnh lấy từ
    kho ảnh thật của shop (projects/chotot/chotot-images). Giá bán = giá đang rao Chợ Tốt + 200.000đ.
@@ -301,6 +321,7 @@ function renderNewPage(p, prefix, cfg, pagesByPath) {
     : `<p>Máy in <strong>${esc(p.model)}</strong> (và các đời cùng dòng ${esc(p.dongMay)}) sau một thời gian
          sử dụng sẽ ${p.loi}. Đây không phải máy hỏng — bộ đếm mực thải trong bộ nhớ đã chạm mức nhà sản
          xuất đặt sẵn nên máy tự khoá lệnh in. Reset lại bộ đếm là máy in tiếp bình thường.</p>`}
+${bangSoSanh(p)}
 ${p.dacDiem ? `
       <h2>${esc(p.model)} là máy như thế nào</h2>
       <ul class="check-list">${p.dacDiem.map(d => '<li>' + d + '</li>').join('')}</ul>` : ''}

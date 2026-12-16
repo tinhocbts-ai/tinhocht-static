@@ -18,3 +18,19 @@ www.tinhocht.com-audit/
 # Ghi chu noi bo cum reset Epson + du lieu keyword research (khong de len GitHub Pages public)
 _reset-epson-handoff/
 data/keyword/
+
+# Ke hoach noi bo (khong public)
+KE-HOACH-*.md
+
+# 16/12/2026: repo nay la web cong khai (GitHub Pages phuc vu MOI file),
+# nen ma nguon + du lieu noi bo chi giu tren may, khong dua len GitHub.
+*.md
+data/
+tools/
+partials/
+src/
+build-site.js
+serve.js
+site.config.json
+package.json
+package-lock.json

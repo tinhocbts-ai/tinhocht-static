@@ -329,7 +329,6 @@ ${p.tai ? `
       <div class="callout callout-download">
         <p><strong>Tải phần mềm:</strong>
           <a href="${p.tai}" rel="noopener">${esc(p.taiNhan)}</a></p>
-        <p class="callout-note">File nằm ở tinhocnamphong.net thuộc cùng hệ thống với chúng tôi — tải miễn phí, không cần đăng ký.</p>
       </div>` : ''}
 
 ${bangTraCuu(p, prefix, pagesByPath)}

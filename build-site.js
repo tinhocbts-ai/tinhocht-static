@@ -556,7 +556,7 @@ const LINK_CHET = /^https?:\/\/(filemare\.com\/|www\.mayin\.com\/8-tien-ich|(www
 const LINK_LEN_HTTPS = /^http:\/\/(www\.)?mediafire\.com\//i;
 
 /* 16/12/2026 — chủ shop chốt: trang reset/lỗi máy in không dẫn sang tinhocnamphong.net nữa.
-   Link tải lấy đúng file Google Drive bài Nam Phong đang dùng; link dịch vụ trỏ về trang tinhocht. ''= bỏ thẻ <a>, giữ chữ. */
+   Chỉ thay LINK TẢI bằng file Google Drive bài Nam Phong đang dùng. Link dịch vụ (sửa máy in, bơm mực) vẫn sang Nam Phong — chủ shop chốt 16/12: gỡ thì bên đó rớt. ''= bỏ thẻ <a>, giữ chữ. */
 const GD = id => `https://drive.google.com/file/d/${id}/view?usp=sharing`;
 const NP_THAY = {
   'phan-mem-reset-epson-l350': GD('1D0F8bOyJzGaXX3PBp9CQ8pWhsmMc_iQ0'),
@@ -565,9 +565,6 @@ const NP_THAY = {
   'phan-mem-reset-may-in-epson-l3110': GD('10HfYvq3eMLdkaIUXAOngLauHuFqdVYJG'),
   'cach-reset-may-in-canon-pixma-ix-6770': GD('1XSdIEXONCxYAMBti7TCwAeixy-i4IukI'),
   'sua-loi-supply-problem-er-11-tren-may-in-mau-hp': GD('1WYuaANaW2AiY1KaoRsszCB9qozCz909q'),
-  'reset-may-in-hp-107a-107w': '',
-  'sua-may-in-tai-nha': '/sua-may-in-tai-hcm',
-  'nap-muc-may-in-tai-nha-gia-re': '/home/nap-muc-may-in-gia-re-tp-hcm---chi-con-80k',
 };
 const NP_TRANG_RESET = /^(Phan-mem-reset-may-in\/|thu-thuat-tin-hoc\/thu-thuat-may-in\/)/;
 function thayLinkNamPhong(href, fromPath) {

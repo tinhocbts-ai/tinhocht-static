@@ -149,6 +149,10 @@
     {
       "_ghichu": "Epson L5190/L5290 — ~50 luot/th gop (Google Ads 12/2026), EcoTank van phong in-scan-copy-FAX, muc 003 (da xac minh web 12/12). L5290 co ADF 30 to, L5190 khong. Wifi+LAN nhung reset qua USB. Anh AdjProg generic. Khong gan link tai; day CTA goi/key. CHUA PUSH.",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l5190-l5290",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L5190", "url": "https://drive.google.com/file/d/1ZHtXeNYOxqvCs1oX1Vm89JzJ0qp8lnfH/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L5290", "url": "https://drive.google.com/file/d/1R7ihBvttq8mrf0weWDrXqtnv6QVlUMCW/view?usp=sharing" }
+      ],
       "title": "Phần Mềm Reset Epson L5190, L5290 — Hướng Dẫn Reset Bộ Đếm",
       "desc": "Cách reset bộ đếm mực thải Epson L5190 và L5290 bằng Adjustment Program: xử lý máy văn phòng in–scan–copy–fax báo tràn bộ đếm, không in được dù còn mực. Lưu ý máy có wifi/LAN vẫn reset qua USB.",
       "h1": "Phần mềm reset Epson L5190 / L5290 — hướng dẫn reset bộ đếm mực thải",
@@ -195,6 +199,9 @@
     {
       "_ghichu": "Epson L120 — ~100 luot/th (Google Ads 12/2026), model don nang pho bien, site chua co. Anh AdjProg tai su dung tu bai L310. Khong gan link tai crack; day CTA goi/key.",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l120",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L120", "url": "https://drive.google.com/file/d/1HVzMHgcefE3AYfMTI4HCPbLXgMtz-YC2/view?usp=sharing" }
+      ],
       "title": "Phần Mềm Reset Epson L120 — Hướng Dẫn Reset Bộ Đếm Mực Thải",
       "desc": "Cách reset bộ đếm mực thải Epson L120 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không nhận lệnh in dù bình mực còn đầy.",
       "h1": "Phần mềm reset Epson L120 — hướng dẫn reset bộ đếm mực thải",
@@ -241,6 +248,9 @@
     {
       "_ghichu": "Epson L360/L365 — ~100 luot/th gop (Google Ads 12/2026), rat pho bien VN, cung ho AdjProg voi L310 (anh slcmvv co san L360/L365 trong o Model Name). Khong gan link tai crack; day CTA goi/key.",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l360-l365",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L360, L365", "url": "https://drive.google.com/drive/folders/12YF4S8kuejslcXXBAljbrrcgHA8MpU_w?usp=sharing" }
+      ],
       "title": "Phần Mềm Reset Epson L360, L365 — Hướng Dẫn Reset Bộ Đếm",
       "desc": "Cách reset bộ đếm mực thải Epson L360 và L365 bằng Adjustment Program: sửa máy nháy 2 đèn đỏ, báo tràn bộ đếm, không in được dù còn mực. Có lưu ý riêng cho bản L365 có wifi.",
       "h1": "Phần mềm reset Epson L360 / L365 — hướng dẫn reset bộ đếm mực thải",
@@ -287,6 +297,9 @@
     {
       "_ghichu": "Epson L130/L220 — ~60 luot/th gop (Google Ads 12/2026), cung ho AdjProg L310. Khong gan link tai crack; day CTA goi/key.",
       "path": "Phan-mem-reset-may-in/phan-mem-reset-epson-l130-l220",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L130, L220", "url": "https://drive.google.com/drive/folders/12YF4S8kuejslcXXBAljbrrcgHA8MpU_w?usp=sharing" }
+      ],
       "title": "Phần Mềm Reset Epson L130, L220 — Hướng Dẫn Reset Bộ Đếm",
       "desc": "Cách reset bộ đếm mực thải Epson L130 và L220 bằng Adjustment Program: xử lý máy nháy 2 đèn đỏ, báo Service Required, không in được. L130 chỉ in, L220 in–scan–copy.",
       "h1": "Phần mềm reset Epson L130 / L220 — hướng dẫn reset bộ đếm mực thải",
@@ -338,8 +351,9 @@
       "model": "Epson L3250",
       "dongMay": "L3250, L3251, L3256",
       "loi": "nhấp nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo \"Service Required\" hoặc \"Ink pad is at the end of its service life\"",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-epson-l3250/",
-      "taiNhan": "Tải phần mềm reset Epson L3250 (Adjustment Program)",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L3250, L3251", "url": "https://drive.google.com/file/d/1I-00VSD7h6J7ULrhZbBolMYD6ryQUA3m/view?usp=sharing" }
+      ],
       "dacDiem": [
         "Khổ A4, làm được cả ba việc in – scan – photocopy trong một máy",
         "4 màu mực, dùng mực Epson 003 loại đổ bình",
@@ -392,8 +406,10 @@
       "model": "Epson L4150",
       "dongMay": "L4150, L4160",
       "loi": "nháy đèn đỏ liên tục và máy tính báo tràn bộ đếm mực thải",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-epson-l4150/",
-      "taiNhan": "Tải phần mềm reset Epson L4150 / L4160",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L4150", "url": "https://drive.google.com/file/d/15PmTxTRgLZAL-FkaRpPTTHS8hbd5MrtX/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L4160", "url": "https://drive.google.com/file/d/1OQW6JEEPfyrUBgYWBM6R_HLRTfvOX4FG/view?usp=sharing" }
+      ],
       "dacDiem": [
         "Khổ A4, in – scan – photocopy, mực đổ bình",
         "<strong>L4160 có màn hình LCD và in hai mặt tự động; L4150 không có hai thứ này</strong>",
@@ -445,8 +461,11 @@
       "model": "Epson L805",
       "dongMay": "L805, L800, L850",
       "loi": "nháy đèn đỏ và báo tràn bộ đếm mực thải, máy không nhận lệnh in",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-may-in-epson-l805/",
-      "taiNhan": "Tải phần mềm reset Epson L805 / L800 / L850",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L805", "url": "https://drive.google.com/file/d/1dAhIgzqQL1_RwVf8fafqOavhrbc0MwF0/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L800", "url": "https://drive.google.com/file/d/1QMVc5sjE3NzoSRumWG601KurxxJ4Wd71/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L850", "url": "https://drive.google.com/file/d/167vx74T6POh_KXBF6eKmn4JwEkDcS4Vb/view?usp=sharing" }
+      ],
       "dacDiem": [
         "Khổ A4, <strong>6 màu mực</strong> (mực Epson 673) — nhiều hơn máy văn phòng hai màu để ảnh chuyển sắc mượt hơn",
         "Chỉ in, không scan và không photocopy",
@@ -499,8 +518,9 @@
       "model": "Epson L1800",
       "dongMay": "L1800, L1300",
       "loi": "nháy đèn đỏ và báo tràn bộ đếm mực thải sau khi in số lượng lớn khổ A3",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-epson-l1800/",
-      "taiNhan": "Tải phần mềm reset Epson L1800",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L1800", "url": "https://drive.google.com/file/d/1-cCCFp-Jg1SPGF-KqQtI8cDfjNmNxd9l/view?usp=sharing" }
+      ],
       "dacDiem": [
         "<strong>Khổ A3</strong> — in được poster, bản vẽ, ảnh lớn mà máy A4 chịu thua",
         "6 màu mực (mực Epson 673), chỉ in, không scan",
@@ -1071,8 +1091,9 @@
       "model": "Epson L1210",
       "dongMay": "L1210, L1250",
       "loi": "nháy 2 đèn đỏ (đèn giấy và đèn mực) và máy tính báo \"Service Required\" hoặc \"Ink pad is at the end of its service life\"",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-may-in-epson-l1210",
-      "taiNhan": "Tải phần mềm reset Epson L1210 (Adjustment Program)",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L1210", "url": "https://drive.google.com/file/d/1pMWjCIAbTk0tQTJlKUuhHOPXCb7OiVtC/view?usp=sharing" }
+      ],
       "anh": [
         {
           "file": "epson-l1210-may-that",
@@ -1674,8 +1695,11 @@
       "model": "Epson L210",
       "dongMay": "L110, L210, L300, L350",
       "loi": "nháy 2 đèn đỏ xen kẽ và báo hết hạn sử dụng miếng thấm mực thải",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-epson-l210/",
-      "taiNhan": "Tải phần mềm reset Epson L110 / L210 / L300",
+      "taiDs": [
+        { "nhan": "Tải phần mềm reset Epson L110", "url": "https://drive.google.com/file/d/1DCZ3oq6XdOfk_b_8agHEtDAAQGki6AdH/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L210", "url": "https://drive.google.com/file/d/1dAhIgzqQL1_RwVf8fafqOavhrbc0MwF0/view?usp=sharing" },
+        { "nhan": "Tải phần mềm reset Epson L300", "url": "https://drive.google.com/file/d/1ONsibY9riUXXD9_uxFFYEnyz-ps4Qcno/view?usp=sharing" }
+      ],
       "moBai": "Epson <strong>L110, L210, L300 và L350</strong> là lứa máy in phun bình mực liền ra đời khoảng 2012–2013, tới nay nhiều máy đã chạy trên mười năm. Máy tới tuổi này mà nháy 2 đèn đỏ xen kẽ, máy tính báo <em>Service Required</em> thì thường là bộ đếm mực thải đã đầy chứ không phải hỏng bo hay hỏng đầu in. Reset bộ đếm là máy in tiếp — nhưng với máy đã cũ cỡ này, đọc kỹ phần lưu ý về miếng thấm bên dưới trước khi làm.",
       "dacDiem": [
         "Bốn máy cùng một lứa, dùng chung mực Epson 664 bốn màu, bình mực gắn bên hông máy",
@@ -1726,8 +1750,11 @@
       "model": "Canon G1010",
       "dongMay": "G1010, G2010, G3010, G1020, G2020",
       "loi": "nháy đèn cam xen kẽ, báo lỗi 5B00 hoặc 1700 (tràn bộ đếm mực thải)",
-      "tai": "https://tinhocnamphong.net/phan-mem-reset-may-in-canon-g1010-g2010-g3010/",
-      "taiNhan": "Tải phần mềm reset Canon G1010 / G2010 / G3010 (Service Tool)",
+      "taiDs": [
+        { "nhan": "Tải Service Tool cho Canon G1010", "url": "https://drive.google.com/file/d/1nYEZ76RiR2qqmJHZ2yzOvyiGlFmCdEJ2/view?usp=sharing" },
+        { "nhan": "Tải Service Tool cho Canon G2010", "url": "https://drive.google.com/file/d/1qDLo2GCLWwcL08owzZpedkwgqymK4Z8d/view?usp=sharing" },
+        { "nhan": "Tải Service Tool cho Canon G3010", "url": "https://drive.google.com/file/d/1R-p44tepCE9vZ8ldddqShsXyYq1tweoQ/view?usp=sharing" }
+      ],
       "canon": true,
       "dacDiem": [
         "Máy in phun <strong>bình mực ngoài</strong> (Canon gọi là dòng G — MegaTank), mực GI-790 bốn màu",
@@ -1774,8 +1801,11 @@
       "model": "HP Laser MFP 135A",
       "dongMay": "135A, 135W, 137W, 138P",
       "loi": "báo hết mực, nháy đèn đỏ hoặc hiện \"Toner low\" dù hộp mực vừa được nạp đầy",
-      "tai": "https://tinhocnamphong.net/reset-chip-may-in-hp-135a-135w-137w/",
-      "taiNhan": "Xem chi tiết cách reset chip HP 135A / 135W / 137W",
+      "taiDs": [
+        { "nhan": "Tải tool reset chip HP 135A", "url": "https://drive.google.com/file/d/1fx-sY87nQLHAeM10q0gDZPFysy9EBIS_/view?usp=sharing" },
+        { "nhan": "Tải tool reset chip HP 135W", "url": "https://drive.google.com/file/d/1ZVjlnxv0BbKyhh9svanGiKnxAgjMZDlB/view?usp=sharing" },
+        { "nhan": "Tải tool reset chip HP 137FNW", "url": "https://drive.google.com/file/d/1FZsBqFr7t6oGEEI7rMsrCnjBTR_lM2zM/view?usp=sharing" }
+      ],
       "hpChip": true,
       "dacDiem": [
         "Máy laser trắng đen đa năng: in – scan – copy trong một máy",

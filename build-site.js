@@ -551,13 +551,37 @@ function fixInternalPath(p, fromPath) {
 }
 
 /* Link ngoài đã chết (kiểm 14/11/2026): bỏ thẻ <a>, giữ nguyên chữ. Link sống nhưng còn http:// thì nâng https.
-   Link sang tinhocnamphong.net cố ý KHÔNG đụng (chủ shop chốt 14/11: gỡ có thể làm trang bên kia tụt). */
+   Link sang tinhocnamphong.net: trang reset/lỗi máy in đã thay bằng link tải trực tiếp (16/12, xem NP_THAY); trang khác giữ nguyên. */
 const LINK_CHET = /^https?:\/\/(filemare\.com\/|www\.mayin\.com\/8-tien-ich|(www\.)?muchinhitech\.com)/i;
 const LINK_LEN_HTTPS = /^http:\/\/(www\.)?mediafire\.com\//i;
+
+/* 16/12/2026 — chủ shop chốt: trang reset/lỗi máy in không dẫn sang tinhocnamphong.net nữa.
+   Link tải lấy đúng file Google Drive bài Nam Phong đang dùng; link dịch vụ trỏ về trang tinhocht. ''= bỏ thẻ <a>, giữ chữ. */
+const GD = id => `https://drive.google.com/file/d/${id}/view?usp=sharing`;
+const NP_THAY = {
+  'phan-mem-reset-epson-l350': GD('1D0F8bOyJzGaXX3PBp9CQ8pWhsmMc_iQ0'),
+  'download-phan-mem-reset-epson-l1110': GD('1DCZ3oq6XdOfk_b_8agHEtDAAQGki6AdH'),
+  'phan-mem-reset-epson-l3210': GD('1HPVMnYwuACzLCUj9P1kTa5dGplQvzWz7'),
+  'phan-mem-reset-may-in-epson-l3110': GD('10HfYvq3eMLdkaIUXAOngLauHuFqdVYJG'),
+  'cach-reset-may-in-canon-pixma-ix-6770': GD('1XSdIEXONCxYAMBti7TCwAeixy-i4IukI'),
+  'sua-loi-supply-problem-er-11-tren-may-in-mau-hp': GD('1WYuaANaW2AiY1KaoRsszCB9qozCz909q'),
+  'reset-may-in-hp-107a-107w': '',
+  'sua-may-in-tai-nha': '/sua-may-in-tai-hcm',
+  'nap-muc-may-in-tai-nha-gia-re': '/home/nap-muc-may-in-gia-re-tp-hcm---chi-con-80k',
+};
+const NP_TRANG_RESET = /^(Phan-mem-reset-may-in\/|thu-thuat-tin-hoc\/thu-thuat-may-in\/)/;
+function thayLinkNamPhong(href, fromPath) {
+  const m = href.match(/^https?:\/\/(?:www\.)?tinhocnamphong\.net\/?([^?#]*?)\/?(?:[?#].*)?$/i);
+  if (!m || !NP_TRANG_RESET.test(fromPath || '')) return null;
+  if (!m[1] && /download-phan-mem-reset-epson-l3150/.test(fromPath)) return GD('1Z9jx_5kkXpt_fY0_WLbQNS9hch3Hpkt0');
+  return Object.prototype.hasOwnProperty.call(NP_THAY, m[1]) ? NP_THAY[m[1]] : null;
+}
 
 function resolveHref(href, prefix, fromPath) {
   if (!href) return '';
   if (LINK_CHET.test(href)) return '';
+  const np = thayLinkNamPhong(href, fromPath);
+  if (np !== null) { if (!np || /^https?:/.test(np)) return np; href = np; }
   if (LINK_LEN_HTTPS.test(href)) return href.replace(/^http:/i, 'https:');
   if (/^(tel:|mailto:|#)/i.test(href)) return href;
   let raw = null;

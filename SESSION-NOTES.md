@@ -441,3 +441,9 @@ Thuộc kế hoạch cụm máy màu: Nam Phong để nguyên, nhóm lỗi máy 
 - 08/12/2026: trang mới sua-may-in-tai-hcm/sua-may-in-bill-quan-10 (đích link cho hồ sơ Map Hitech Q10, đẩy in bill) + khối cửa hàng Hitech trên trang này; không link sang web khác. Việc map: google-map/SESSION-NOTES.md.
 - 15/12/2026: thử chèn "Ca nạp mực gần đây" + ảnh hóa đơn thật vào nạp mực Quận 10 (commit d51bcdd) rồi hoàn tác ngay ở commit sau — anh chê nhạt: một tấm hóa đơn + 2–3 câu không đáng đưa lên. Muốn làm lại thì phải có chi tiết thật của ca (lỗi máy, chip, thời gian, bản in thử, giá). build-site.js vẫn hỗ trợ khối {anh, alt, chu} trong noi-dung-them.json nếu cần.
 - 16/12/2026: anh chốt dồn sức cụm reset Epson (ra tiền). Đổi tiêu đề + mô tả trong data/seo-meta.json cho 6 trang tỷ lệ nhấp thấp (L4150, L3250, L3150, L1800, L110/210/300, L350) + mô tả L3110: mở đầu "Reset Máy In Epson Lxxx" vì khách gõ cụm có "máy in" đứng hạng 2–7 mà gần như không bấm. Không đụng L1210/L805/L1110/L3210/L310/adjustment-program. Đo 30/12. Lịch làm tiếp: ..\LICH-RESET-EPSON-TINHOCHT.md (ngoài repo).
+
+## 16/12/2026 — Thay link tải Nam Phong bằng link Google Drive trực tiếp
+- Chủ shop chốt: lấy link tải bài Nam Phong đặt thẳng lên tinhocht, rồi gỡ link sang tinhocnamphong.net trên trang reset/lỗi máy in.
+- Quét 42 bài reset Nam Phong, lấy đúng file Drive bài Nam Phong đang dùng. Trang mới (`data/pages-new.json`) dùng trường mới `taiDs` (nhiều link); trang cũ đổi qua bảng `NP_THAY` trong `build-site.js`. Link "sửa máy in", "bơm mực" trên trang reset trỏ về trang tinhocht.
+- Thêm link tải cho L120, L360/L365, L130/L220, L5190/L5290 (trước cố ý không gắn).
+- File Drive đang KHOÁ (401, bên Nam Phong cũng hỏng): L1800 `1-cCCFp…`, L110+L1110 `1DCZ3oq6…`, L300 `1ONsib…`, L800 `1QMVc5…`. Cần chủ Drive bật "Bất kỳ ai có link". Link 404 có sẵn từ trước ở bài lỗi ER-11: `1KLokEh…` (M280NW/281NF).

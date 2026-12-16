@@ -325,10 +325,16 @@ ${nhieuQuyTrinh
       <h2 id="cac-buoc">Cách reset ${esc(p.model)} — ${buoc.length} bước</h2>
       <ol class="steps">${buocHtml}
       </ol>`}
-${p.tai ? `
+${p.taiDs && p.taiDs.length ? `
+      <div class="callout callout-download">
+        <p><strong>Tải phần mềm:</strong></p>
+        <ul>${p.taiDs.map(t => `
+          <li><a href="${t.url}" target="_blank" rel="noopener nofollow">${esc(t.nhan)}</a></li>`).join('')}
+        </ul>
+      </div>` : p.tai ? `
       <div class="callout callout-download">
         <p><strong>Tải phần mềm:</strong>
-          <a href="${p.tai}" rel="noopener">${esc(p.taiNhan)}</a></p>
+          <a href="${p.tai}" target="_blank" rel="noopener nofollow">${esc(p.taiNhan)}</a></p>
       </div>` : ''}
 
 ${bangTraCuu(p, prefix, pagesByPath)}
